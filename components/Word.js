@@ -29,6 +29,13 @@ export function Forms({ w }) {
   return null;
 }
 
+// The noun with the part that decides its article marked (Zeit|ung). Neutral accent colour, never der/die/das
+// colours, so the mark helps without giving the answer away.
+export function HlWord({ w, cue, on }) {
+  if (!on || !cue || cue.start >= cue.end) return <span>{w.de}</span>;
+  return <span>{w.de.slice(0, cue.start)}<mark className="hl">{w.de.slice(cue.start, cue.end)}</mark></span>;
+}
+
 export function ArticleHint({ w, words }) {
   const h = hintAfter(w, words);
   if (!h) return null;

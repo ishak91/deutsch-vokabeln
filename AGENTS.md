@@ -69,7 +69,7 @@ app/                    Next.js App Router
   write/page.js         writing practice: B1-style email/forum tasks, AI tips (never a score), drafts in localStorage
   words/page.js         searchable word list with status
   progress/page.js      stats, streak, per-week progress
-  settings/page.js      start date, new cards/day, direction, auto-speak, import/export, reset, reload word list, account
+  settings/page.js      start date, new cards/day, direction, auto-speak, article highlight delay, import/export, reset, reload word list, account
   ai/page.js            admin only: AI model in use, RAM/disk, switch model (deletes the old one first), test
   users/page.js         admin only: list, create, reset password, make admin, delete accounts; sign-up switch
   api/                  route handlers (all JSON unless noted). All except auth/* and tts need a login (withUser)
@@ -207,7 +207,7 @@ at the right CEFR level for the week's theme, with natural example sentences.
 | `meta` | `weeks` / `config` | week themes; app config `{signup}` (shared by everyone) |
 | `users` | username | `{name, admin, hash, created}`; hash is `scrypt$salt$hash` |
 | `sessions` | SHA-256 of token | `{u, exp}`; TTL index removes expired logins |
-| `settings` | user id | `{value: {startDate, newPerDay, direction, autoSpeak, weekOverride}}` |
+| `settings` | user id | `{value: {startDate, newPerDay, direction, autoSpeak, hintDelay, weekOverride}}` |
 | `cards` | `<user>/<card id>` | `u`, `k` (card id) + SRS state `{s: new/learn/review, ivl, ease, step, reps, lapses, due}` |
 | `quiz` | `<user>/<card id>` | `u`, `k` + drill tallies `{<kind>: {0: right, 1: wrong}}` |
 | `log` | `<user>/YYYY-MM-DD` | `u`, `k` (day) + daily counters `{rev, nw, ok, bad, quiz, quizOk, sent, sentOk, pts}` |
@@ -258,6 +258,12 @@ Import replaces current progress.
   Sentence ids never change (progress is keyed by them). Every German sentence must be checked for correctness.
 - **Article hints (lib/hints.js)** use ending rules, compounds (last part decides) and natural gender, and flag
   exceptions. Keep rules conservative: a wrong hint is worse than none.
+  `artCue()` also says which letters decide (Zeit|ung). On the Articles page that part is marked in the accent colour
+  (never der/die/das colours) after `settings.hintDelay` seconds (default 5, 0 = off), but only when the rule fits and
+  is not an "often" rule. The first wrong pick shows the rule (`retryHint()`) and allows one more try; the second
+  shows the answer. Only a first-try answer counts as right (+2). Flashcards (EN->DE) give the same one extra
+  article try when the noun was right but the article wrong (still +2). No rule, or an exception: answer as before.
+  Compound splits with a different article are ignored (Se-kunde), and `NO_SPLIT` lists words never to split.
 - **Conjugation (lib/conjugate.js)** derives every form from the 4 stored forms (infinitive, er-present,
   er-Präteritum, Perfekt) plus irregular tables for sein, haben, werden, wissen, modal verbs and tun. It handles
   vowel changes, separable particles, reflexives (`mich/dich/sich/uns/euch/sich`) and `werden` passives.

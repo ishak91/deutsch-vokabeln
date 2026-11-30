@@ -1,9 +1,9 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useStore, scopeWords, pickWeighted } from "@/components/Store";
 import { speak } from "@/components/Audio";
-import { ArticleHint, ARTS, ScopeSelect } from "@/components/Word";
-import { hintBefore } from "@/lib/hints";
+import { ArticleHint, ARTS, ScopeSelect, HlWord } from "@/components/Word";
+import { hintBefore, artCue, retryHint } from "@/lib/hints";
 import { useKeys } from "@/components/useKeys";
 import AskAI from "@/components/AskAI";
 
@@ -13,29 +13,47 @@ export default function Articles() {
   const [item, setItem] = useState(null);
   const [picked, setPicked] = useState(null);
   const [showHint, setShowHint] = useState(false);
+  // Article hints: wrong = first wrong pick (one more try with the rule), hl = ending highlighted
+  const [wrong, setWrong] = useState(null);
+  const [hl, setHl] = useState(false);
+  const hlTimer = useRef();
   const [score, setScore] = useState({ n: 0, ok: 0 });
   const timer = useRef();
 
   const pool = () => scopeWords(scope, data, state, derived).filter(w => w.t === "n" && ARTS.includes(w.art) && w.pl !== "(pl)");
-  const nextItem = (avoid) => { clearTimeout(timer.current); setItem(pickWeighted(pool(), "a", state.quiz, avoid)); setPicked(null); setShowHint(false); };
+  const nextItem = (avoid) => { clearTimeout(timer.current); setItem(pickWeighted(pool(), "a", state.quiz, avoid)); setPicked(null); setShowHint(false); setWrong(null); setHl(false); };
+  const cue = useMemo(() => artCue(item, data.words), [item, data.words]);
+  // While the learner thinks, mark the ending after the delay chosen in Settings (only for reliable rules)
+  const delay = state.settings.hintDelay ?? 5;
+  useEffect(() => {
+    clearTimeout(hlTimer.current);
+    if (cue?.early && delay > 0) hlTimer.current = setTimeout(() => setHl(true), delay * 1000);
+    return () => clearTimeout(hlTimer.current);
+  }, [cue, delay]);
+  const openHint = () => { setShowHint(true); if (cue?.early) setHl(true); };
   useEffect(() => { nextItem(); setScore({ n: 0, ok: 0 }); /* eslint-disable-next-line */ }, [scope]);
   useEffect(() => () => clearTimeout(timer.current), []);
 
+  // First wrong pick + a rule that helps: show the rule and let them try once more. Only a first-try answer
+  // counts as right (and earns points); a right answer after the hint still brings the word back sooner.
   const answer = (a) => {
-    if (picked || !item) return;
-    const ok = a === item.art;
+    if (picked || !item || a === wrong) return;
+    const right = a === item.art;
+    if (!right && !wrong && retryHint(cue, a)) { setWrong(a); if (cue.fits) setHl(true); return; }
+    const ok = right && !wrong;
     setPicked(a); setScore(s => ({ n: s.n + 1, ok: s.ok + (ok ? 1 : 0) }));
     quizResult(item.id, "a", ok);
     speak(item.art + " " + item.de);
-    if (ok) { const id = item.id; timer.current = setTimeout(() => nextItem(id), 1800); }
+    if (right) { const id = item.id; timer.current = setTimeout(() => nextItem(id), 1800); }
   };
   useKeys((e) => {
     if (!picked && "123".includes(e.key)) answer(ARTS[+e.key - 1]);
-    else if (!picked && e.key.toLowerCase() === "h") setShowHint(true);
+    else if (!picked && e.key.toLowerCase() === "h") openHint();
     else if (picked && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); nextItem(item?.id); }
   });
 
   const ok = picked && picked === item.art;
+  const helped = ok && wrong;
   return (
     <>
       <div className="panel">
@@ -46,19 +64,20 @@ export default function Articles() {
         {!item ? <p className="muted" style={{ marginTop: 16 }}>No nouns in this selection yet.</p> : (
           <div className="card">
             <div className="muted small">{score.n ? `${score.ok} / ${score.n} correct` : " "}</div>
-            <div className="big">{picked ? <span className={item.art}>{item.art}</span> : <span className="muted">___</span>} {item.de}</div>
+            <div className="big">{picked ? <span className={item.art}>{item.art}</span> : <span className="muted">___</span>} <HlWord w={item} cue={cue} on={hl && !picked} /></div>
             <div className="muted">{item.en}</div>
             <div className="artbtns">
               {ARTS.map(a => (
-                <button key={a} className={`btn ${a} ${picked && a === item.art ? "picked-ok" : picked === a ? "picked-no" : ""}`} onClick={() => answer(a)} disabled={!!picked && picked !== a && a !== item.art}>{a}</button>
+                <button key={a} className={`btn ${a} ${picked && a === item.art ? "picked-ok" : picked === a || wrong === a ? "picked-no" : ""}`} onClick={() => answer(a)} disabled={wrong === a || (!!picked && picked !== a && a !== item.art)}>{a}</button>
               ))}
             </div>
-            {!picked && !showHint && <button className="btn ghost small" style={{ marginTop: 12 }} onClick={() => setShowHint(true)}>💡 Hint</button>}
-            {!picked && showHint && <div className="hint">💡 {hintBefore(item, data.words)}</div>}
+            {!picked && wrong && <div className="hint retry">Not <b>{wrong}</b>. 💡 {retryHint(cue, wrong)} Try again.</div>}
+            {!picked && !wrong && !showHint && <button className="btn ghost small" style={{ marginTop: 12 }} onClick={openHint}>💡 Hint</button>}
+            {!picked && !wrong && showHint && <div className="hint">💡 {hintBefore(item, data.words)}</div>}
             {picked && (
               <>
                 <div className={"fb " + (ok ? "ok" : "no")}>
-                  {ok ? "Richtig!" : <>Falsch: it's <span className={item.art}>{item.art}</span> {item.de}.</>}
+                  {helped ? "Richtig, with the rule's help. Next time on the first try!" : ok ? "Richtig!" : <>Falsch: it's <span className={item.art}>{item.art}</span> {item.de}.</>}
                   {item.pl && item.pl !== "-" && <span className="muted" style={{ fontWeight: 400 }}> · Plural: die {item.pl}</span>}
                 </div>
                 <ArticleHint w={item} words={data.words} />
