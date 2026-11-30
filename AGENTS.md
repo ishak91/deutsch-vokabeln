@@ -8,7 +8,8 @@ This file is the single source of context for AI tools (Claude Code, GitHub Copi
 **Deutsch Vokabeln** is a personal, Anki-style German vocabulary trainer for one learner going from **A1 to B1**
 (target: B1 exam, Telc or Goethe, end of March 2027). The learner's native study language is English.
 
-- About 1,015 words over a **17-week plan** (nouns, verbs, other words, phrases), grouped by week and theme.
+- About 2,500 words over a **17-week plan** (nouns, verbs, other words, phrases), grouped by week and theme: weeks 1-5
+  are mostly A1, 6-10 A2, 11-17 B1 (based on the Goethe/Telc A1, A2 and B1 word lists).
 - Spaced-repetition flashcards (SM-2, like Anki), article (der/die/das) drills with memory hints, plural drills,
   verb-form drills with full conjugation tables, a word list, progress stats and points.
 - Real German pronunciation from a self-hosted **Piper TTS** voice (browser speech sounded English, so it is not used
@@ -193,7 +194,7 @@ Words, sentences, grammar topics and week themes are stored in MongoDB (`words`,
 **Card ids are `type:word`, with the article for nouns**, e.g. `n:der Tisch`, `v:gehen`, `w:schnell`.
 Progress is keyed by these ids, and they match the old v1 HTML app's export. **Never change how ids are built**, and
 don't rename existing words casually: a changed spelling is a new card and the old progress is orphaned.
-To add words, append lines; don't rebuild the list. The plan targets about 2,400 words in total, so more are welcome,
+To add words, append lines; don't rebuild the list. The list now has about 2,500 words (the B1 target); more are still welcome,
 at the right CEFR level for the week's theme, with natural example sentences.
 
 ## Data model (MongoDB, database `german_vocab`)

@@ -921,3 +921,1340 @@ Wer ist dafür zuständig?|Who is responsible for that?
 Der Pass ist nicht mehr gültig.|The passport is no longer valid.
 Ist die Antwort richtig?|Is the answer correct?
 Das ist leider falsch.|Unfortunately that's wrong.
+Am Vormittag arbeite ich zu Hause.|In the morning I work at home.
+Am Mittag esse ich in der Kantine.|At noon I eat in the canteen.
+Am Nachmittag gehe ich spazieren.|In the afternoon I go for a walk.
+Der Kurs dauert zwei Stunden.|The course lasts two hours.
+Warte bitte fünf Minuten.|Please wait five minutes.
+Einen Moment, nur eine Sekunde!|One moment, just a second!
+Ich lerne seit einem Monat Deutsch.|I have been learning German for a month.
+Welche Uhrzeit passt dir?|What time suits you?
+Welches Datum haben wir heute?|What is the date today?
+Am Dienstag habe ich Deutschkurs.|On Tuesday I have German class.
+Am Mittwoch gehe ich schwimmen.|On Wednesday I go swimming.
+Am Donnerstag kommt meine Mutter.|On Thursday my mother is coming.
+Am Freitag gehen wir ins Kino.|On Friday we are going to the cinema.
+Am Samstag kaufe ich ein.|On Saturday I go shopping.
+Im Januar ist es sehr kalt.|In January it is very cold.
+Der Februar ist kurz.|February is short.
+Im März beginnt der Frühling.|Spring begins in March.
+Mein Geburtstag ist im April.|My birthday is in April.
+Im Mai ist es oft schön.|In May the weather is often nice.
+Im Juni fahren wir ans Meer.|In June we are going to the sea.
+Im Juli sind Sommerferien.|In July it is the summer holidays.
+Im August ist es heiß.|In August it is hot.
+Im September beginnt die Schule.|School starts in September.
+Im Oktober regnet es oft.|In October it often rains.
+Der November ist grau.|November is grey.
+Im Dezember feiern wir Weihnachten.|In December we celebrate Christmas.
+Guten Tag, Herr Schmidt!|Good afternoon, Mr Schmidt!
+Mein Opa ist 80 Jahre alt.|My grandpa is 80 years old.
+Meine Oma backt gern Kuchen.|My grandma likes baking cakes.
+Mein Großvater kommt aus Italien.|My grandfather comes from Italy.
+Meine Großmutter wohnt bei uns.|My grandmother lives with us.
+Das Baby schläft.|The baby is sleeping.
+Sie hat drei Enkel.|She has three grandchildren.
+Ihre Enkelin ist zwei Jahre alt.|Her granddaughter is two years old.
+Mein Cousin wohnt in Köln.|My cousin lives in Cologne.
+Meine Cousine studiert in Wien.|My cousin studies in Vienna.
+Mein Partner kocht sehr gut.|My partner cooks very well.
+Das ist meine Partnerin Lena.|This is my partner Lena.
+Ich habe eine Frage.|I have a question.
+Danke für die Antwort.|Thanks for the answer.
+Dieses Wort kenne ich nicht.|I don't know this word.
+Bitte lesen Sie den Satz.|Please read the sentence.
+Unser Hund heißt Bello.|Our dog is called Bello.
+Die Katze schläft auf dem Sofa.|The cat is sleeping on the sofa.
+Gehen wir heute ins Kino?|Shall we go to the cinema today?
+Am Samstag spiele ich Fußball.|On Saturday I play football.
+Mein Sohn spielt Gitarre.|My son plays the guitar.
+Sie spielt seit zehn Jahren Klavier.|She has been playing the piano for ten years.
+Nach dem Essen machen wir einen Spaziergang.|After the meal we go for a walk.
+Darf ich dich etwas fragen?|May I ask you something?
+Können Sie Ihren Namen bitte buchstabieren?|Can you spell your name, please?
+Das Kind kann bis zehn zählen.|The child can count to ten.
+Ich lebe seit zwei Jahren in Deutschland.|I have been living in Germany for two years.
+Ich mag Schokolade.|I like chocolate.
+Ich warte auf den Bus.|I am waiting for the bus.
+Wir tanzen gern Salsa.|We like dancing salsa.
+Sie singt in einem Chor.|She sings in a choir.
+Meine Tochter malt ein Bild.|My daughter is painting a picture.
+Ich kaufe am Samstag ein.|I go shopping on Saturday.
+Am Wochenende putze ich die Wohnung.|At the weekend I clean the flat.
+Er wäscht die Wäsche.|He is doing the washing.
+Räum bitte dein Zimmer auf!|Please tidy your room!
+Wir gehen jeden Abend spazieren.|We go for a walk every evening.
+Am Freitag gehen wir aus.|On Friday we are going out.
+Ich danke dir für deine Hilfe.|I thank you for your help.
+Darf ich Sie um etwas bitten?|May I ask you for something?
+Eins plus eins ist zwei.|One plus one is two.
+Wir haben zwei Kinder und einen Hund.|We have two children and a dog.
+Der Kurs dauert drei Monate.|The course lasts three months.
+Wir sind vier Personen.|We are four people.
+Es ist fünf Uhr.|It is five o'clock.
+Ich arbeite acht Stunden am Tag.|I work eight hours a day.
+Der Kurs beginnt um neun.|The course starts at nine.
+Mein Sohn ist zehn Jahre alt.|My son is ten years old.
+Um elf Uhr gehe ich ins Bett.|I go to bed at eleven o'clock.
+Das Jahr hat zwölf Monate.|The year has twelve months.
+Die Fahrkarte kostet zwanzig Euro.|The ticket costs twenty euros.
+Das Buch hat hundert Seiten.|The book has a hundred pages.
+Das Auto kostet fünftausend Euro.|The car costs five thousand euros.
+Ja, das stimmt.|Yes, that's right.
+Nein, danke.|No, thank you.
+Ich bin nicht müde.|I am not tired.
+Ich trinke Kaffee und esse ein Brötchen.|I drink coffee and eat a bread roll.
+Möchtest du Tee oder Kaffee?|Would you like tea or coffee?
+Ich bin müde, aber ich kann nicht schlafen.|I am tired, but I can't sleep.
+Ich komme auch mit.|I am coming too.
+Das Essen ist sehr gut.|The food is very good.
+Er arbeitet viel.|He works a lot.
+Ich habe heute wenig Zeit.|I have little time today.
+Einen Kaffee, bitte.|A coffee, please.
+Ich wohne hier.|I live here.
+Da ist der Bahnhof.|There is the station.
+Ich habe jetzt keine Zeit.|I don't have time now.
+Wer ist das?|Who is that?
+Was machst du am Wochenende?|What are you doing at the weekend?
+Wo wohnst du?|Where do you live?
+Woher kommen Sie?|Where do you come from?
+Wohin fährst du im Urlaub?|Where are you going on holiday?
+Wie heißt du?|What is your name?
+Wann beginnt der Film?|When does the film start?
+Warum lernst du Deutsch?|Why are you learning German?
+Wie viel kostet das?|How much does that cost?
+Morgens trinke ich Tee.|In the mornings I drink tea.
+Abends lese ich ein Buch.|In the evenings I read a book.
+Wir kochen zusammen.|We cook together.
+Er wohnt allein.|He lives alone.
+Es sind null Grad.|It is zero degrees.
+Ich stehe erst um neun Uhr auf.|I don't get up until nine.
+Ich esse gerade.|I'm eating right now.
+Normalerweise frühstücke ich um sieben.|I normally have breakfast at seven.
+Ich bin noch nicht fertig.|I'm not ready yet.
+Er arbeitet sogar am Sonntag.|He even works on Sunday.
+Das habe ich selbst gekocht.|I cooked that myself.
+Das Essen ist ganz gut.|The food is quite good.
+Er wohnt immer noch bei seinen Eltern.|He still lives with his parents.
+Am Abend bin ich zu Hause.|In the evening I'm at home.
+Ich gehe jetzt nach Hause.|I'm going home now.
+Die Schuhe stehen im Flur.|The shoes are in the hallway.
+Das Kinderzimmer ist sehr bunt.|The children's room is very colourful.
+Wo ist die Toilette, bitte?|Where is the toilet, please?
+Die Dusche ist kaputt.|The shower is broken.
+Wir haben keine Badewanne.|We don't have a bathtub.
+Der Topf steht auf dem Herd.|The pot is on the stove.
+Die Waschmaschine ist im Keller.|The washing machine is in the basement.
+Das Buch liegt auf dem Boden.|The book is lying on the floor.
+An der Wand hängt ein Bild.|There is a picture hanging on the wall.
+Die Lampe hängt an der Decke.|The lamp hangs from the ceiling.
+Der Teppich ist neu.|The rug is new.
+Die Bücher stehen im Regal.|The books are on the shelf.
+Mein Vater sitzt im Sessel.|My father is sitting in the armchair.
+Das Bild ist sehr schön.|The picture is very nice.
+Ich finde meinen Schlüssel nicht.|I can't find my key.
+Die Klingel funktioniert nicht.|The doorbell doesn't work.
+Die Wohnung hat 60 Quadratmeter.|The flat is 60 square metres.
+Wir wohnen im Erdgeschoss.|We live on the ground floor.
+Das Büro ist in der dritten Etage.|The office is on the third floor.
+Sie wohnt in einem Hochhaus.|She lives in a high-rise.
+Welche Hausnummer hast du?|What is your house number?
+Wie ist die Postleitzahl?|What is the postcode?
+Das ist ein schöner Ort.|That is a nice place.
+Wir gehen über die Brücke.|We walk across the bridge.
+Wir treffen uns in der Kneipe.|We are meeting in the pub.
+Das Restaurant ist am Sonntag geschlossen.|The restaurant is closed on Sunday.
+Wir trinken einen Kaffee im Café.|We have a coffee in the café.
+Die Bäckerei öffnet um sechs Uhr.|The bakery opens at six o'clock.
+Am Samstag gehe ich auf den Markt.|On Saturday I go to the market.
+Ich lerne oft in der Bibliothek.|I often study in the library.
+Wir nehmen ein Taxi.|We are taking a taxi.
+In welche Richtung muss ich gehen?|Which direction do I have to go in?
+Hast du einen Stadtplan?|Do you have a city map?
+Am Morgen ist viel Verkehr.|There is a lot of traffic in the morning.
+Auf der Autobahn gibt es einen Stau.|There is a traffic jam on the motorway.
+Ich finde keinen Parkplatz.|I can't find a parking space.
+Die nächste Tankstelle ist zwei Kilometer weit.|The next petrol station is two kilometres away.
+Bis zur Arbeit sind es zehn Kilometer.|It is ten kilometres to work.
+Die Haltestelle ist nur 200 Meter von hier.|The stop is only 200 metres from here.
+Der Zug fährt von Gleis 4 ab.|The train leaves from platform 4.
+Meine Nachbarin ist sehr nett.|My neighbour is very nice.
+Das Schild zeigt den Weg zum Bahnhof.|The sign shows the way to the station.
+Wem gehört das Fahrrad?|Who does the bike belong to?
+Hier darf man nicht parken.|You are not allowed to park here.
+Der Bus hält vor dem Rathaus.|The bus stops in front of the town hall.
+Wir überqueren die Straße an der Ampel.|We cross the road at the traffic lights.
+An der Kreuzung biegen Sie links ab.|At the crossroads turn left.
+Es klingelt an der Tür.|Someone is ringing at the door.
+Bitte weck mich um sieben Uhr!|Please wake me at seven!
+Ich hole schnell Brötchen.|I'll quickly get some bread rolls.
+Nimm einen Regenschirm mit!|Take an umbrella with you!
+Kommst du mit ins Kino?|Are you coming to the cinema with us?
+Wir fahren morgen zurück.|We are going back tomorrow.
+Ich gehe zu Fuß zur Arbeit.|I walk to work.
+Ich lade dich zum Essen ein.|I'm inviting you for a meal.
+Die Toilette ist hinten links.|The toilet is at the back on the left.
+Wir sitzen vorne.|We are sitting at the front.
+Außen ist das Haus weiß.|On the outside the house is white.
+Innen ist die Wohnung sehr modern.|Inside, the flat is very modern.
+Gibt es hier in der Nähe eine Apotheke?|Is there a pharmacy nearby?
+Der Bus fährt direkt zum Flughafen.|The bus goes directly to the airport.
+Die Küche ist ganz neu.|The kitchen is brand new.
+Das Bad ist modern.|The bathroom is modern.
+Die Wohnung ist klein, aber praktisch.|The flat is small but practical.
+Unser Wohnzimmer ist sehr gemütlich.|Our living room is very cosy.
+Der Platz ist leider besetzt.|Unfortunately the seat is taken.
+Der Bus ist sehr voll.|The bus is very full.
+Der Kühlschrank ist leer.|The fridge is empty.
+Der Zug ist sehr schnell.|The train is very fast.
+Bitte sprechen Sie langsam.|Please speak slowly.
+Ich wohne in Berlin.|I live in Berlin.
+Das Handy liegt auf dem Tisch.|The phone is on the table.
+Die Katze schläft unter dem Bett.|The cat sleeps under the bed.
+Über dem Sofa hängt ein Bild.|A picture hangs above the sofa.
+Ich warte vor dem Kino.|I'm waiting in front of the cinema.
+Der Garten ist hinter dem Haus.|The garden is behind the house.
+Das Bild hängt an der Wand.|The picture hangs on the wall.
+Ich bin bei meiner Freundin.|I am at my girlfriend's place.
+Ich fahre nach Hamburg.|I'm going to Hamburg.
+Ich gehe zum Arzt.|I'm going to the doctor.
+Er kommt aus der Türkei.|He comes from Turkey.
+Fahren Sie bis zur Ampel.|Drive as far as the traffic lights.
+Wir gehen durch den Park.|We walk through the park.
+Der Bus fährt um die Ecke.|The bus goes around the corner.
+Die Bluse ist aus Seide.|The blouse is made of silk.
+Er trägt einen dunklen Anzug.|He is wearing a dark suit.
+Muss ich eine Krawatte tragen?|Do I have to wear a tie?
+Im Winter trage ich einen Schal.|In winter I wear a scarf.
+Der Hut ist zu groß.|The hat is too big.
+Ich habe meine Handschuhe verloren.|I have lost my gloves.
+Meine Tasche ist sehr schwer.|My bag is very heavy.
+Vergiss den Regenschirm nicht!|Don't forget the umbrella!
+Ich trage gern Jeans.|I like wearing jeans.
+Wo sind die Umkleidekabinen?|Where are the changing rooms?
+Das Kaufhaus hat sechs Etagen.|The department store has six floors.
+Die Verkäuferin ist sehr freundlich.|The shop assistant is very friendly.
+Ich nehme ein Stück Kuchen.|I'll have a piece of cake.
+Ein Kilo Tomaten, bitte.|A kilo of tomatoes, please.
+Ich hätte gern 200 Gramm Käse.|I'd like 200 grams of cheese.
+Ich kaufe zwei Liter Milch.|I'm buying two litres of milk.
+Eine Packung Reis kostet zwei Euro.|A packet of rice costs two euros.
+Wir brauchen eine Dose Tomaten.|We need a tin of tomatoes.
+Das kostet 99 Cent.|That costs 99 cents.
+Die Äpfel sind heute im Sonderangebot.|The apples are on special offer today.
+Ich esse Brot mit Butter.|I eat bread and butter.
+Trinkst du Kaffee mit Zucker?|Do you take sugar in your coffee?
+Die Suppe braucht noch Salz.|The soup still needs salt.
+Kannst du mir den Pfeffer geben?|Can you pass me the pepper?
+Heute gibt es Reis mit Gemüse.|Today there is rice with vegetables.
+Die Kinder essen gern Nudeln.|The children like eating pasta.
+Die Tomaten sind sehr frisch.|The tomatoes are very fresh.
+Ich schneide die Zwiebeln.|I'm cutting the onions.
+Als Vorspeise nehme ich einen Salat.|As a starter I'll have a salad.
+Eine Banane hat viel Energie.|A banana has a lot of energy.
+Ich presse frische Orangen.|I'm squeezing fresh oranges.
+Die Birnen sind noch nicht reif.|The pears are not ripe yet.
+Im Juni gibt es Erdbeeren.|In June there are strawberries.
+Heute gibt es Hähnchen mit Reis.|Today there is chicken with rice.
+Ein Brötchen mit Schinken, bitte.|A bread roll with ham, please.
+Am Sonntag essen wir Kuchen.|On Sunday we eat cake.
+Ich esse zu viel Schokolade.|I eat too much chocolate.
+Möchtest du einen Saft?|Would you like a juice?
+Ein Bier, bitte!|A beer, please!
+Möchten Sie Rotwein oder Weißwein?|Would you like red wine or white wine?
+Die Suppe ist zu heiß.|The soup is too hot.
+Heute Abend kommt ein Gewitter.|There will be a thunderstorm this evening.
+Am Morgen gibt es oft Nebel.|There is often fog in the morning.
+Im Sommer essen wir viel Eis.|In summer we eat a lot of ice cream.
+Welche Jahreszeit magst du am liebsten?|Which season do you like best?
+Laut Wetterbericht regnet es morgen.|According to the weather forecast it will rain tomorrow.
+Such dir ein Kleid aus!|Pick out a dress for yourself!
+Die Tasche wiegt fünf Kilo.|The bag weighs five kilos.
+Die Suppe schmeckt sehr gut.|The soup tastes very good.
+Meine Oma backt einen Kuchen.|My grandma is baking a cake.
+Ich schneide das Brot.|I'm cutting the bread.
+Möchtest du den Käse probieren?|Would you like to try the cheese?
+Können Sie 50 Euro wechseln?|Can you change 50 euros?
+Ich friere, mach bitte das Fenster zu.|I'm cold, please close the window.
+Das stimmt nicht.|That's not right.
+Die Bananen sind gelb.|The bananas are yellow.
+Er hat braune Augen.|He has brown eyes.
+Der Himmel ist heute grau.|The sky is grey today.
+Das Kleid ist rosa.|The dress is pink.
+Sie trägt eine orange Jacke.|She is wearing an orange jacket.
+Mir gefällt die lila Bluse.|I like the purple blouse.
+Der Pullover ist sehr bunt.|The jumper is very colourful.
+Das Kleid ist hübsch.|The dress is pretty.
+Die Farbe finde ich hässlich.|I find the colour ugly.
+Sie ist immer sehr modisch.|She is always very fashionable.
+Das Brot ist ganz frisch.|The bread is very fresh.
+Der Kuchen ist lecker!|The cake is delicious!
+Die Erdbeeren sind sehr süß.|The strawberries are very sweet.
+Die Suppe ist zu salzig.|The soup is too salty.
+Das Essen ist sehr scharf.|The food is very spicy.
+Am Abend wird es kühl.|In the evening it gets cool.
+Heute ist es sehr windig.|It's very windy today.
+Am Morgen war es neblig.|It was foggy in the morning.
+Wir haben genug Brot.|We have enough bread.
+Noch einen Kaffee, bitte.|Another coffee, please.
+Ich habe schon gegessen.|I have already eaten.
+Ich habe nur zehn Euro.|I only have ten euros.
+Möchtest du etwas trinken?|Would you like something to drink?
+Ich brauche nichts.|I don't need anything.
+Ist das alles?|Is that everything?
+Wasch dir das Gesicht!|Wash your face!
+Meine Schulter tut weh.|My shoulder hurts.
+Ich habe mir in den Finger geschnitten.|I've cut my finger.
+Mir ist schlecht, ich habe Magenschmerzen.|I feel sick, I have a stomach ache.
+Sein Herz schlägt schnell.|His heart is beating fast.
+Im Winter ist meine Haut trocken.|In winter my skin is dry.
+Die Ärztin nimmt mir Blut ab.|The doctor takes a blood sample from me.
+Der Patient wartet im Wartezimmer.|The patient is waiting in the waiting room.
+Die Patientin hat Fieber.|The patient has a fever.
+Bitte nehmen Sie im Wartezimmer Platz.|Please take a seat in the waiting room.
+Die Sprechstunde ist von 8 bis 12 Uhr.|Surgery hours are from 8 to 12.
+Ich habe morgen einen Termin beim Zahnarzt.|I have an appointment at the dentist tomorrow.
+Die Zahnärztin ist sehr nett.|The dentist is very nice.
+Er liegt mit Grippe im Bett.|He is in bed with flu.
+Ich habe starke Kopfschmerzen.|I have a bad headache.
+Die Salbe hilft gegen die Schmerzen.|The cream helps with the pain.
+Der Arzt gibt mir eine Spritze.|The doctor gives me an injection.
+Ich habe eine Allergie gegen Nüsse.|I have a nut allergy.
+Ruf schnell einen Krankenwagen!|Call an ambulance, quickly!
+Die Untersuchung dauert nicht lange.|The examination doesn't take long.
+Mein Reisepass ist noch fünf Jahre gültig.|My passport is valid for another five years.
+Das Flugzeug landet um 14 Uhr.|The plane lands at 2 pm.
+Der Flug dauert drei Stunden.|The flight takes three hours.
+Wir fahren mit dem Schiff nach Schweden.|We are going to Sweden by ship.
+Ich möchte ein Doppelzimmer für zwei Nächte.|I'd like a double room for two nights.
+Ein Einzelzimmer kostet 70 Euro.|A single room costs 70 euros.
+Den Schlüssel bekommen Sie an der Rezeption.|You get the key at reception.
+Wir buchen ein Zimmer mit Halbpension.|We are booking a room with half board.
+Wir buchen die Reise im Reisebüro.|We are booking the trip at the travel agency.
+Ich schreibe meiner Oma eine Postkarte.|I'm writing my grandma a postcard.
+Ich brauche eine Briefmarke für die Karte.|I need a stamp for the card.
+Ich habe einen Brief bekommen.|I have received a letter.
+Das Paket ist heute angekommen.|The parcel arrived today.
+Vergiss die Sonnencreme nicht!|Don't forget the sun cream!
+Das Hotel hat viele Gäste aus dem Ausland.|The hotel has many guests from abroad.
+Um 10 Uhr beginnt die Stadtführung.|The guided city tour starts at 10.
+Hast du eine Karte von der Stadt?|Do you have a map of the city?
+Machen Sie ein Kreuz in das Kästchen.|Put a cross in the box.
+Das Kind hustet die ganze Nacht.|The child coughs all night.
+Mein Finger blutet.|My finger is bleeding.
+Nehmen Sie die Tabletten nach dem Essen ein.|Take the tablets after meals.
+Die Ärztin verschreibt mir ein Medikament.|The doctor prescribes me some medicine.
+Die Krankenschwester misst das Fieber.|The nurse takes my temperature.
+Ich lege mich kurz hin.|I'll lie down for a moment.
+Er hat sich das Bein gebrochen.|He has broken his leg.
+Das Flugzeug ist pünktlich gelandet.|The plane landed on time.
+Das Flugzeug startet in zehn Minuten.|The plane takes off in ten minutes.
+Ich möchte einen Tisch für vier Personen reservieren.|I'd like to reserve a table for four.
+Im Urlaub erhole ich mich gut.|On holiday I relax well.
+Was soll ich zur Party mitbringen?|What should I bring to the party?
+Wir sonnen uns am Strand.|We are sunbathing on the beach.
+Mir tut der Kopf weh.|My head hurts.
+Ist es schlimm, Herr Doktor?|Is it serious, doctor?
+Er ist am Arm verletzt.|He has injured his arm.
+Ich bin seit Montag erkältet.|I've had a cold since Monday.
+Meine Frau ist schwanger.|My wife is pregnant.
+Das Buch ist sehr dick.|The book is very thick.
+Er ist sehr dünn geworden.|He has become very thin.
+Bist du schon wach?|Are you awake yet?
+Du siehst blass aus.|You look pale.
+Das ist nicht gefährlich.|That's not dangerous.
+Ich bin wieder gesund.|I'm healthy again.
+Nehmen Sie die Tabletten zweimal täglich.|Take the tablets twice a day.
+Ich war einmal in Spanien.|I was in Spain once.
+Wir waren zweimal in Italien.|We have been to Italy twice.
+Wir haben lange gewartet.|We waited a long time.
+Ich komme gegen acht Uhr.|I'll come at about eight.
+Ich trinke Kaffee ohne Zucker.|I drink coffee without sugar.
+Das Geschenk ist für dich.|The present is for you.
+Die Apotheke ist am Sonntag geöffnet.|The pharmacy is open on Sunday.
+Ab Montag arbeite ich wieder.|From Monday I'm working again.
+Wir machen Urlaub am Meer.|We are spending our holiday by the sea.
+Wir wandern gern in den Bergen.|We like hiking in the mountains.
+Mittags esse ich in der Kantine.|At lunchtime I eat in the canteen.
+Die Besprechung beginnt um zehn Uhr.|The meeting starts at ten.
+Er ist gerade in einer Sitzung.|He is in a meeting right now.
+Der Drucker funktioniert nicht.|The printer isn't working.
+Auf meinem Schreibtisch liegen viele Papiere.|There are lots of papers on my desk.
+Hast du ein Blatt Papier für mich?|Do you have a sheet of paper for me?
+Kann ich deinen Kugelschreiber benutzen?|Can I use your pen?
+Schreiben Sie bitte mit Bleistift.|Please write in pencil.
+Schreibt die Wörter ins Heft.|Write the words in your exercise books.
+Die Lehrerin schreibt an die Tafel.|The teacher writes on the board.
+Öffnet das Buch auf Seite 20.|Open the book at page 20.
+Morgen schreiben wir einen Test.|Tomorrow we're writing a test.
+Am Montag haben wir laut Stundenplan Mathe.|According to the timetable we have maths on Monday.
+Mathematik war mein Lieblingsfach.|Maths was my favourite subject.
+Deutsch ist nicht so schwer.|German is not that difficult.
+Sie spricht sehr gut Englisch.|She speaks English very well.
+Meine Tochter geht in die Grundschule.|My daughter goes to primary school.
+Nach der Grundschule geht er aufs Gymnasium.|After primary school he is going to the Gymnasium.
+Die Kinder spielen auf dem Schulhof.|The children play in the school playground.
+Als Kind hatte ich viele Puppen.|As a child I had lots of dolls.
+Wir gehen mit den Kindern auf den Spielplatz.|We are taking the children to the playground.
+Das Geschenk ist für meine Mutter.|The present is for my mother.
+Auf dem Kuchen sind sieben Kerzen.|There are seven candles on the cake.
+Ich fahre mit der Bahn nach Berlin.|I'm going to Berlin by train.
+Die Abfahrt ist um 8:15 Uhr.|Departure is at 8:15.
+Die Ankunft in Wien ist um 12 Uhr.|Arrival in Vienna is at 12.
+Wo ist der Ausgang?|Where is the exit?
+Der Eingang ist um die Ecke.|The entrance is around the corner.
+Fragen Sie an der Auskunft.|Ask at the information desk.
+Ich brauche mehr Informationen.|I need more information.
+Achtung, eine Durchsage!|Attention, an announcement!
+Ihr Platz ist in Wagen 12.|Your seat is in carriage 12.
+Eine Rückfahrkarte nach Köln, bitte.|A return ticket to Cologne, please.
+Du darfst nicht abschreiben!|You mustn't copy!
+Ergänzen Sie die Sätze.|Complete the sentences.
+Markieren Sie die wichtigen Wörter.|Highlight the important words.
+Kannst du das Dokument drucken?|Can you print the document?
+Ich kopiere die Seite für dich.|I'll copy the page for you.
+Das besprechen wir morgen.|We'll discuss that tomorrow.
+Ich habe mich mit Tom verabredet.|I've arranged to meet Tom.
+Geh nicht weg!|Don't go away!
+Machst du beim Spiel mit?|Are you joining in the game?
+Was schenkst du deiner Mutter?|What are you giving your mother?
+Ich gratuliere dir zum Geburtstag!|Happy birthday! (I congratulate you on your birthday)
+Beeil dich, der Bus kommt!|Hurry up, the bus is coming!
+Sie ist ein kluges Mädchen.|She is a clever girl.
+Das war eine dumme Idee.|That was a stupid idea.
+Bist du bereit?|Are you ready?
+Ich bin mit der Arbeit fertig.|I've finished work.
+Ich bin heute sehr beschäftigt.|I'm very busy today.
+Die Arbeit ist anstrengend.|The work is exhausting.
+Ich bin diese Woche krankgeschrieben.|I'm signed off sick this week.
+Letzten Sommer waren wir in Italien.|Last summer we were in Italy.
+Nächste Woche habe ich Urlaub.|Next week I'm on holiday.
+Der Sommer ist vorbei.|The summer is over.
+Meistens fahre ich mit dem Rad.|I usually go by bike.
+Wir gehen selten ins Theater.|We rarely go to the theatre.
+Die Fahrt dauert ungefähr eine Stunde.|The journey takes about an hour.
+Während der Fahrt habe ich gelesen.|I read during the journey.
+Wir sehen uns nachher.|See you later.
+Ruf mich vorher an.|Call me beforehand.
+Einmal Berlin hin und zurück, bitte.|A return to Berlin, please.
+Komm mal her!|Come here a moment!
+Er hat vor Wut die Tür zugeschlagen.|He slammed the door in anger.
+Nach dem Tod ihres Vaters war die Trauer groß.|After her father's death her grief was great.
+Das Spiel macht viel Spaß.|The game is a lot of fun.
+Ich habe keine Lust zu kochen.|I don't feel like cooking.
+Wir haben noch Hoffnung.|We still have hope.
+Man braucht viel Geduld beim Deutschlernen.|You need a lot of patience when learning German.
+Vertrauen ist in einer Freundschaft wichtig.|Trust is important in a friendship.
+Unsere Freundschaft ist mir wichtig.|Our friendship is important to me.
+Sie hatten einen Streit über Geld.|They had an argument about money.
+Er erzählt immer gute Witze.|He always tells good jokes.
+Sie hat ein schönes Lächeln.|She has a lovely smile.
+Sie hatte Tränen in den Augen.|She had tears in her eyes.
+Kinder nutzen Medien immer früher.|Children are using media earlier and earlier.
+Ich habe einen interessanten Artikel gelesen.|I've read an interesting article.
+Um 20 Uhr sehe ich die Nachrichten.|At 8 pm I watch the news.
+Im Radio kam ein Bericht über das Wetter.|There was a report about the weather on the radio.
+Am Sonntag sehe ich gern einen Krimi.|On Sunday I like watching a crime drama.
+Welche Serie schaust du gerade?|Which series are you watching right now?
+Auf welchem Kanal kommt das Spiel?|Which channel is the match on?
+Ich arbeite mit meinem Laptop im Café.|I work on my laptop in the café.
+Mein Sohn spielt auf dem Tablet.|My son is playing on the tablet.
+Die Tastatur hat keine Umlaute.|The keyboard has no umlauts.
+Die Maus funktioniert nicht mehr.|The mouse doesn't work any more.
+Ich schicke dir die Datei per E-Mail.|I'll send you the file by email.
+Im Anhang finden Sie meinen Lebenslauf.|Please find my CV attached.
+Klick auf den Link!|Click on the link!
+Bitte geben Sie Ihren Benutzernamen ein.|Please enter your username.
+Fast jeder hat heute ein Smartphone.|Nearly everyone has a smartphone today.
+Mein Akku ist leer.|My battery is dead.
+Hast du ein Ladegerät für mich?|Do you have a charger for me?
+Danke für deinen Anruf.|Thanks for your call.
+Bitte sprechen Sie auf den Anrufbeantworter.|Please leave a message on the answering machine.
+Ich habe dir auf die Mailbox gesprochen.|I left you a voicemail.
+Schick mir eine SMS!|Send me a text!
+Wir hatten ein langes Gespräch.|We had a long conversation.
+Soziale Netzwerke sind bei Jugendlichen beliebt.|Social networks are popular with young people.
+Sie hat einen Kommentar unter das Foto geschrieben.|She wrote a comment under the photo.
+Sie freut sich über das Geschenk.|She is happy about the present.
+Das Baby lächelt.|The baby is smiling.
+Die Kinder streiten sich oft.|The children often argue.
+Reg dich nicht so auf!|Don't get so worked up!
+Im Unterricht langweilt er sich.|He gets bored in class.
+Ich wundere mich über seine Antwort.|I'm surprised by his answer.
+Der Film hat mich enttäuscht.|The film disappointed me.
+Wir wollen sie zum Geburtstag überraschen.|We want to surprise her on her birthday.
+Ich vertraue dir.|I trust you.
+Bitte verzeih mir!|Please forgive me!
+Klicken Sie hier.|Click here.
+Geben Sie Ihr Passwort ein.|Enter your password.
+Ich kann mich nicht einloggen.|I can't log in.
+Ich habe die Nachricht aus Versehen gelöscht.|I deleted the message by mistake.
+Sie postet jeden Tag ein Foto.|She posts a photo every day.
+Ich chatte abends mit meinen Freunden.|In the evenings I chat with my friends.
+Ich muss mein Handy aufladen.|I need to charge my phone.
+Ich rufe Sie später zurück.|I'll call you back later.
+Kannst du mir das Ticket ausdrucken?|Can you print out the ticket for me?
+Die Zeitung berichtet über den Unfall.|The newspaper reports on the accident.
+Wir schauen uns heute einen Film an.|We're watching a film today.
+Wie hast du das erfahren?|How did you find that out?
+Vor der Prüfung bin ich immer aufgeregt.|I'm always nervous before the exam.
+Das Kind ist sehr ängstlich.|The child is very anxious.
+Ich bin stolz auf dich.|I'm proud of you.
+Er ist eifersüchtig auf seinen Bruder.|He is jealous of his brother.
+Ich bin neugierig, wie der Film endet.|I'm curious how the film ends.
+Sie ist in ihn verliebt.|She is in love with him.
+Bist du mir böse?|Are you angry with me?
+Mein Chef ist sauer auf mich.|My boss is annoyed with me.
+Er ist mit seiner Arbeit unglücklich.|He is unhappy with his job.
+Die Schüler sehen gelangweilt aus.|The pupils look bored.
+Die App ist bei Jugendlichen sehr beliebt.|The app is very popular with young people.
+Der Schauspieler ist sehr bekannt.|The actor is very well known.
+Das sind die aktuellen Nachrichten.|That is the latest news.
+Viele Dokumente sind heute digital.|Many documents are digital today.
+Bist du in sozialen Netzwerken aktiv?|Are you active on social networks?
+Zum Glück ist nichts passiert.|Luckily nothing happened.
+Eigentlich habe ich keine Zeit.|Actually I don't have time.
+Das ist wirklich lustig.|That's really funny.
+Der Film war ziemlich lang.|The film was quite long.
+Ich bin total müde.|I'm totally tired.
+Das Wetter ist furchtbar.|The weather is terrible.
+Die Party war toll!|The party was great!
+Das hast du super gemacht!|You did that really well!
+Der Eintritt kostet für Erwachsene zehn Euro.|Admission costs ten euros for adults.
+Viele Jugendliche spielen Computerspiele.|Many teenagers play computer games.
+Im Park sitzen viele Senioren.|Lots of senior citizens are sitting in the park.
+Zu Weihnachten besuchen wir unsere Verwandten.|At Christmas we visit our relatives.
+Mein Schwiegervater ist Arzt.|My father-in-law is a doctor.
+Meine Schwiegermutter kocht sehr gut.|My mother-in-law cooks very well.
+Mein Neffe ist zwölf Jahre alt.|My nephew is twelve.
+Meine Nichte studiert Medizin.|My niece is studying medicine.
+Er ist ein Bekannter von mir.|He is an acquaintance of mine.
+Sie leben seit fünf Jahren in einer Beziehung.|They have been in a relationship for five years.
+Nach der Trennung ist sie umgezogen.|After the separation she moved.
+Die Scheidung war schwer für die Kinder.|The divorce was hard for the children.
+Als Rentner hat er viel Zeit.|As a pensioner he has a lot of time.
+Die Hochzeit war ein wichtiges Ereignis.|The wedding was an important event.
+In unserem Haus wohnen drei Generationen.|Three generations live in our house.
+Ehrlichkeit ist eine wichtige Eigenschaft.|Honesty is an important quality.
+Sie hat eine sportliche Figur.|She has an athletic figure.
+Bitte nennen Sie Ihren Wohnort.|Please state your place of residence.
+Der Umzug war sehr anstrengend.|The move was very exhausting.
+Als Student habe ich in einer Wohngemeinschaft gewohnt.|As a student I lived in a shared flat.
+Die Kaltmiete beträgt 600 Euro.|The basic rent is 600 euros.
+Die Warmmiete ist 750 Euro.|The rent including heating is 750 euros.
+Die alten Sachen sind auf dem Dachboden.|The old things are in the attic.
+Das Auto steht in der Garage.|The car is in the garage.
+Im Sommer frühstücken wir auf der Terrasse.|In summer we have breakfast on the terrace.
+Im Briefkasten liegt ein Brief für dich.|There's a letter for you in the letterbox.
+Die Fahrräder stehen im Hof.|The bikes are in the courtyard.
+Wo ist hier eine Steckdose?|Where is there a socket here?
+Der Wasserhahn tropft.|The tap is dripping.
+Ich mache das Essen in der Mikrowelle warm.|I'm heating the food in the microwave.
+Kannst du die Spülmaschine ausräumen?|Can you empty the dishwasher?
+Das Wasser im Topf kocht.|The water in the pot is boiling.
+Ich brate die Eier in der Pfanne.|I'm frying the eggs in the pan.
+Stell die Teller auf den Tisch.|Put the plates on the table.
+Möchtest du eine Tasse Tee?|Would you like a cup of tea?
+Das Messer ist sehr scharf.|The knife is very sharp.
+Kinder essen oft mit der Gabel.|Children often eat with a fork.
+Ich brauche einen Löffel für die Suppe.|I need a spoon for the soup.
+Im Bad hängt ein großer Spiegel.|There's a big mirror in the bathroom.
+Vergiss dein Handtuch nicht!|Don't forget your towel!
+Auf dem Sofa liegen viele Kissen.|There are lots of cushions on the sofa.
+Mach bitte die Vorhänge zu.|Please close the curtains.
+Ich habe viele Pflanzen auf dem Balkon.|I have lots of plants on the balcony.
+Sie haben ihre Kinder streng erzogen.|They brought up their children strictly.
+Sie haben sich letztes Jahr getrennt.|They split up last year.
+Meine Eltern haben sich scheiden lassen.|My parents got divorced.
+Ich erinnere mich gut an meine Schulzeit.|I remember my school days well.
+Ich habe meine Kindheit in Kandy verbracht.|I spent my childhood in Kandy.
+Sie ähnelt ihrer Mutter sehr.|She looks very much like her mother.
+Ich verstehe mich gut mit meiner Schwester.|I get on well with my sister.
+Mein bester Freund ist nach Berlin weggezogen.|My best friend moved away to Berlin.
+Wir renovieren gerade die Küche.|We are renovating the kitchen at the moment.
+Wir streichen das Schlafzimmer blau.|We are painting the bedroom blue.
+Sie hat die Wohnung schön eingerichtet.|She has furnished the flat nicely.
+Ich hänge die Wäsche auf.|I'm hanging up the washing.
+Wer wäscht heute ab?|Who is washing up today?
+Am Samstag staubsauge ich die Wohnung.|On Saturday I vacuum the flat.
+Kannst du meine Blumen gießen?|Can you water my flowers?
+Er brät das Fleisch in der Pfanne.|He is frying the meat in the pan.
+Die laute Musik stört mich.|The loud music disturbs me.
+Sie hat lange blonde Haare.|She has long blond hair.
+Er hat glatte schwarze Haare.|He has straight black hair.
+Er ist ein attraktiver Mann.|He is an attractive man.
+Mein Bruder ist sehr sportlich.|My brother is very sporty.
+Sie ist ein offener Mensch.|She is an open person.
+Die Lehrerin ist sehr geduldig.|The teacher is very patient.
+Sei nicht so ungeduldig!|Don't be so impatient!
+Er ist ein zuverlässiger Kollege.|He is a reliable colleague.
+Das ist sehr lieb von dir.|That's very kind of you.
+Der Verkäufer war unfreundlich.|The salesman was unfriendly.
+Das war sehr unhöflich.|That was very rude.
+Mein Onkel ist sehr witzig.|My uncle is very funny.
+Warum bist du so ernst?|Why are you so serious?
+Er ist manchmal egoistisch.|He is selfish sometimes.
+Seine Großeltern sind schon tot.|His grandparents are already dead.
+Zahlen Sie zusammen oder getrennt?|Are you paying together or separately?
+Die Geschwister sehen sich ähnlich.|The siblings look alike.
+Wir haben verschiedene Interessen.|We have different interests.
+Bevor ich zur Arbeit gehe, frühstücke ich.|Before I go to work, I have breakfast.
+Seitdem wohne ich in Hamburg.|I've lived in Hamburg since then.
+Inzwischen spreche ich ganz gut Deutsch.|By now I speak German quite well.
+Der Kurs hat zwölf Teilnehmer.|The course has twelve participants.
+Jede Teilnehmerin bekommt ein Zertifikat.|Every participant gets a certificate.
+Der Kursleiter erklärt die Grammatik sehr gut.|The course instructor explains grammar very well.
+Heute beginnen wir mit Lektion 5.|Today we start unit 5.
+Welches Niveau hat der Kurs?|What level is the course?
+Nach dieser Stufe kommt B1.|After this level comes B1.
+Ich lerne jeden Tag neuen Wortschatz.|I learn new vocabulary every day.
+Was ist die Bedeutung von diesem Wort?|What is the meaning of this word?
+Ich mache noch viele Fehler.|I still make lots of mistakes.
+Können Sie ein Beispiel geben?|Can you give an example?
+Lesen Sie den Text und beantworten Sie die Fragen.|Read the text and answer the questions.
+Meine Muttersprache ist Tamil.|My native language is Tamil.
+Deutsch ist meine zweite Fremdsprache.|German is my second foreign language.
+Ich bin im dritten Semester.|I'm in my third semester.
+Die Vorlesung beginnt um 9 Uhr.|The lecture starts at 9.
+Sie hat ein Stipendium bekommen.|She received a scholarship.
+Zweimal pro Woche geht er in die Berufsschule.|He goes to vocational school twice a week.
+Unsere Firma sucht zwei Azubis.|Our company is looking for two apprentices.
+Er macht eine Lehre als Elektriker.|He's doing an apprenticeship as an electrician.
+Sie braucht einen Anwalt.|She needs a lawyer.
+Meine Schwester arbeitet als Anwältin.|My sister works as a lawyer.
+Ich habe morgen einen Termin beim Friseur.|I have an appointment at the hairdresser's tomorrow.
+Die Friseurin schneidet mir die Haare.|The hairdresser cuts my hair.
+Der Bäcker steht um drei Uhr auf.|The baker gets up at three.
+Der Kellner bringt die Speisekarte.|The waiter brings the menu.
+Die Kellnerin ist sehr freundlich.|The waitress is very friendly.
+Wir brauchen einen Elektriker.|We need an electrician.
+Der Maler streicht die Wände.|The painter is painting the walls.
+Der Bauer hat viele Kühe.|The farmer has lots of cows.
+Er arbeitet als Journalist bei einer Zeitung.|He works as a journalist at a newspaper.
+Der Erzieher spielt mit den Kindern.|The nursery teacher plays with the children.
+Sie arbeitet als Altenpflegerin.|She works as a carer for the elderly.
+Der Beamte prüft meinen Pass.|The official checks my passport.
+Er ist Angestellter bei einer Bank.|He is an employee at a bank.
+Der Schauspieler ist sehr berühmt.|The actor is very famous.
+Der Sänger singt auf Englisch.|The singer sings in English.
+Wissenschaftler forschen an einem neuen Medikament.|Scientists are researching a new medicine.
+Mein Mann ist Informatiker.|My husband is a computer scientist.
+In welcher Branche arbeiten Sie?|Which industry do you work in?
+Ich arbeite diese Woche in der Nachtschicht.|I'm on the night shift this week.
+Mein Arbeitstag beginnt um acht.|My working day starts at eight.
+Das Auto ist in der Werkstatt.|The car is at the garage.
+Er arbeitet in einer Fabrik.|He works in a factory.
+Der Handwerker bringt sein Werkzeug mit.|The tradesman brings his tools.
+Die Maschine ist kaputt.|The machine is broken.
+Mein Vater hat mir das Schwimmen beigebracht.|My father taught me to swim.
+Ich schlage das Wort im Wörterbuch nach.|I look the word up in the dictionary.
+Kannst du mir den Brief übersetzen?|Can you translate the letter for me?
+Bitte beantworten Sie die Fragen.|Please answer the questions.
+Wie spricht man das aus?|How do you pronounce that?
+Ich kann mich nicht konzentrieren.|I can't concentrate.
+Ich habe den Fehler nicht gemerkt.|I didn't notice the mistake.
+Er ist leider durch die Prüfung gefallen.|Unfortunately he failed the exam.
+Sie forscht an der Universität.|She does research at the university.
+Die Firma stellt Autos her.|The company makes cars.
+Sie leitet ein kleines Team.|She manages a small team.
+Werden Sie schon bedient?|Are you being served?
+Die Firma bildet jedes Jahr drei Lehrlinge aus.|The company trains three apprentices every year.
+Ich informiere mich über Sprachkurse.|I'm finding out about language courses.
+Sie spricht fließend Englisch.|She speaks fluent English.
+Niemand spricht perfekt.|Nobody speaks perfectly.
+Bitte sprechen Sie deutlich.|Please speak clearly.
+Das ist genau richtig.|That's exactly right.
+Die Grammatik ist kompliziert.|The grammar is complicated.
+Die Erklärung ist gut verständlich.|The explanation is easy to understand.
+Der Kurs ist sehr intensiv.|The course is very intensive.
+Sie hat einen kreativen Beruf.|She has a creative job.
+Die Arbeit ist körperlich anstrengend.|The work is physically demanding.
+Ich bin an Technik interessiert.|I'm interested in technology.
+Er ist für das Team verantwortlich.|He is responsible for the team.
+Sie studiert und arbeitet nebenbei.|She studies and works on the side.
+Außerdem spreche ich Englisch.|Besides, I speak English.
+Ich lerne Deutsch, denn ich will in Deutschland arbeiten.|I'm learning German because I want to work in Germany.
+Er ist nicht Lehrer, sondern Arzt.|He's not a teacher but a doctor.
+Ich habe Zeit, also komme ich mit.|I have time, so I'll come along.
+Ich weiß nicht, ob er kommt.|I don't know whether he's coming.
+Ich war krank, darum war ich nicht im Kurs.|I was ill, that's why I wasn't in class.
+Ich spreche sowohl Englisch als auch Deutsch.|I speak both English and German.
+Wir fahren entweder mit dem Zug oder mit dem Auto.|We'll go either by train or by car.
+Er spricht weder Französisch noch Spanisch.|He speaks neither French nor Spanish.
+Umweltschutz ist mir sehr wichtig.|Protecting the environment is very important to me.
+Die Verschmutzung der Meere ist ein großes Problem.|Pollution of the oceans is a big problem.
+Autos tragen zur Umweltverschmutzung bei.|Cars contribute to pollution.
+Kartoffelschalen kommen in den Biomüll.|Potato peel goes in the organic waste.
+Die Zeitungen kommen ins Altpapier.|The newspapers go in the paper recycling.
+Diese Verpackung ist aus Plastik.|This packaging is made of plastic.
+Recycling spart Rohstoffe.|Recycling saves raw materials.
+Öl ist ein wichtiger Rohstoff.|Oil is an important raw material.
+Auf dem Dach haben wir Sonnenenergie.|We have solar energy on the roof.
+Bei dieser Hitze kann ich nicht schlafen.|I can't sleep in this heat.
+Die Kälte im Winter macht mir nichts aus.|The cold in winter doesn't bother me.
+Nach dem Regen gab es Überschwemmungen.|After the rain there were floods.
+Der Sturm hat viele Bäume umgeworfen.|The storm knocked down many trees.
+Die Erde wird immer wärmer.|The earth is getting warmer and warmer.
+Ich möchte die ganze Welt sehen.|I'd like to see the whole world.
+Am Morgen singen die Vögel.|In the morning the birds sing.
+Auf der Wiese stehen Kühe.|There are cows in the meadow.
+Meine Tochter reitet gern auf Pferden.|My daughter loves horse riding.
+Der Bauer hat viele Schweine.|The farmer has lots of pigs.
+Die Hühner legen jeden Tag Eier.|The hens lay eggs every day.
+Auf dem Deich stehen viele Schafe.|There are lots of sheep on the dyke.
+Die Kinder spielen auf der Wiese.|The children are playing in the meadow.
+Der Bauer arbeitet auf dem Feld.|The farmer is working in the field.
+Hinter dem Dorf ist ein kleiner Hügel.|There is a small hill behind the village.
+Das Dorf liegt in einem Tal.|The village is in a valley.
+Wir machen ein Picknick am Ufer.|We are having a picnic on the bank.
+In der Wüste regnet es selten.|It rarely rains in the desert.
+Am Strand liegen viele Steine.|There are many stones on the beach.
+Die Kinder spielen im Sand.|The children are playing in the sand.
+Der Sonnenuntergang war wunderschön.|The sunset was beautiful.
+Wir wünschen Ihnen einen schönen Aufenthalt.|We wish you a pleasant stay.
+Wir haben in einer kleinen Pension übernachtet.|We stayed in a small guesthouse.
+Wir mieten eine Ferienwohnung an der Ostsee.|We are renting a holiday flat on the Baltic coast.
+Die Reiseleiterin zeigt uns die Altstadt.|The tour guide shows us the old town.
+Die Altstadt ist sehr schön.|The old town is very beautiful.
+Wir besichtigen ein altes Schloss.|We are visiting an old castle.
+Auf dem Berg steht eine Burg.|There is a castle on the mountain.
+Der Kölner Dom ist sehr berühmt.|Cologne Cathedral is very famous.
+In der Stadt gibt es viele Denkmäler.|There are many monuments in the city.
+Der Eintritt ist frei.|Admission is free.
+Wir hatten auf der Autobahn eine Panne.|We broke down on the motorway.
+Am Flughafen müssen wir durch den Zoll.|At the airport we have to go through customs.
+In Deutschland recycelt man viel.|People recycle a lot in Germany.
+Wir versuchen, Plastik zu vermeiden.|We try to avoid plastic.
+Der Sturm hat das Dach zerstört.|The storm destroyed the roof.
+Wir müssen die Wälder retten.|We have to save the forests.
+Schalte das Licht aus, wenn du gehst.|Switch off the light when you leave.
+Kannst du die Heizung einschalten?|Can you switch on the heating?
+Im Frühling blühen die Bäume.|In spring the trees bloom.
+Wir besichtigen heute den Dom.|Today we are visiting the cathedral.
+Ohne Navi verfahre ich mich immer.|Without a satnav I always get lost.
+Hast du die Tür abgeschlossen?|Did you lock the door?
+Ich packe zuerst den Koffer aus.|First I unpack the suitcase.
+Im Urlaub sind wir jeden Tag getaucht.|On holiday we went diving every day.
+Wir sind über den See gesegelt.|We sailed across the lake.
+Wir haben am See gezeltet.|We camped by the lake.
+Der Flug hat sich um eine Stunde verspätet.|The flight was delayed by an hour.
+Wir möchten nachhaltig leben.|We want to live sustainably.
+Ökologische Produkte sind oft teurer.|Ecological products are often more expensive.
+Ich kaufe biologisches Gemüse.|I buy organic vegetables.
+Diese Pflanze ist giftig.|This plant is poisonous.
+Im Wald leben viele wilde Tiere.|Many wild animals live in the forest.
+Im Wald war es ganz still.|It was very quiet in the forest.
+Das Wetter war herrlich.|The weather was glorious.
+Die Fahrt war ziemlich abenteuerlich.|The journey was quite an adventure.
+Das Schloss ist sehr berühmt.|The castle is very famous.
+Am Anfang war alles fremd für mich.|At first everything was strange to me.
+Was ist typisch für dein Land?|What is typical of your country?
+Die Pension war sauber und preiswert.|The guesthouse was clean and good value.
+Das Hotel ist leider ausgebucht.|Unfortunately the hotel is fully booked.
+Mein Koffer ist weg!|My suitcase is gone!
+Wann bist du zurück?|When are you back?
+Ich finde meinen Pass nirgends.|I can't find my passport anywhere.
+Ich habe den Schlüssel irgendwo hingelegt.|I put the key down somewhere.
+Dort drüben ist der Strand.|The beach is over there.
+Wie komme ich dorthin?|How do I get there?
+Trotz des Regens sind wir gewandert.|We went hiking despite the rain.
+Wegen des Streiks fährt kein Zug.|Because of the strike, no trains are running.
+Für meine Fitness gehe ich dreimal pro Woche laufen.|For my fitness I go running three times a week.
+Welche Sportart machst du am liebsten?|Which sport do you like best?
+Am Sonntag hat sie einen Wettkampf.|She has a competition on Sunday.
+Die Mannschaft hat die Meisterschaft gewonnen.|The team won the championship.
+Nach dem Sieg haben wir gefeiert.|We celebrated after the win.
+Die Niederlage war bitter.|The defeat was bitter.
+Er hat zwei Tore geschossen.|He scored two goals.
+Der Spieler ist verletzt.|The player is injured.
+Unser Trainer ist sehr streng.|Our coach is very strict.
+Die Fans singen im Stadion.|The fans are singing in the stadium.
+Das Stadion hat 50.000 Plätze.|The stadium has 50,000 seats.
+Wir treffen uns auf dem Sportplatz.|We meet at the sports ground.
+Im Winter trainieren wir in der Halle.|In winter we train in the hall.
+Ich bin Mitglied im Tennisverein.|I am a member of the tennis club.
+Nach dem Training tun mir die Muskeln weh.|My muscles hurt after training.
+Er hat viel Kraft.|He is very strong.
+Ausreichend Schlaf ist wichtig für die Gesundheit.|Enough sleep is important for your health.
+Obst hat viele Vitamine.|Fruit has lots of vitamins.
+Das Essen hat zu viel Fett.|The food has too much fat.
+Eine Cola hat viele Kalorien.|A cola has lots of calories.
+Viele Kinder haben Übergewicht.|Many children are overweight.
+Er raucht zehn Zigaretten am Tag.|He smokes ten cigarettes a day.
+Ich trinke keinen Alkohol.|I don't drink alcohol.
+Rauchen ist eine schlechte Gewohnheit.|Smoking is a bad habit.
+Yoga ist gut zur Entspannung.|Yoga is good for relaxation.
+Wandern ist meine liebste Freizeitaktivität.|Hiking is my favourite leisure activity.
+Gehen Sie regelmäßig zur Vorsorge.|Go for regular check-ups.
+Für die Reise brauche ich eine Impfung.|I need a vaccination for the trip.
+Die Operation ist gut gelaufen.|The operation went well.
+Sein Arm ist in Gips.|His arm is in plaster.
+Hast du ein Pflaster für mich?|Do you have a plaster for me?
+Ich habe die Absicht, in Deutschland zu bleiben.|I intend to stay in Germany.
+Das war eine schwierige Entscheidung.|That was a difficult decision.
+Ich wünsche dir viel Erfolg!|I wish you every success!
+Sie möchte Karriere machen.|She wants to have a career.
+Familienplanung ist bei uns noch kein Thema.|Starting a family isn't on the cards for us yet.
+Du musst dich mehr anstrengen.|You need to make more effort.
+Am Wochenende entspanne ich mich.|At the weekend I relax.
+Ich ernähre mich gesund.|I eat healthily.
+Er hat ein Tor geschossen.|He scored a goal.
+Wirf mir den Ball zu!|Throw me the ball!
+Der Hund springt über den Zaun.|The dog jumps over the fence.
+Sie reitet seit ihrer Kindheit.|She has been riding since childhood.
+Im Winter fahren wir Ski.|In winter we go skiing.
+Die Kinder turnen in der Halle.|The children do gymnastics in the hall.
+Vor dem Training wärmen wir uns auf.|We warm up before training.
+Das Knie muss operiert werden.|The knee needs an operation.
+Haben Sie Ihr Kind impfen lassen?|Have you had your child vaccinated?
+Die Wunde heilt gut.|The wound is healing well.
+Ich habe mich für den Kurs entschieden.|I've decided on the course.
+Er hat sich einen Traum erfüllt.|He fulfilled a dream.
+Ich möchte mein Deutsch verbessern.|I want to improve my German.
+Ich bereite das Essen vor.|I'm preparing the meal.
+Pommes sind sehr fettig.|Chips are very greasy.
+Eine ausgewogene Ernährung ist wichtig.|A balanced diet is important.
+Trinken Sie ausreichend Wasser.|Drink enough water.
+Mein Opa ist noch sehr aktiv.|My grandpa is still very active.
+Nach dem Marathon war ich erschöpft.|After the marathon I was exhausted.
+Sie ist sehr ehrgeizig.|She is very ambitious.
+Er spielt professionell Fußball.|He plays football professionally.
+Das Spiel endete unentschieden.|The match ended in a draw.
+Mein zukünftiger Chef ist sehr nett.|My future boss is very nice.
+Ich möchte möglichst schnell B1 schaffen.|I want to reach B1 as quickly as possible.
+Wahrscheinlich ziehen wir nächstes Jahr um.|We'll probably move next year.
+Das schaffst du bestimmt!|You'll definitely manage that!
+Hoffentlich bestehe ich die Prüfung.|Hopefully I'll pass the exam.
+Ich habe vorhin mit ihm telefoniert.|I spoke to him on the phone a moment ago.
+Demnächst beginne ich einen neuen Kurs.|I'm starting a new course soon.
+Eines Tages möchte ich ein Haus kaufen.|One day I'd like to buy a house.
+Spätestens um acht bin ich zu Hause.|I'll be home by eight at the latest.
+Ich komme frühestens am Montag.|I'm coming on Monday at the earliest.
+Ich trinke lieber Tee.|I prefer tea.
+Am liebsten spiele ich Tennis.|I like playing tennis best.
+Ich habe flexible Arbeitszeiten.|I have flexible working hours.
+Bei uns gibt es Gleitzeit.|We have flexitime.
+Zweimal pro Woche arbeite ich im Homeoffice.|Twice a week I work from home.
+Die Probezeit dauert sechs Monate.|The probation period lasts six months.
+Ich habe 30 Tage Urlaubsanspruch.|I'm entitled to 30 days' holiday.
+Welche Qualifikationen haben Sie?|What qualifications do you have?
+Gute Deutschkenntnisse sind Voraussetzung.|Good German is a requirement.
+Ich habe fünf Jahre Berufserfahrung.|I have five years' work experience.
+Meine Stärke ist die Teamarbeit.|My strength is teamwork.
+Was sind Ihre Schwächen?|What are your weaknesses?
+Ich arbeite gern im Team.|I like working in a team.
+In welcher Abteilung arbeiten Sie?|Which department do you work in?
+Der Betrieb hat 200 Mitarbeiter.|The company has 200 employees.
+Sie arbeitet bei einem großen Unternehmen.|She works for a large company.
+Wir haben einen neuen Auftrag bekommen.|We have received a new order.
+Das Projekt dauert ein Jahr.|The project lasts a year.
+Die Gewerkschaft fordert mehr Lohn.|The union is demanding higher wages.
+Wegen des Streiks fahren keine Busse.|Because of the strike there are no buses.
+Die Arbeitslosigkeit ist gesunken.|Unemployment has fallen.
+Mein Einkommen reicht zum Leben.|My income is enough to live on.
+Ich möchte eine Gehaltserhöhung.|I'd like a pay rise.
+Am Jahresende gibt es einen Bonus.|There's a bonus at the end of the year.
+Wo ist der nächste Geldautomat?|Where's the nearest cash machine?
+Ich habe kein Bargeld dabei.|I don't have any cash on me.
+Hast du eine Münze für den Einkaufswagen?|Do you have a coin for the trolley?
+Kannst du mir einen Zehn-Euro-Schein wechseln?|Can you change a ten-euro note for me?
+Kann ich mit EC-Karte zahlen?|Can I pay by debit card?
+Geben Sie bitte Ihre Geheimzahl ein.|Please enter your PIN.
+Ich drucke meinen Kontoauszug aus.|I print out my bank statement.
+Wir brauchen einen Kredit für das Haus.|We need a loan for the house.
+Die Zinsen sind gerade niedrig.|Interest rates are low at the moment.
+Bitte überweisen Sie den Betrag bis Freitag.|Please transfer the amount by Friday.
+Ich habe eine Mahnung bekommen.|I've received a payment reminder.
+Ich habe eine Reklamation.|I'd like to make a complaint.
+Das Gerät funktioniert nicht mehr.|The device no longer works.
+Wir schicken Ihnen sofort Ersatz.|We'll send you a replacement straight away.
+Die Rücksendung ist kostenlos.|Returns are free.
+Das war ein Missverständnis.|That was a misunderstanding.
+Wir verhandeln über das Gehalt.|We are negotiating the salary.
+Sie wurde zur Abteilungsleiterin befördert.|She was promoted to head of department.
+Die Firma hat 50 Mitarbeiter entlassen.|The company laid off 50 employees.
+Die Piloten streiken heute.|The pilots are on strike today.
+Ich hebe 100 Euro ab.|I'm withdrawing 100 euros.
+Ich zahle das Geld auf mein Konto ein.|I'm paying the money into my account.
+Das Geld reicht nicht.|The money isn't enough.
+Ich möchte diesen Toaster reklamieren.|I'd like to complain about this toaster.
+Wir ersetzen Ihnen das kaputte Gerät.|We'll replace the broken device.
+Bitte teilen Sie uns Ihre neue Adresse mit.|Please let us know your new address.
+Bitte bestätigen Sie den Termin.|Please confirm the appointment.
+Wir müssen das Treffen verschieben.|We have to postpone the meeting.
+Ich nehme die Stelle an.|I'm accepting the job.
+Der Kunde verlangt sein Geld zurück.|The customer is demanding his money back.
+Ich bedanke mich für Ihre Hilfe.|Thank you for your help.
+Ich bin zeitlich flexibel.|I'm flexible with my time.
+Wir suchen teamfähige Mitarbeiter.|We are looking for team players.
+Sie sind belastbar und zuverlässig.|You can work under pressure and are reliable.
+Ich bin sehr motiviert.|I'm very motivated.
+Er ist gut qualifiziert.|He is well qualified.
+Wir suchen eine erfahrene Köchin.|We are looking for an experienced cook.
+Ich bin bei einer Bank angestellt.|I'm employed at a bank.
+Das ist nicht gerecht.|That's not fair.
+Er ist sehr reich.|He is very rich.
+Viele Menschen sind arm.|Many people are poor.
+Die Hotline ist kostenpflichtig.|There is a charge for the hotline.
+Der Preis ist inklusive Mehrwertsteuer.|The price includes VAT.
+Das Paket war beschädigt.|The parcel was damaged.
+Der Fernseher ist defekt.|The TV is broken.
+Ich brauche dringend einen Termin.|I urgently need an appointment.
+Bitte zahlen Sie innerhalb von zwei Wochen.|Please pay within two weeks.
+Ich habe bereits bezahlt.|I have already paid.
+Stattdessen bekam ich einen Gutschein.|Instead I got a voucher.
+Ansonsten ist alles in Ordnung.|Otherwise everything is fine.
+Sie interessiert sich für moderne Kunst.|She is interested in modern art.
+Der Künstler stellt seine Bilder aus.|The artist is exhibiting his paintings.
+Das Gemälde hängt im Museum.|The painting hangs in the museum.
+Wir gehen heute Abend in die Oper.|We are going to the opera tonight.
+Das Orchester spielt Beethoven.|The orchestra is playing Beethoven.
+Die Schauspieler stehen auf der Bühne.|The actors are on stage.
+Die Vorstellung beginnt um 20 Uhr.|The performance starts at 8 pm.
+Das Publikum hat lange geklatscht.|The audience clapped for a long time.
+Ich lese gerade einen spannenden Roman.|I'm reading an exciting novel at the moment.
+Goethe ist ein berühmter Schriftsteller.|Goethe is a famous writer.
+Die Kinder lernen ein Gedicht.|The children are learning a poem.
+Im Sommer fahren wir auf ein Musikfestival.|In summer we are going to a music festival.
+In Köln feiert man Karneval.|In Cologne people celebrate carnival.
+Weihnachten feiern wir mit der Familie.|We celebrate Christmas with the family.
+An Ostern suchen die Kinder Eier.|At Easter the children look for eggs.
+An Silvester gibt es ein Feuerwerk.|There are fireworks on New Year's Eve.
+Das ist ein alter Brauch.|That is an old custom.
+Andere Länder, andere Sitten.|Other countries, other customs.
+Der Glaube ist für sie sehr wichtig.|Her faith is very important to her.
+Am Freitag geht er in die Moschee.|On Friday he goes to the mosque.
+In der Stadt gibt es einen Hindu-Tempel.|There's a Hindu temple in the city.
+In Deutschland gibt es mehrere Minderheiten.|There are several minorities in Germany.
+Die Herkunft spielt keine Rolle.|Origin doesn't matter.
+Migration verändert die Gesellschaft.|Migration changes society.
+Viele Flüchtlinge lernen Deutsch.|Many refugees are learning German.
+Gleichheit vor dem Gesetz ist ein Grundrecht.|Equality before the law is a basic right.
+Diskriminierung ist verboten.|Discrimination is prohibited.
+Armut ist ein großes Problem.|Poverty is a big problem.
+Reichtum macht nicht immer glücklich.|Wealth doesn't always make you happy.
+Die Arbeitswelt verändert sich schnell.|The world of work is changing fast.
+Die Technik entwickelt sich sehr schnell.|Technology is developing very fast.
+Das ist eine gute Entwicklung.|That is a good development.
+Der Politiker hält eine Rede.|The politician is giving a speech.
+Die Rede war sehr lang.|The speech was very long.
+Die Wähler haben entschieden.|The voters have decided.
+Jede Stimme zählt.|Every vote counts.
+Der Minister hat ein neues Gesetz vorgestellt.|The minister has presented a new law.
+Die Ministerin besucht die Schule.|The minister is visiting the school.
+Tausende Menschen kamen zur Demonstration.|Thousands of people came to the demonstration.
+Die Gemeinde baut einen neuen Kindergarten.|The municipality is building a new nursery.
+Danke für deine Hilfe!|Thanks for your help!
+Die Organisation lebt von Spenden.|The organisation depends on donations.
+Sie arbeitet für eine internationale Organisation.|She works for an international organisation.
+Der Film hat gute Kritiken bekommen.|The film got good reviews.
+Die wirtschaftliche Lage ist schwierig.|The economic situation is difficult.
+Die Wirtschaft wächst.|The economy is growing.
+Das Museum stellt Bilder von Picasso aus.|The museum is exhibiting paintings by Picasso.
+Am Ende hat das Publikum laut geklatscht.|At the end the audience clapped loudly.
+Die Band tritt heute Abend auf.|The band is performing tonight.
+Sie glaubt an Gott.|She believes in God.
+Er betet jeden Tag.|He prays every day.
+Wir respektieren andere Meinungen.|We respect other opinions.
+Ich akzeptiere deine Entscheidung.|I accept your decision.
+Die Menschen fordern mehr Klimaschutz.|People are demanding more climate protection.
+Wir spenden jedes Jahr für Kinder in Not.|We donate to children in need every year.
+Sie setzt sich für Frauenrechte ein.|She stands up for women's rights.
+Die Stadt hat sich sehr verändert.|The city has changed a lot.
+Das Kind entwickelt sich gut.|The child is developing well.
+Die Medien beeinflussen unsere Meinung.|The media influence our opinion.
+Das Parlament stimmt heute über das Gesetz ab.|Parliament votes on the law today.
+Er behauptet, dass er recht hat.|He claims that he is right.
+In der Stadt herrscht Chaos.|Chaos reigns in the city.
+Wer hat das Telefon erfunden?|Who invented the telephone?
+Die Stadt hat ein großes kulturelles Angebot.|The city has a wide range of cultural activities.
+Meine Eltern sind sehr religiös.|My parents are very religious.
+Weihnachten ist ein christliches Fest.|Christmas is a Christian festival.
+Sie kommt aus einer muslimischen Familie.|She comes from a Muslim family.
+In Berlin gibt es ein jüdisches Museum.|There is a Jewish museum in Berlin.
+Das ist ein gesellschaftliches Problem.|That is a social problem.
+Die wirtschaftliche Situation ist gut.|The economic situation is good.
+Fremdenfeindliche Parolen sind inakzeptabel.|Xenophobic slogans are unacceptable.
+Berlin ist eine multikulturelle Stadt.|Berlin is a multicultural city.
+Sie arbeitet ehrenamtlich im Altenheim.|She volunteers at the old people's home.
+Das Thema ist sehr umstritten.|The topic is very controversial.
+Heute ist ein nationaler Feiertag.|Today is a national holiday.
+Er hört gern klassische Musik.|He likes listening to classical music.
+Das Lied ist weltweit bekannt.|The song is known worldwide.
+Meiner Meinung nach ist das richtig.|In my opinion that is right.
+Ich bin dagegen.|I'm against it.
+Die meisten sind dafür.|Most people are in favour.
+Es regnet, deswegen bleiben wir zu Hause.|It's raining, that's why we're staying home.
+Das Konzert war gut, jedoch zu teuer.|The concert was good, but too expensive.
+Das Essen war gut, allerdings etwas teuer.|The food was good, though a little expensive.
+Der Absender steht oben links.|The sender's address goes at the top left.
+Schreiben Sie den Namen des Empfängers auf den Umschlag.|Write the recipient's name on the envelope.
+Ich brauche einen Umschlag für den Brief.|I need an envelope for the letter.
+Wir haben eine wichtige Mitteilung für Sie.|We have an important message for you.
+Ich habe eine Bitte an Sie.|I have a request for you.
+Vielen Dank für Ihre schnelle Antwort.|Many thanks for your quick reply.
+Herzlichen Glückwunsch zur Hochzeit!|Congratulations on your wedding!
+Die Feier beginnt um 19 Uhr.|The celebration starts at 7 pm.
+Das Treffen findet am Montag statt.|The meeting takes place on Monday.
+Die Veranstaltung ist kostenlos.|The event is free.
+Zu welchem Anlass feiert ihr?|What's the occasion for your party?
+Ich habe heute Abend eine Verabredung.|I have a date this evening.
+Aus diesem Grund kann ich nicht kommen.|For this reason I can't come.
+Was ist die Ursache für das Problem?|What is the cause of the problem?
+Das hat negative Folgen.|That has negative consequences.
+Zu welchem Zweck brauchen Sie die Bescheinigung?|What do you need the certificate for?
+Die Situation ist schwierig.|The situation is difficult.
+In diesem Fall rufen Sie bitte an.|In that case please call.
+Das ist eine Ausnahme.|That is an exception.
+Ich halte mich an die Regeln.|I stick to the rules.
+Ende Mai ziehe ich um.|I'm moving at the end of May.
+Am Anfang war alles neu.|At the beginning everything was new.
+Ich komme Mitte Juni.|I'm coming in mid-June.
+Die Hälfte der Teilnehmer kommt aus Asien.|Half of the participants come from Asia.
+Wir wohnen in einem ruhigen Viertel.|We live in a quiet district.
+Wir haben eine Menge Arbeit.|We have a lot of work.
+Die Zahl der Teilnehmer steigt.|The number of participants is rising.
+Der erste Teil war leicht.|The first part was easy.
+Welche Art von Musik hörst du gern?|What kind of music do you like?
+Ich muss noch ein paar Sachen erledigen.|I still have a few things to do.
+Wie heißt das Ding auf Deutsch?|What's that thing called in German?
+Bei Gelegenheit rufe ich dich an.|I'll call you when I get the chance.
+Ich habe keine Ahnung.|I have no idea.
+Ich hatte einen guten Eindruck.|I had a good impression.
+Sag mir die Wahrheit!|Tell me the truth!
+In diesem Zusammenhang möchte ich fragen ...|In this context I would like to ask ...
+Ich möchte mich nach dem Preis erkundigen.|I'd like to enquire about the price.
+Ich habe für Samstag zugesagt.|I've said yes for Saturday.
+Melde dich, wenn du angekommen bist!|Get in touch when you've arrived!
+Ich lege eine Kopie meines Zeugnisses bei.|I'm enclosing a copy of my certificate.
+Ich leite dir die E-Mail weiter.|I'll forward you the email.
+Ich habe Ihren Brief erhalten.|I have received your letter.
+Ich möchte darauf hinweisen, dass ...|I'd like to point out that ...
+So etwas kommt nicht wieder vor.|Something like that won't happen again.
+Wir müssen das noch klären.|We still have to sort that out.
+Ich muss noch einiges erledigen.|I still have a few things to do.
+Wer organisiert die Party?|Who is organising the party?
+Beschreiben Sie Ihre Wohnung.|Describe your flat.
+Begründen Sie Ihre Meinung.|Give reasons for your opinion.
+Sie hat das Problem nicht erwähnt.|She didn't mention the problem.
+Nennen Sie zwei Beispiele.|Name two examples.
+Kannst du den Text kurz zusammenfassen?|Can you summarise the text briefly?
+Herzliche Grüße aus Berlin!|Warm greetings from Berlin!
+Ich möchte Sie persönlich kennenlernen.|I'd like to meet you personally.
+Bitte antworten Sie schriftlich.|Please reply in writing.
+Die mündliche Prüfung ist am Nachmittag.|The oral exam is in the afternoon.
+Ich bin telefonisch erreichbar.|I can be reached by phone.
+Ab 18 Uhr bin ich erreichbar.|I can be reached from 6 pm.
+Ich freue mich auf eine baldige Antwort.|I look forward to an early reply.
+Beiliegend finden Sie meinen Lebenslauf.|Please find my CV enclosed.
+Natürlich helfe ich dir.|Of course I'll help you.
+Danke! – Gern geschehen.|Thanks! – You're welcome.
+Übrigens, hast du schon gehört?|By the way, have you heard?
+Ich kann nicht kommen, ich bin nämlich krank.|I can't come, you see I'm ill.
+Falls du Fragen hast, ruf mich an.|If you have questions, call me.
+Ich melde mich, sobald ich zu Hause bin.|I'll get in touch as soon as I'm home.
+Es regnete, sodass wir zu Hause blieben.|It rained, so we stayed at home.
+Er ging, ohne dass er sich verabschiedete.|He left without saying goodbye.
+Statt eines Briefes schreibe ich eine E-Mail.|Instead of a letter I'm writing an email.
+Bezüglich Ihrer Anfrage kann ich Ihnen mitteilen ...|Regarding your enquiry, I can tell you ...
+Könnte ich bitte die Speisekarte haben?|Could I have the menu, please?
+Als Vorspeise nehme ich die Suppe.|As a starter I'll have the soup.
+Als Hauptgericht empfehle ich den Fisch.|For the main course I recommend the fish.
+Möchten Sie noch eine Nachspeise?|Would you like a dessert?
+Welche Zutaten brauchen wir?|Which ingredients do we need?
+Für den Kuchen brauche ich 500 Gramm Mehl.|I need 500 grams of flour for the cake.
+Brate das Gemüse in etwas Öl.|Fry the vegetables in a little oil.
+Der Salat braucht noch Essig.|The salad still needs vinegar.
+Die Soße ist sehr lecker.|The sauce is delicious.
+In der indischen Küche benutzt man viele Gewürze.|Indian cooking uses lots of spices.
+Ich mag keinen Knoblauch.|I don't like garlic.
+Karotten sind gut für die Augen.|Carrots are good for your eyes.
+Ich mache einen Gurkensalat.|I'm making a cucumber salad.
+Die rote Paprika ist süß.|The red pepper is sweet.
+Ich esse gern Nüsse.|I like eating nuts.
+Zum Frühstück esse ich Joghurt mit Obst.|For breakfast I eat yoghurt with fruit.
+Möchten Sie den Kuchen mit Sahne?|Would you like the cake with cream?
+Ich esse kein Rindfleisch.|I don't eat beef.
+Viele Muslime essen kein Schweinefleisch.|Many Muslims don't eat pork.
+Mittags essen wir schnell am Imbiss.|At lunchtime we grab something quick at the snack bar.
+Das Frühstück ist die wichtigste Mahlzeit.|Breakfast is the most important meal.
+Ich habe großen Durst.|I'm very thirsty.
+Hast du Hunger?|Are you hungry?
+Guten Appetit!|Enjoy your meal!
+In Deutschland gibt man etwa zehn Prozent Trinkgeld.|In Germany you tip about ten per cent.
+Die Preise sind um fünf Prozent gestiegen.|Prices have risen by five per cent.
+Mein Lieblingsort ist der Strand.|My favourite place is the beach.
+Meine Interessen sind Lesen und Reisen.|My interests are reading and travelling.
+Fotografieren ist meine Leidenschaft.|Photography is my passion.
+Spielst du ein Instrument?|Do you play an instrument?
+Ich singe im Kirchenchor.|I sing in the church choir.
+Meine Lieblingsband spielt nächste Woche in Hamburg.|My favourite band is playing in Hamburg next week.
+Das Lied kenne ich.|I know that song.
+Als Kind habe ich viele Comics gelesen.|As a child I read lots of comics.
+Er spielt jeden Abend Computerspiele.|He plays computer games every evening.
+Habt ihr ein Haustier?|Do you have a pet?
+Wir arbeiten in Gruppen.|We work in groups.
+Die Grafik zeigt, wie viele Menschen Sport treiben.|The chart shows how many people do sport.
+Laut Statistik lesen Frauen mehr als Männer.|According to statistics women read more than men.
+Was ist der Inhalt des Textes?|What is the content of the text?
+In der Einleitung nennen Sie das Thema.|In the introduction you state the topic.
+Zum Schluss sage ich meine Meinung.|Finally I give my opinion.
+Was ist der Unterschied zwischen den Ländern?|What is the difference between the countries?
+Wir haben viele Gemeinsamkeiten.|We have a lot in common.
+Ich stelle Ihnen heute mein Thema vor.|Today I'm presenting my topic to you.
+Wir präsentieren unsere Ergebnisse.|We are presenting our results.
+Die Grafik stellt die Ergebnisse dar.|The chart shows the results.
+Der Anteil beträgt 30 Prozent.|The proportion is 30 per cent.
+Man kann zwei Gruppen unterscheiden.|You can distinguish two groups.
+Die Länder unterscheiden sich stark.|The countries differ greatly.
+Mein Sohn sammelt Briefmarken.|My son collects stamps.
+Die Kinder basteln Sterne für Weihnachten.|The children are making stars for Christmas.
+Meine Oma strickt mir einen Schal.|My grandma is knitting me a scarf.
+Am Wochenende grillen wir im Garten.|At the weekend we're having a barbecue in the garden.
+Würz die Suppe mit Salz und Pfeffer.|Season the soup with salt and pepper.
+Mischen Sie Mehl und Zucker.|Mix flour and sugar.
+Rühr die Soße langsam um.|Stir the sauce slowly.
+Ich schäle die Kartoffeln.|I'm peeling the potatoes.
+Ich wärme die Suppe von gestern auf.|I'm heating up yesterday's soup.
+Meine Schwester lebt vegan.|My sister is vegan.
+Danke, ich bin satt.|Thanks, I'm full.
+Nach dem Sport bin ich immer hungrig.|I'm always hungry after sport.
+Die Kinder sind durstig.|The children are thirsty.
+Sushi ist roher Fisch.|Sushi is raw fish.
+Ich esse gern gekochte Eier.|I like boiled eggs.
+Zum Mittagessen gibt es gebratenen Fisch.|There's fried fish for lunch.
+Der Kaffee ist sehr bitter.|The coffee is very bitter.
+Das Curry ist mild.|The curry is mild.
+Wir kaufen regionale Produkte.|We buy regional products.
+Insgesamt haben 500 Personen teilgenommen.|In total 500 people took part.
+Im Vergleich zu Sri Lanka ist es hier kalt.|Compared to Sri Lanka it's cold here.
+Im Gegensatz zu mir ist mein Bruder sehr ruhig.|In contrast to me, my brother is very quiet.
+Erstens ist es billig.|Firstly it's cheap.
+Zweitens ist es gesund.|Secondly it's healthy.
+Schließlich haben wir uns geeinigt.|Finally we agreed.
+Zuletzt möchte ich noch etwas sagen.|Lastly I'd like to say something.
+Besonders gut gefällt mir das Essen.|I especially like the food.
+Vor allem junge Leute nutzen die App.|Above all young people use the app.
+Etwa die Hälfte ist dafür.|About half are in favour.
+Fast alle haben ein Handy.|Almost everyone has a mobile.
+Ich habe kaum Zeit.|I hardly have any time.
+Ich verstehe deinen Standpunkt.|I understand your point of view.
+Ich bin anderer Ansicht.|I have a different view.
+Auf dem Tisch liegen verschiedene Gegenstände.|There are various objects on the table.
+Wir haben eine Einigung gefunden.|We have reached an agreement.
+Wir müssen einen Kompromiss finden.|We have to find a compromise.
+Gibt es eine Alternative?|Is there an alternative?
+Die Planung der Feier dauert lange.|Planning the party takes a long time.
+Die Vorbereitungen laufen gut.|The preparations are going well.
+Wir müssen noch über die Aufgabenverteilung sprechen.|We still need to talk about who does what.
+Wir planen eine Überraschungsparty für Tom.|We're planning a surprise party for Tom.
+Am Sonntag machen wir ein Picknick im Park.|On Sunday we're having a picnic in the park.
+Zum Abschied gibt es ein Essen.|There will be a meal to say goodbye.
+Unser Budget ist 200 Euro.|Our budget is 200 euros.
+Unser Treffpunkt ist vor dem Bahnhof.|Our meeting point is in front of the station.
+Eltern haben eine große Verantwortung.|Parents have a great responsibility.
+Das Risiko ist zu groß.|The risk is too great.
+Das Internet hat auch Gefahren.|The internet also has dangers.
+Welchen Nutzen hat das?|What's the benefit of that?
+Der Standard ist hier sehr hoch.|The standard here is very high.
+Geld spielt keine Rolle.|Money is no object.
+Unter einer Bedingung komme ich mit.|I'll come along on one condition.
+Ich habe da meine Zweifel.|I have my doubts about that.
+Der Vorschlag fand viel Zustimmung.|The suggestion met with a lot of approval.
+Du hast recht.|You're right.
+Das Argument überzeugt mich nicht.|The argument doesn't convince me.
+Ich bezweifle, dass das funktioniert.|I doubt that will work.
+Ich befürchte, wir haben keine Zeit.|I fear we don't have time.
+Ich möchte betonen, dass das wichtig ist.|I'd like to stress that this is important.
+Darf ich kurz unterbrechen?|May I interrupt for a moment?
+Lass mich bitte ausreden!|Please let me finish!
+Hör mir bitte zu!|Please listen to me!
+Wir verteilen die Aufgaben.|We'll divide up the tasks.
+Ich besorge die Getränke.|I'll get the drinks.
+Wir haben abgemacht, dass jeder etwas mitbringt.|We agreed that everyone brings something.
+Wir müssen noch das Datum festlegen.|We still have to fix the date.
+Wir treffen uns um acht.|We're meeting at eight.
+Hat alles geklappt?|Did everything work out?
+Sag mir bitte Bescheid, ob du kommst.|Please let me know if you're coming.
+Jeder beteiligt sich mit zehn Euro.|Everyone contributes ten euros.
+Ich bevorzuge den Samstag.|I prefer Saturday.
+Ich zweifle nicht daran.|I don't doubt it.
+Einverstanden!|Agreed!
+Das ist eine sinnvolle Idee.|That's a sensible idea.
+Das ist doch sinnlos.|That's pointless.
+Das ist ein vernünftiger Vorschlag.|That's a reasonable suggestion.
+Das Wörterbuch ist sehr nützlich.|The dictionary is very useful.
+Ist das wirklich notwendig?|Is that really necessary?
+Das ist nicht nötig.|That's not necessary.
+Diese Diskussion ist überflüssig.|This discussion is unnecessary.
+Das finde ich sehr positiv.|I find that very positive.
+Das hat auch negative Seiten.|That also has negative sides.
+Ist der Plan realistisch?|Is the plan realistic?
+Das ist unmöglich.|That's impossible.
+Das ist nicht wahr!|That's not true!
+Klar, das machen wir!|Sure, let's do that!
+Offensichtlich hat er keine Lust.|Obviously he doesn't feel like it.
+Das ist tatsächlich passiert.|That actually happened.
+Ich bin eher dagegen.|I'm rather against it.
+Das machen wir lieber nicht.|We'd better not do that.
+Das sehe ich genauso.|I see it the same way.
+Schönes Wochenende! – Danke, ebenfalls!|Have a nice weekend! – Thanks, you too!
+Ich komme jedenfalls mit.|I'm coming along in any case.
+Beeil dich, sonst verpassen wir den Zug.|Hurry up, otherwise we'll miss the train.
+Alle kommen außer Tom.|Everyone is coming except Tom.
+Je früher wir anfangen, desto besser.|The sooner we start, the better.
+Das ist zwar teuer, aber sehr gut.|It's expensive, it's true, but very good.
+Er spricht nicht nur Deutsch, sondern auch Französisch.|He speaks not only German but also French.
+Einige Leute sind schon da.|Some people are already here.
+Ich habe mehrere Vorschläge.|I have several suggestions.
+Beide Ideen sind gut.|Both ideas are good.
+Jeder bringt etwas mit.|Everyone brings something.
+Niemand hat Zeit.|Nobody has time.
+Kann jemand helfen?|Can somebody help?
+Das Grundgesetz ist die Verfassung Deutschlands.|The Basic Law is Germany's constitution.
+Das Parlament beschließt die Gesetze.|Parliament passes the laws.
+Die Abgeordneten sitzen im Bundestag.|The members of parliament sit in the Bundestag.
+Die Bundesregierung hat ein neues Gesetz geplant.|The federal government has planned a new law.
+Jedes Bundesland hat eine Landesregierung.|Every federal state has a state government.
+Der Ministerpräsident leitet die Landesregierung.|The state premier heads the state government.
+Der Bürgermeister eröffnet das Fest.|The mayor opens the festival.
+Die Bundestagswahl ist alle vier Jahre.|The federal election is every four years.
+Bei Kommunalwahlen dürfen auch EU-Bürger wählen.|EU citizens may also vote in local elections.
+Im Wahlkampf gibt es viele Plakate.|During the election campaign there are lots of posters.
+Zwei Parteien bilden eine Koalition.|Two parties form a coalition.
+Welchen Kandidaten wählst du?|Which candidate are you voting for?
+Die Verwaltung ist im Rathaus.|The administration is in the town hall.
+Ruf die Polizei!|Call the police!
+Der Richter hat ein Urteil gesprochen.|The judge has given a verdict.
+Das Urteil ist gerecht.|The verdict is fair.
+Für Falschparken muss man eine Strafe zahlen.|You have to pay a fine for parking illegally.
+Diebstahl ist ein Verbrechen.|Theft is a crime.
+Der Dieb hat mein Fahrrad gestohlen.|The thief stole my bike.
+Gibt es Zeugen für den Unfall?|Are there witnesses to the accident?
+Sicherheit ist wichtig.|Safety is important.
+In Deutschland gilt Religionsfreiheit.|Freedom of religion applies in Germany.
+Pressefreiheit ist ein Grundrecht.|Freedom of the press is a basic right.
+Die Menschenrechte gelten für alle.|Human rights apply to everyone.
+Die Sozialversicherung schützt bei Krankheit und im Alter.|Social insurance protects you in illness and old age.
+Die Arbeitslosenversicherung zahlt, wenn man keine Arbeit hat.|Unemployment insurance pays if you have no work.
+Die Pflegeversicherung hilft alten Menschen.|Long-term care insurance helps old people.
+Im 20. Jahrhundert gab es zwei Weltkriege.|In the 20th century there were two world wars.
+Das Haus steht seit Jahrzehnten leer.|The house has been empty for decades.
+Die Bundesrepublik Deutschland wurde 1949 gegründet.|The Federal Republic of Germany was founded in 1949.
+Nach dem Krieg kam die Teilung Deutschlands.|After the war came the division of Germany.
+Der Mauerfall war am 9. November 1989.|The Berlin Wall fell on 9 November 1989.
+Nach der Wende ist er nach Westdeutschland gezogen.|After reunification he moved to West Germany.
+Leipzig liegt im Osten Deutschlands.|Leipzig is in the east of Germany.
+Köln liegt im Westen.|Cologne is in the west.
+Hamburg liegt im Norden.|Hamburg is in the north.
+München liegt im Süden.|Munich is in the south.
+Berlin hat fast vier Millionen Einwohner.|Berlin has nearly four million inhabitants.
+Deutschland hat etwa 84 Millionen Einwohner.|Germany has about 84 million inhabitants.
+Deutschland hat neun Nachbarstaaten.|Germany has nine neighbouring countries.
+Die Währung in Deutschland ist der Euro.|The currency in Germany is the euro.
+Das Wappen zeigt einen Adler.|The coat of arms shows an eagle.
+Der 3. Oktober ist der deutsche Nationalfeiertag.|3 October is the German national holiday.
+Der Bundestag hat das Gesetz beschlossen.|The Bundestag passed the law.
+Die Parteien bilden eine Regierung.|The parties form a government.
+Die Abgeordneten vertreten das Volk.|The members of parliament represent the people.
+Die Verfassung garantiert die Meinungsfreiheit.|The constitution guarantees freedom of speech.
+Wer stiehlt, wird bestraft.|Anyone who steals is punished.
+Man hat mir die Tasche gestohlen.|My bag has been stolen.
+Ich habe den Diebstahl angezeigt.|I reported the theft.
+Nach dem Krieg wurde Deutschland geteilt.|After the war Germany was divided.
+Viele Menschen sind aus der DDR geflohen.|Many people fled from the GDR.
+Die Mauer wurde 1961 gebaut.|The Wall was built in 1961.
+Der Krieg endete 1945.|The war ended in 1945.
+Das Denkmal erinnert an die Opfer.|The memorial commemorates the victims.
+Im Nationalsozialismus wurden Juden verfolgt.|Jews were persecuted under National Socialism.
+Millionen Menschen wurden ermordet.|Millions of people were murdered.
+1945 wurde das Land befreit.|In 1945 the country was liberated.
+Seine Eltern sind 1970 eingewandert.|His parents immigrated in 1970.
+Sie ist nach Kanada ausgewandert.|She emigrated to Canada.
+Er möchte sich einbürgern lassen.|He wants to become a citizen.
+Ich habe die deutsche Staatsangehörigkeit.|I have German citizenship.
+Viele ausländische Studenten studieren hier.|Many foreign students study here.
+Das ist eine staatliche Schule.|That is a state school.
+Deutschland ist ein föderaler Staat.|Germany is a federal state.
+Ich bin gesetzlich krankenversichert.|I have statutory health insurance.
+Das ist illegal.|That is illegal.
+Ist das in Deutschland legal?|Is that legal in Germany?
+Die Gerichte sind unabhängig.|The courts are independent.
+Das ist ein historischer Tag.|That is a historic day.
+Polen liegt östlich von Deutschland.|Poland is east of Germany.
+Frankreich liegt westlich von Deutschland.|France is west of Germany.
+Dänemark liegt nördlich von Deutschland.|Denmark is north of Germany.
+Österreich liegt südlich von Deutschland.|Austria is south of Germany.
+Wir haben eine gemeinsame Geschichte.|We have a shared history.
+Für das Konto brauche ich eine Meldebescheinigung.|I need a certificate of registration for the account.
+Bitte zeigen Sie Ihren Personalausweis.|Please show your identity card.
+Ich mache gerade den Führerschein.|I'm taking driving lessons at the moment.
+Bringen Sie bitte Ihre Geburtsurkunde mit.|Please bring your birth certificate.
+Brauchen Sie das Original oder eine Kopie?|Do you need the original or a copy?
+Bitte bringen Sie das Original mit.|Please bring the original.
+Bitte gehen Sie zu Schalter 3.|Please go to counter 3.
+Wie sind die Öffnungszeiten?|What are the opening hours?
+Die Wartezeit beträgt etwa eine Stunde.|The waiting time is about an hour.
+Der Sachbearbeiter prüft meinen Antrag.|The case worker is checking my application.
+Dafür brauchen Sie eine Genehmigung.|You need a permit for that.
+Ich habe eine Arbeitserlaubnis bekommen.|I have been given a work permit.
+Er hat die deutsche Staatsbürgerschaft.|He has German citizenship.
+Die Kinder sind über die Familienversicherung versichert.|The children are insured through family cover.
+In Deutschland hat fast jeder eine Haftpflichtversicherung.|Nearly everyone in Germany has liability insurance.
+Der Beitrag wird jeden Monat abgebucht.|The fee is debited every month.
+Ich habe noch keinen Bescheid bekommen.|I haven't received a notice yet.
+Jeder Haushalt zahlt den Rundfunkbeitrag.|Every household pays the TV and radio licence fee.
+In unserem Haushalt leben vier Personen.|Four people live in our household.
+Mein Mann nimmt ein Jahr Elternzeit.|My husband is taking a year of parental leave.
+Während der Elternzeit bekommt man Elterngeld.|During parental leave you receive parental allowance.
+Unsere Tochter geht in die Kita.|Our daughter goes to daycare.
+Es ist schwer, einen Kitaplatz zu finden.|It's hard to find a daycare place.
+Die Beratung ist kostenlos.|The advice is free.
+Gehen Sie zur Beratungsstelle der Stadt.|Go to the city's advice centre.
+Die Polizeiwache ist am Marktplatz.|The police station is on the market square.
+Ruf die Feuerwehr!|Call the fire brigade!
+Die Nummer für den Notruf ist 112.|The emergency number is 112.
+Mülltrennung ist in Deutschland Pflicht.|Waste separation is compulsory in Germany.
+Von 22 bis 6 Uhr ist Ruhezeit.|From 10 pm to 6 am are quiet hours.
+Der Lärm von der Baustelle stört mich.|The noise from the building site bothers me.
+Wegen einer Baustelle ist die Straße gesperrt.|The road is closed because of roadworks.
+Wegen der Umleitung kommt der Bus später.|The bus is late because of the diversion.
+Ich habe einen Strafzettel bekommen.|I got a parking ticket.
+Die Prüfungsvorbereitung dauert drei Monate.|Exam preparation takes three months.
+Mach vor der Prüfung einen Modelltest.|Do a practice test before the exam.
+Lesen Sie die Anleitung genau.|Read the instructions carefully.
+Schreiben Sie die Lösungen auf den Antwortbogen.|Write the answers on the answer sheet.
+Für B1 braucht man 60 Prozent der Punktzahl.|For B1 you need 60 per cent of the score.
+Die Bewertung kommt nach vier Wochen.|The marks come after four weeks.
+Im Teil Sprechen arbeitet man mit einem Partner.|In the speaking part you work with a partner.
+Im Teil Schreiben schreibt man eine E-Mail.|In the writing part you write an email.
+Vor dem Umzug ins Ausland muss man sich abmelden.|Before moving abroad you have to deregister.
+Bitte legen Sie Ihren Ausweis vor.|Please show your ID.
+Geben Sie den Antrag am Schalter ab.|Hand in the application at the counter.
+Ihr Antrag wird bearbeitet.|Your application is being processed.
+Der Antrag wurde genehmigt.|The application was approved.
+Wir prüfen Ihre Unterlagen.|We are checking your documents.
+Sie müssen Deutschkenntnisse nachweisen.|You have to prove your knowledge of German.
+Ist dein Fahrrad versichert?|Is your bike insured?
+Die Miete wird am Monatsanfang abgebucht.|The rent is debited at the start of the month.
+Die Mitarbeiterin berät mich gut.|The employee gives me good advice.
+Wenden Sie sich bitte an die Information.|Please contact the information desk.
+Tragen Sie Ihren Namen hier ein.|Enter your name here.
+Lösen Sie die Aufgaben in 30 Minuten.|Complete the tasks in 30 minutes.
+Du kannst dich auf mich verlassen.|You can rely on me.
+Pass gut auf!|Pay close attention!
+Brauchen Sie eine amtliche Übersetzung?|Do you need an official translation?
+Bitte legen Sie eine beglaubigte Kopie vor.|Please present a certified copy.
+Die Unterlagen sind nicht vollständig.|The documents are not complete.
+Ihr Pass ist ungültig.|Your passport is invalid.
+Mein Visum ist abgelaufen.|My visa has expired.
+Sie sind verpflichtet, sich anzumelden.|You are obliged to register.
+Die Teilnahme ist freiwillig.|Participation is voluntary.
+Der Kurs ist obligatorisch.|The course is compulsory.
+Sind Sie gesetzlich versichert?|Do you have statutory insurance?
+Meine Oma ist verwitwet.|My grandma is widowed.
+Anschließend gehen Sie zu Zimmer 12.|Afterwards go to room 12.
+Melden Sie sich rechtzeitig an.|Register in good time.
+Das ist nur eine vorläufige Bescheinigung.|That's only a provisional certificate.
+Ihr Ergebnis ist ausgezeichnet.|Your result is excellent.
+Alle Teile sind bestanden.|All parts have been passed.
