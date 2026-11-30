@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useStore, wordStatus } from "@/components/Store";
 import { schedule, fmtIvl, dayKey } from "@/lib/srs";
 import { SpeakButton, speak } from "@/components/Audio";
-import { DeWord, Forms, ArticleHint, deFull, Example, UmlautBar } from "@/components/Word";
+import { DeWord, Forms, ArticleHint, deFull, Example, UmlautBar, HlWord, ARTS } from "@/components/Word";
+import { artCue, retryHint } from "@/lib/hints";
 import { checkTyped } from "@/lib/check";
 import { checkMeaning, pickChoices } from "@/lib/choices";
 import { useKeys } from "@/components/useKeys";
@@ -22,6 +23,8 @@ export default function Learn() {
   const [dontKnow, setDontKnow] = useState(false);
   // Multiple choice: shown after a wrong typed answer or "I don't know". mc = {opts, picked}
   const [mc, setMc] = useState(null);
+  // Right noun, wrong article + a rule that helps: one more try with the rule. art = {hint, picked}
+  const [art, setArt] = useState(null);
   const inputRef = useRef(null);
   const stateRef = useRef(state); stateRef.current = state;
 
@@ -48,7 +51,7 @@ export default function Learn() {
 
   useEffect(() => { setSession(build()); /* eslint-disable-next-line */ }, []);
   const w = session?.cur ? derived.byId[session.cur] : null;
-  useEffect(() => { setShown(false); setTyped(""); setTypedRes(null); setDontKnow(false); setMc(null); if (w && session.dir === "de" && state.settings.autoSpeak) speak(deFull(w)); /* eslint-disable-next-line */ }, [session?.cur, session?.done]);
+  useEffect(() => { setShown(false); setTyped(""); setTypedRes(null); setDontKnow(false); setMc(null); setArt(null); if (w && session.dir === "de" && state.settings.autoSpeak) speak(deFull(w)); /* eslint-disable-next-line */ }, [session?.cur, session?.done]);
 
   // Typed answer: DE->EN checks the English meaning (+5), EN->DE the German word (+10/+5/+2).
   // A wrong answer doesn't reveal yet: it offers multiple choice first.
@@ -57,7 +60,20 @@ export default function Learn() {
     if (session.dir === "de") { const m = checkMeaning(typed, w); r = { score: m?.ok ? 10 : 0, pts: m?.ok ? 5 : 0, note: m?.note || "Not quite." }; if (m?.ok) r.note = r.note.replace("+10", "+5"); }
     else { r = checkTyped(typed, w) || { score: 0, note: "Not quite." }; r.pts = r.score; if (!r.score) r.note = "Not quite. Pick the right one:"; }
     setTypedRes(r);
+    if (r.score === 2 && session.dir === "en" && w.t === "n") {
+      const said = typed.trim().split(/\s+/)[0].toLowerCase();
+      const hint = retryHint(artCue(w, data.words), ARTS.includes(said) ? said : null);
+      if (hint) { setArt({ hint, wrong: ARTS.includes(said) ? said : null, picked: null }); return; }
+    }
     if (r.score) reveal(); else openChoices();
+  };
+  // Points stay at +2 (right word) either way; the second try is for learning the rule
+  const pickArt = (a) => {
+    if (!art || art.picked || a === art.wrong) return;
+    const ok = a === w.art;
+    setArt({ ...art, picked: a });
+    setTypedRes(r => ({ ...r, note: ok ? `Richtig, it's ${w.art} ${w.de}. +2` : `Not quite: it's ${w.art} ${w.de}. +2 for the word` }));
+    reveal();
   };
   const openChoices = () => setMc({ opts: pickChoices(w, data.words, session.dir, derived.curWeek), picked: null });
   const giveUp = () => { if (!mc) return openChoices(); setDontKnow(true); reveal(); };
@@ -78,6 +94,7 @@ export default function Learn() {
   };
   useKeys((e) => {
     if (!w) return;
+    if (art && !shown) { if ("123".includes(e.key)) pickArt(ARTS[+e.key - 1]); return; }
     if (mc && !shown) {
       if ("12345".includes(e.key)) pick(+e.key - 1);
       else if (e.key.toLowerCase() === "d") giveUp();
@@ -134,7 +151,7 @@ export default function Learn() {
             <>
               <div className="big">{w.en}</div>
               <div className="muted small">Say it in German{w.t === "n" ? " with the article" : ""}, or type it for points</div>
-              {!shown && !mc && (
+              {!shown && !mc && !art && (
                 <>
                   <form className="typebox" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) checkAnswer(); }}>
                     <input ref={inputRef} type="text" placeholder={w.t === "n" ? "e.g. der Tisch (optional)" : "Type the German (optional)"} value={typed}
@@ -144,7 +161,16 @@ export default function Learn() {
                   <UmlautBar inputRef={inputRef} onInsert={setTyped} />
                 </>
               )}
-              {typedRes && <div className={"typeres s" + typedRes.score}>{typed && <span className="muted" style={{ fontWeight: 400 }}>You typed “{typed}”. </span>}{typedRes.note}</div>}
+              {typedRes && <div className={"typeres s" + typedRes.score}>{typed && <span className="muted" style={{ fontWeight: 400 }}>You typed “{typed}”. </span>}{art && !art.picked ? (art.wrong ? "Right word, wrong article." : "Right word, but it needs its article.") : typedRes.note}</div>}
+              {art && !shown && (
+                <>
+                  <div className="big"><span className="muted">___</span> <HlWord w={w} cue={artCue(w, data.words)} on={artCue(w, data.words)?.fits} /></div>
+                  <div className="hint retry">💡 {art.hint} Which article?</div>
+                  <div className="artpick">
+                    {ARTS.map(a => <button key={a} className={"btn " + a + (art.wrong === a ? " picked-no" : "")} disabled={art.wrong === a} onClick={() => pickArt(a)}>{a}</button>)}
+                  </div>
+                </>
+              )}
             </>
           )}
           {mc && (
@@ -174,7 +200,7 @@ export default function Learn() {
             </div>
           )}
         </div>
-        {!shown && mc ? (
+        {!shown && art ? null : !shown && mc ? (
           <div className="row" style={{ justifyContent: "center", marginTop: 8 }}>
             <button key="still" className="btn ghost" onClick={giveUp}>I still don't know</button>
           </div>

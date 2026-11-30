@@ -199,6 +199,11 @@ label.field > * { margin-top: 4px; }
 .ex { font-style: italic; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
 .divider { width: 100%; border: 0; border-top: 1px solid var(--line); margin: 16px 0; }
 .hint { margin: 10px auto 0; padding: 10px 14px; background: var(--soft); border-radius: 12px; max-width: 520px; text-align: left; font-size: 14px; }
+/* ending that decides the article (article hints); accent, not der/die/das colours */
+mark.hl { color: var(--accent); background: var(--accent-soft); border-bottom: 3px solid var(--accent); border-radius: 4px; padding: 0 2px; animation: hlIn .5s ease; }
+@keyframes hlIn { from { background: transparent; border-bottom-color: transparent; } }
+.hint.retry { border-left: 3px solid var(--accent); }
+.artpick { display: flex; gap: 8px; justify-content: center; margin-top: 10px; }
 .hint.exception { background: color-mix(in srgb, var(--warn) 14%, var(--panel)); }
 .speak { border: 0; background: var(--soft); color: var(--muted); width: 34px; height: 34px; border-radius: 50%; display: inline-grid; place-items: center; cursor: pointer; transition: color .15s, background .15s; flex: none; }
 .speak.sm { width: 26px; height: 26px; margin-left: 6px; vertical-align: middle; }

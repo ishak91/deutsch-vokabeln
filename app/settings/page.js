@@ -42,6 +42,10 @@ export default function Settings() {
             <select value={s.sentLevel || "E"} onChange={(e) => updateSettings({ sentLevel: e.target.value, sentRun: "" })}>
               <option value="E">Easy (A1)</option><option value="M">Medium (A2)</option><option value="H">Hard (B1)</option>
             </select></label>
+          <label className="field">Highlight article endings after
+            <select value={s.hintDelay ?? 5} onChange={(e) => updateSettings({ hintDelay: +e.target.value })}>
+              <option value="0">Off</option><option value="3">3 seconds</option><option value="5">5 seconds</option><option value="10">10 seconds</option>
+            </select></label>
           <label className="field">Current week
             <select value={s.weekOverride || ""} onChange={(e) => updateSettings({ weekOverride: e.target.value ? +e.target.value : null })}>
               <option value="">Auto from date (week {derived.dateWeek})</option>
