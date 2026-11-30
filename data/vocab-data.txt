@@ -94,6 +94,141 @@ w|früh|early|Ich stehe früh auf.
 w|spät|late|Es ist schon spät.
 n|der|Montag|Montage|Monday|Am Montag arbeite ich.
 n|der|Sonntag|Sonntage|Sunday|Am Sonntag schlafe ich lange.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|der|Vormittag|Vormittage|late morning (before noon)|Am Vormittag arbeite ich zu Hause.
+n|der|Mittag|Mittage|noon, midday|Am Mittag esse ich in der Kantine.
+n|der|Nachmittag|Nachmittage|afternoon|Am Nachmittag gehe ich spazieren.
+n|die|Stunde|Stunden|hour|Der Kurs dauert zwei Stunden.
+n|die|Minute|Minuten|minute|Warte bitte fünf Minuten.
+n|die|Sekunde|Sekunden|second|Einen Moment, nur eine Sekunde!
+n|der|Monat|Monate|month|Ich lerne seit einem Monat Deutsch.
+n|die|Uhrzeit|Uhrzeiten|time (on the clock)|Welche Uhrzeit passt dir?
+n|das|Datum|Daten|date|Welches Datum haben wir heute?
+n|der|Dienstag|Dienstage|Tuesday|Am Dienstag habe ich Deutschkurs.
+n|der|Mittwoch|Mittwoche|Wednesday|Am Mittwoch gehe ich schwimmen.
+n|der|Donnerstag|Donnerstage|Thursday|Am Donnerstag kommt meine Mutter.
+n|der|Freitag|Freitage|Friday|Am Freitag gehen wir ins Kino.
+n|der|Samstag|Samstage|Saturday|Am Samstag kaufe ich ein.
+n|der|Januar|-|January|Im Januar ist es sehr kalt.|All months are der
+n|der|Februar|-|February|Der Februar ist kurz.|All months are der
+n|der|März|-|March|Im März beginnt der Frühling.|All months are der
+n|der|April|-|April|Mein Geburtstag ist im April.|All months are der
+n|der|Mai|-|May|Im Mai ist es oft schön.|All months are der
+n|der|Juni|-|June|Im Juni fahren wir ans Meer.|All months are der
+n|der|Juli|-|July|Im Juli sind Sommerferien.|All months are der
+n|der|August|-|August|Im August ist es heiß.|All months are der
+n|der|September|-|September|Im September beginnt die Schule.|All months are der
+n|der|Oktober|-|October|Im Oktober regnet es oft.|All months are der
+n|der|November|-|November|Der November ist grau.|All months are der
+n|der|Dezember|-|December|Im Dezember feiern wir Weihnachten.|All months are der
+n|der|Herr|Herren|Mr; gentleman|Guten Tag, Herr Schmidt!
+n|der|Opa|Opas|grandpa|Mein Opa ist 80 Jahre alt.
+n|die|Oma|Omas|grandma|Meine Oma backt gern Kuchen.
+n|der|Großvater|Großväter|grandfather|Mein Großvater kommt aus Italien.
+n|die|Großmutter|Großmütter|grandmother|Meine Großmutter wohnt bei uns.
+n|das|Baby|Babys|baby|Das Baby schläft.|Children are neutral: das Kind, das Baby
+n|der|Enkel|Enkel|grandson; grandchild|Sie hat drei Enkel.
+n|die|Enkelin|Enkelinnen|granddaughter|Ihre Enkelin ist zwei Jahre alt.
+n|der|Cousin|Cousins|cousin (male)|Mein Cousin wohnt in Köln.
+n|die|Cousine|Cousinen|cousin (female)|Meine Cousine studiert in Wien.
+n|der|Partner|Partner|partner (male)|Mein Partner kocht sehr gut.
+n|die|Partnerin|Partnerinnen|partner (female)|Das ist meine Partnerin Lena.
+n|die|Frage|Fragen|question|Ich habe eine Frage.
+n|die|Antwort|Antworten|answer|Danke für die Antwort.
+n|das|Wort|Wörter|word|Dieses Wort kenne ich nicht.
+n|der|Satz|Sätze|sentence|Bitte lesen Sie den Satz.
+n|der|Hund|Hunde|dog|Unser Hund heißt Bello.
+n|die|Katze|Katzen|cat|Die Katze schläft auf dem Sofa.
+n|das|Kino|Kinos|cinema|Gehen wir heute ins Kino?
+n|der|Fußball|Fußbälle|football, soccer|Am Samstag spiele ich Fußball.
+n|die|Gitarre|Gitarren|guitar|Mein Sohn spielt Gitarre.
+n|das|Klavier|Klaviere|piano|Sie spielt seit zehn Jahren Klavier.
+n|der|Spaziergang|Spaziergänge|walk|Nach dem Essen machen wir einen Spaziergang.
+v|fragen|fragt|fragte|hat gefragt|to ask|Darf ich dich etwas fragen?
+v|buchstabieren|buchstabiert|buchstabierte|hat buchstabiert|to spell|Können Sie Ihren Namen bitte buchstabieren?
+v|zählen|zählt|zählte|hat gezählt|to count|Das Kind kann bis zehn zählen.
+v|leben|lebt|lebte|hat gelebt|to live|Ich lebe seit zwei Jahren in Deutschland.
+v|mögen|mag|mochte|hat gemocht|to like|Ich mag Schokolade.
+v|warten|wartet|wartete|hat gewartet|to wait|Ich warte auf den Bus.
+v|tanzen|tanzt|tanzte|hat getanzt|to dance|Wir tanzen gern Salsa.
+v|singen|singt|sang|hat gesungen|to sing|Sie singt in einem Chor.
+v|malen|malt|malte|hat gemalt|to paint|Meine Tochter malt ein Bild.
+v|einkaufen|kauft ein|kaufte ein|hat eingekauft|to go shopping|Ich kaufe am Samstag ein.
+v|putzen|putzt|putzte|hat geputzt|to clean|Am Wochenende putze ich die Wohnung.
+v|waschen|wäscht|wusch|hat gewaschen|to wash|Er wäscht die Wäsche.
+v|aufräumen|räumt auf|räumte auf|hat aufgeräumt|to tidy up|Räum bitte dein Zimmer auf!
+v|spazieren gehen|geht spazieren|ging spazieren|ist spazieren gegangen|to go for a walk|Wir gehen jeden Abend spazieren.
+v|ausgehen|geht aus|ging aus|ist ausgegangen|to go out|Am Freitag gehen wir aus.
+v|danken|dankt|dankte|hat gedankt|to thank|Ich danke dir für deine Hilfe.
+v|bitten|bittet|bat|hat gebeten|to ask (for), to request|Darf ich Sie um etwas bitten?
+w|eins|one|Eins plus eins ist zwei.
+w|zwei|two|Wir haben zwei Kinder und einen Hund.
+w|drei|three|Der Kurs dauert drei Monate.
+w|vier|four|Wir sind vier Personen.
+w|fünf|five|Es ist fünf Uhr.
+w|sechs|six|Ich stehe um sechs Uhr auf.
+w|sieben|seven|Die Woche hat sieben Tage.
+w|acht|eight|Ich arbeite acht Stunden am Tag.
+w|neun|nine|Der Kurs beginnt um neun.
+w|zehn|ten|Mein Sohn ist zehn Jahre alt.
+w|elf|eleven|Um elf Uhr gehe ich ins Bett.
+w|zwölf|twelve|Das Jahr hat zwölf Monate.
+w|zwanzig|twenty|Die Fahrkarte kostet zwanzig Euro.
+w|hundert|hundred|Das Buch hat hundert Seiten.
+w|tausend|thousand|Das Auto kostet fünftausend Euro.
+w|ja|yes|Ja, das stimmt.
+w|nein|no|Nein, danke.
+w|nicht|not|Ich bin nicht müde.
+w|und|and|Ich trinke Kaffee und esse ein Brötchen.
+w|oder|or|Möchtest du Tee oder Kaffee?
+w|aber|but|Ich bin müde, aber ich kann nicht schlafen.
+w|auch|also, too|Ich komme auch mit.
+w|sehr|very|Das Essen ist sehr gut.
+w|viel|much, a lot|Er arbeitet viel.
+w|wenig|little, not much|Ich habe heute wenig Zeit.
+w|bitte|please; you're welcome|Einen Kaffee, bitte.
+w|danke|thank you|Danke für die Einladung!
+w|hier|here|Ich wohne hier.
+w|da|there; since, as|Da ist der Bahnhof.
+w|jetzt|now|Ich habe jetzt keine Zeit.
+w|wer|who|Wer ist das?
+w|was|what|Was machst du am Wochenende?
+w|wo|where|Wo wohnst du?
+w|woher|where from|Woher kommen Sie?
+w|wohin|where to|Wohin fährst du im Urlaub?
+w|wie|how|Wie heißt du?
+w|wann|when|Wann beginnt der Film?
+w|warum|why|Warum lernst du Deutsch?
+w|wie viel|how much|Wie viel kostet das?
+w|morgens|in the morning(s)|Morgens trinke ich Tee.
+w|abends|in the evening(s)|Abends lese ich ein Buch.
+w|zusammen|together|Wir kochen zusammen.
+w|allein|alone|Er wohnt allein.
+p|Guten Morgen!|Good morning!
+p|Guten Abend!|Good evening!
+p|Gute Nacht!|Good night!
+p|Hallo!|Hello!
+p|Tschüss!|Bye!
+p|Auf Wiedersehen!|Goodbye!
+p|Wie geht es Ihnen?|How are you? (formal)
+p|Wie geht's?|How are you? (informal)
+p|Danke, gut. Und dir?|Fine, thanks. And you?
+p|Freut mich!|Nice to meet you!
+p|Wie spät ist es?|What time is it?
+p|Es ist halb drei.|It is half past two.
+p|Es ist Viertel nach acht.|It is quarter past eight.
+p|Ich habe am 5. Mai Geburtstag.|My birthday is on 5 May.
+w|null|zero|Es sind null Grad.
+w|erst|only (not until); first|Ich stehe erst um neun Uhr auf.
+w|gerade|just now; straight|Ich esse gerade.
+w|normalerweise|normally|Normalerweise frühstücke ich um sieben.
+w|noch nicht|not yet|Ich bin noch nicht fertig.
+w|sogar|even|Er arbeitet sogar am Sonntag.
+w|selbst|myself, yourself etc.; even|Das habe ich selbst gekocht.
+w|ganz|quite; whole|Das Essen ist ganz gut.
+w|immer noch|still|Er wohnt immer noch bei seinen Eltern.
+w|zu Hause|at home|Am Abend bin ich zu Hause.
+w|nach Hause|home(wards)|Ich gehe jetzt nach Hause.
 
 ## 2 | Wohnung, Stadt, Wege, Verkehr
 n|die|Wohnung|Wohnungen|flat, apartment|Die Wohnung hat drei Zimmer.
@@ -179,6 +314,97 @@ w|gegenüber|opposite|Gegenüber ist ein Café.
 w|zwischen|between|Zwischen Kino und Bank.
 w|unten|down, downstairs|Der Keller ist unten.
 w|oben|up, upstairs|Das Bad ist oben.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|der|Flur|Flure|hallway|Die Schuhe stehen im Flur.
+n|das|Kinderzimmer|Kinderzimmer|children's room|Das Kinderzimmer ist sehr bunt.
+n|die|Toilette|Toiletten|toilet|Wo ist die Toilette, bitte?
+n|die|Dusche|Duschen|shower|Die Dusche ist kaputt.
+n|die|Badewanne|Badewannen|bathtub|Wir haben keine Badewanne.
+n|der|Herd|Herde|stove, cooker|Der Topf steht auf dem Herd.
+n|die|Waschmaschine|Waschmaschinen|washing machine|Die Waschmaschine ist im Keller.
+n|der|Boden|Böden|floor; ground|Das Buch liegt auf dem Boden.
+n|die|Wand|Wände|wall|An der Wand hängt ein Bild.
+n|die|Decke|Decken|ceiling; blanket|Die Lampe hängt an der Decke.
+n|der|Teppich|Teppiche|carpet, rug|Der Teppich ist neu.
+n|das|Regal|Regale|shelf|Die Bücher stehen im Regal.
+n|der|Sessel|Sessel|armchair|Mein Vater sitzt im Sessel.
+n|das|Bild|Bilder|picture|Das Bild ist sehr schön.
+n|der|Schlüssel|Schlüssel|key|Ich finde meinen Schlüssel nicht.
+n|die|Klingel|Klingeln|doorbell|Die Klingel funktioniert nicht.
+n|der|Quadratmeter|Quadratmeter|square metre|Die Wohnung hat 60 Quadratmeter.
+n|das|Erdgeschoss|Erdgeschosse|ground floor|Wir wohnen im Erdgeschoss.
+n|die|Etage|Etagen|floor, storey|Das Büro ist in der dritten Etage.
+n|das|Hochhaus|Hochhäuser|high-rise building|Sie wohnt in einem Hochhaus.
+n|die|Hausnummer|Hausnummern|house number|Welche Hausnummer hast du?
+n|die|Postleitzahl|Postleitzahlen|postcode|Wie ist die Postleitzahl?
+n|der|Ort|Orte|place; village|Das ist ein schöner Ort.
+n|die|Brücke|Brücken|bridge|Wir gehen über die Brücke.
+n|die|Kneipe|Kneipen|pub|Wir treffen uns in der Kneipe.
+n|das|Restaurant|Restaurants|restaurant|Das Restaurant ist am Sonntag geschlossen.
+n|das|Café|Cafés|café|Wir trinken einen Kaffee im Café.
+n|die|Bäckerei|Bäckereien|bakery|Die Bäckerei öffnet um sechs Uhr.|Words ending in -ei are die
+n|der|Markt|Märkte|market|Am Samstag gehe ich auf den Markt.
+n|die|Bibliothek|Bibliotheken|library|Ich lerne oft in der Bibliothek.
+n|das|Taxi|Taxis|taxi|Wir nehmen ein Taxi.
+n|die|Richtung|Richtungen|direction|In welche Richtung muss ich gehen?|Words ending in -ung are die
+n|der|Stadtplan|Stadtpläne|city map|Hast du einen Stadtplan?
+n|der|Verkehr|-|traffic|Am Morgen ist viel Verkehr.
+n|die|Autobahn|Autobahnen|motorway|Auf der Autobahn gibt es einen Stau.
+n|der|Parkplatz|Parkplätze|car park; parking space|Ich finde keinen Parkplatz.
+n|die|Tankstelle|Tankstellen|petrol station|Die nächste Tankstelle ist zwei Kilometer weit.
+n|der|Kilometer|Kilometer|kilometre|Bis zur Arbeit sind es zehn Kilometer.
+n|der|Meter|Meter|metre|Die Haltestelle ist nur 200 Meter von hier.
+n|das|Gleis|Gleise|platform, track|Der Zug fährt von Gleis 4 ab.
+n|die|Nachbarin|Nachbarinnen|neighbour (female)|Meine Nachbarin ist sehr nett.
+n|das|Schild|Schilder|sign|Das Schild zeigt den Weg zum Bahnhof.
+v|gehören|gehört|gehörte|hat gehört|to belong|Wem gehört das Fahrrad?
+v|parken|parkt|parkte|hat geparkt|to park|Hier darf man nicht parken.
+v|halten|hält|hielt|hat gehalten|to stop; to hold|Der Bus hält vor dem Rathaus.
+v|überqueren|überquert|überquerte|hat überquert|to cross|Wir überqueren die Straße an der Ampel.
+v|abbiegen|biegt ab|bog ab|ist abgebogen|to turn (off)|An der Kreuzung biegen Sie links ab.
+v|klingeln|klingelt|klingelte|hat geklingelt|to ring (the bell)|Es klingelt an der Tür.
+v|wecken|weckt|weckte|hat geweckt|to wake (someone) up|Bitte weck mich um sieben Uhr!
+v|holen|holt|holte|hat geholt|to fetch, to get|Ich hole schnell Brötchen.
+v|mitnehmen|nimmt mit|nahm mit|hat mitgenommen|to take along|Nimm einen Regenschirm mit!
+v|mitkommen|kommt mit|kam mit|ist mitgekommen|to come along|Kommst du mit ins Kino?
+v|zurückfahren|fährt zurück|fuhr zurück|ist zurückgefahren|to go back (by vehicle)|Wir fahren morgen zurück.
+w|zu Fuß|on foot|Ich gehe zu Fuß zur Arbeit.
+v|einladen|lädt ein|lud ein|hat eingeladen|to invite|Ich lade dich zum Essen ein.
+w|hinten|at the back|Die Toilette ist hinten links.
+w|vorne|at the front|Wir sitzen vorne.
+w|außen|outside|Außen ist das Haus weiß.
+w|innen|inside|Innen ist die Wohnung sehr modern.
+w|in der Nähe|nearby|Gibt es hier in der Nähe eine Apotheke?
+w|direkt|direct(ly)|Der Bus fährt direkt zum Flughafen.
+w|neu|new|Die Küche ist ganz neu.
+w|modern|modern|Das Bad ist modern.
+w|praktisch|practical|Die Wohnung ist klein, aber praktisch.
+w|gemütlich|cosy|Unser Wohnzimmer ist sehr gemütlich.
+w|besetzt|taken, occupied|Der Platz ist leider besetzt.
+w|voll|full|Der Bus ist sehr voll.
+w|leer|empty|Der Kühlschrank ist leer.
+w|schnell|fast, quick|Der Zug ist sehr schnell.
+w|langsam|slow(ly)|Bitte sprechen Sie langsam.
+w|in|in, into|Ich wohne in Berlin.
+w|auf|on, onto|Das Handy liegt auf dem Tisch.
+w|unter|under|Die Katze schläft unter dem Bett.
+w|über|over, above|Über dem Sofa hängt ein Bild.
+w|vor|in front of; before|Ich warte vor dem Kino.
+w|hinter|behind|Der Garten ist hinter dem Haus.
+w|an|at, on (vertical)|Das Bild hängt an der Wand.
+w|bei|at, near; at someone's place|Ich bin bei meiner Freundin.
+w|mit|with; by (transport)|Ich fahre mit dem Bus.
+w|nach|to (cities, countries); after|Ich fahre nach Hamburg.
+w|zu|to (people, places); too|Ich gehe zum Arzt.
+w|aus|from, out of|Er kommt aus der Türkei.
+w|bis|until; as far as|Fahren Sie bis zur Ampel.
+w|durch|through|Wir gehen durch den Park.
+w|um|around; at (time)|Der Bus fährt um die Ecke.
+p|Entschuldigung, wie komme ich zum Bahnhof?|Excuse me, how do I get to the station?
+p|Gehen Sie die zweite Straße rechts.|Take the second street on the right.
+p|Wie weit ist es bis zum Zentrum?|How far is it to the centre?
+p|Das ist nicht weit, nur fünf Minuten zu Fuß.|That's not far, only five minutes on foot.
+p|Ich suche eine Wohnung mit Balkon.|I'm looking for a flat with a balcony.
 
 ## 3 | Kleidung, Einkaufen, Wetter
 n|die|Kleidung|-|clothes|Ich kaufe neue Kleidung.
@@ -270,6 +496,98 @@ w|blau|blue|Der Himmel ist blau.
 w|grün|green|Das Gras ist grün.
 w|schwarz|black|Ein schwarzer Mantel.
 w|weiß|white|Ein weißes Hemd.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Bluse|Blusen|blouse|Die Bluse ist aus Seide.
+n|der|Anzug|Anzüge|suit|Er trägt einen dunklen Anzug.
+n|die|Krawatte|Krawatten|tie|Muss ich eine Krawatte tragen?
+n|der|Schal|Schals|scarf|Im Winter trage ich einen Schal.
+n|der|Hut|Hüte|hat|Der Hut ist zu groß.
+n|der|Handschuh|Handschuhe|glove|Ich habe meine Handschuhe verloren.
+n|die|Tasche|Taschen|bag; pocket|Meine Tasche ist sehr schwer.
+n|der|Regenschirm|Regenschirme|umbrella|Vergiss den Regenschirm nicht!
+n|die|Jeans|Jeans|jeans|Ich trage gern Jeans.
+n|die|Umkleidekabine|Umkleidekabinen|changing room|Wo sind die Umkleidekabinen?
+n|das|Kaufhaus|Kaufhäuser|department store|Das Kaufhaus hat sechs Etagen.
+n|die|Verkäuferin|Verkäuferinnen|shop assistant (female)|Die Verkäuferin ist sehr freundlich.
+n|das|Stück|Stücke|piece|Ich nehme ein Stück Kuchen.
+n|das|Kilo|Kilos|kilo|Ein Kilo Tomaten, bitte.
+n|das|Gramm|Gramm|gram|Ich hätte gern 200 Gramm Käse.
+n|der|Liter|Liter|litre|Ich kaufe zwei Liter Milch.
+n|die|Packung|Packungen|packet, pack|Eine Packung Reis kostet zwei Euro.
+n|die|Dose|Dosen|tin, can|Wir brauchen eine Dose Tomaten.
+n|der|Cent|Cents|cent|Das kostet 99 Cent.
+n|das|Sonderangebot|Sonderangebote|special offer|Die Äpfel sind heute im Sonderangebot.
+n|die|Butter|-|butter|Ich esse Brot mit Butter.
+n|der|Zucker|-|sugar|Trinkst du Kaffee mit Zucker?
+n|das|Salz|Salze|salt|Die Suppe braucht noch Salz.
+n|der|Pfeffer|-|pepper|Kannst du mir den Pfeffer geben?
+n|der|Reis|-|rice|Heute gibt es Reis mit Gemüse.
+n|die|Nudel|Nudeln|noodle; pasta|Die Kinder essen gern Nudeln.
+n|die|Tomate|Tomaten|tomato|Die Tomaten sind sehr frisch.
+n|die|Zwiebel|Zwiebeln|onion|Ich schneide die Zwiebeln.
+n|der|Salat|Salate|salad; lettuce|Als Vorspeise nehme ich einen Salat.
+n|die|Banane|Bananen|banana|Eine Banane hat viel Energie.
+n|die|Orange|Orangen|orange|Ich presse frische Orangen.
+n|die|Birne|Birnen|pear|Die Birnen sind noch nicht reif.
+n|die|Erdbeere|Erdbeeren|strawberry|Im Juni gibt es Erdbeeren.
+n|das|Hähnchen|Hähnchen|chicken (food)|Heute gibt es Hähnchen mit Reis.|-chen words are always das
+n|der|Schinken|Schinken|ham|Ein Brötchen mit Schinken, bitte.
+n|der|Kuchen|Kuchen|cake|Am Sonntag essen wir Kuchen.
+n|die|Schokolade|Schokoladen|chocolate|Ich esse zu viel Schokolade.
+n|der|Saft|Säfte|juice|Möchtest du einen Saft?
+n|das|Bier|Biere|beer|Ein Bier, bitte!
+n|der|Wein|Weine|wine|Möchten Sie Rotwein oder Weißwein?
+n|die|Suppe|Suppen|soup|Die Suppe ist zu heiß.
+n|das|Gewitter|Gewitter|thunderstorm|Heute Abend kommt ein Gewitter.|Ge- words are often das
+n|der|Nebel|Nebel|fog|Am Morgen gibt es oft Nebel.
+n|das|Eis|-|ice; ice cream|Im Sommer essen wir viel Eis.
+n|die|Jahreszeit|Jahreszeiten|season|Welche Jahreszeit magst du am liebsten?
+n|der|Wetterbericht|Wetterberichte|weather forecast|Laut Wetterbericht regnet es morgen.
+v|aussuchen|sucht aus|suchte aus|hat ausgesucht|to choose, to pick out|Such dir ein Kleid aus!
+v|wiegen|wiegt|wog|hat gewogen|to weigh|Die Tasche wiegt fünf Kilo.
+v|schmecken|schmeckt|schmeckte|hat geschmeckt|to taste|Die Suppe schmeckt sehr gut.
+v|backen|backt|backte|hat gebacken|to bake|Meine Oma backt einen Kuchen.
+v|schneiden|schneidet|schnitt|hat geschnitten|to cut|Ich schneide das Brot.
+v|probieren|probiert|probierte|hat probiert|to try, to taste|Möchtest du den Käse probieren?
+v|wechseln|wechselt|wechselte|hat gewechselt|to change; to change (money)|Können Sie 50 Euro wechseln?
+v|frieren|friert|fror|hat gefroren|to be cold, to freeze|Ich friere, mach bitte das Fenster zu.
+v|stimmen|stimmt|stimmte|hat gestimmt|to be correct|Das stimmt nicht.
+w|gelb|yellow|Die Bananen sind gelb.
+w|braun|brown|Er hat braune Augen.
+w|grau|grey|Der Himmel ist heute grau.
+w|rosa|pink|Das Kleid ist rosa.
+w|orange|orange (colour)|Sie trägt eine orange Jacke.
+w|lila|purple|Mir gefällt die lila Bluse.
+w|bunt|colourful|Der Pullover ist sehr bunt.
+w|hübsch|pretty|Das Kleid ist hübsch.
+w|hässlich|ugly|Die Farbe finde ich hässlich.
+w|modisch|fashionable|Sie ist immer sehr modisch.
+w|frisch|fresh|Das Brot ist ganz frisch.
+w|lecker|tasty, delicious|Der Kuchen ist lecker!
+w|süß|sweet|Die Erdbeeren sind sehr süß.
+w|salzig|salty|Die Suppe ist zu salzig.
+w|scharf|spicy, hot; sharp|Das Essen ist sehr scharf.
+w|kühl|cool|Am Abend wird es kühl.
+w|windig|windy|Heute ist es sehr windig.
+w|neblig|foggy|Am Morgen war es neblig.
+w|genug|enough|Wir haben genug Brot.
+w|noch|still; another|Noch einen Kaffee, bitte.
+w|schon|already|Ich habe schon gegessen.
+w|nur|only|Ich habe nur zehn Euro.
+w|etwas|something; a little|Möchtest du etwas trinken?
+w|nichts|nothing|Ich brauche nichts.
+w|alles|everything|Ist das alles?
+w|kein|no, not a|Ich habe keine Zeit.
+p|Was darf es sein?|What would you like? (in a shop)
+p|Ich hätte gern ein Kilo Äpfel.|I'd like a kilo of apples.
+p|Sonst noch etwas?|Anything else?
+p|Kann ich mit Karte bezahlen?|Can I pay by card?
+p|Haben Sie das auch in Größe M?|Do you have this in size M too?
+p|Das steht dir gut.|That suits you.
+p|Wie ist das Wetter heute?|What's the weather like today?
+p|Es ist bewölkt und es regnet.|It's cloudy and raining.
+p|Die Rechnung, bitte!|The bill, please!
+p|Stimmt so.|Keep the change.
 
 ## 4 | Gesundheit, Arzt, Urlaub
 n|der|Körper|Körper|body|Sport ist gut für den Körper.
@@ -342,6 +660,91 @@ w|letzte Woche|last week|Letzte Woche war ich krank.
 p|Gute Besserung!|Get well soon!
 p|Was fehlt Ihnen?|What's wrong with you? (doctor)
 p|Ich habe seit drei Tagen Fieber.|I've had a fever for three days.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|das|Gesicht|Gesichter|face|Wasch dir das Gesicht!|Ge- words are often das
+n|die|Schulter|Schultern|shoulder|Meine Schulter tut weh.
+n|der|Finger|Finger|finger|Ich habe mir in den Finger geschnitten.
+n|der|Magen|Mägen|stomach|Mir ist schlecht, ich habe Magenschmerzen.
+n|das|Herz|Herzen|heart|Sein Herz schlägt schnell.
+n|die|Haut|Häute|skin|Im Winter ist meine Haut trocken.
+n|das|Blut|-|blood|Die Ärztin nimmt mir Blut ab.
+n|der|Patient|Patienten|patient (male)|Der Patient wartet im Wartezimmer.
+n|die|Patientin|Patientinnen|patient (female)|Die Patientin hat Fieber.
+n|das|Wartezimmer|Wartezimmer|waiting room|Bitte nehmen Sie im Wartezimmer Platz.
+n|die|Sprechstunde|Sprechstunden|surgery hours, office hours|Die Sprechstunde ist von 8 bis 12 Uhr.
+n|der|Zahnarzt|Zahnärzte|dentist|Ich habe morgen einen Termin beim Zahnarzt.
+n|die|Zahnärztin|Zahnärztinnen|dentist (female)|Die Zahnärztin ist sehr nett.
+n|die|Grippe|Grippen|flu|Er liegt mit Grippe im Bett.
+n|der|Kopfschmerz|Kopfschmerzen|headache|Ich habe starke Kopfschmerzen.
+n|die|Salbe|Salben|ointment, cream|Die Salbe hilft gegen die Schmerzen.
+n|die|Spritze|Spritzen|injection|Der Arzt gibt mir eine Spritze.
+n|die|Allergie|Allergien|allergy|Ich habe eine Allergie gegen Nüsse.
+n|der|Krankenwagen|Krankenwagen|ambulance|Ruf schnell einen Krankenwagen!
+n|die|Untersuchung|Untersuchungen|examination|Die Untersuchung dauert nicht lange.
+n|der|Reisepass|Reisepässe|passport|Mein Reisepass ist noch fünf Jahre gültig.
+n|das|Flugzeug|Flugzeuge|aeroplane|Das Flugzeug landet um 14 Uhr.
+n|der|Flug|Flüge|flight|Der Flug dauert drei Stunden.
+n|das|Schiff|Schiffe|ship|Wir fahren mit dem Schiff nach Schweden.
+n|das|Doppelzimmer|Doppelzimmer|double room|Ich möchte ein Doppelzimmer für zwei Nächte.
+n|das|Einzelzimmer|Einzelzimmer|single room|Ein Einzelzimmer kostet 70 Euro.
+n|die|Rezeption|Rezeptionen|reception (desk)|Den Schlüssel bekommen Sie an der Rezeption.
+n|die|Halbpension|-|half board|Wir buchen ein Zimmer mit Halbpension.
+n|das|Reisebüro|Reisebüros|travel agency|Wir buchen die Reise im Reisebüro.
+n|die|Postkarte|Postkarten|postcard|Ich schreibe meiner Oma eine Postkarte.
+n|die|Briefmarke|Briefmarken|stamp|Ich brauche eine Briefmarke für die Karte.
+n|der|Brief|Briefe|letter|Ich habe einen Brief bekommen.
+n|das|Paket|Pakete|parcel|Das Paket ist heute angekommen.
+n|die|Sonnencreme|Sonnencremes|sun cream|Vergiss die Sonnencreme nicht!
+n|der|Gast|Gäste|guest|Das Hotel hat viele Gäste aus dem Ausland.
+n|die|Stadtführung|Stadtführungen|guided city tour|Um 10 Uhr beginnt die Stadtführung.
+n|die|Karte|Karten|card; map; ticket|Hast du eine Karte von der Stadt?
+n|das|Kreuz|Kreuze|cross|Machen Sie ein Kreuz in das Kästchen.
+v|husten|hustet|hustete|hat gehustet|to cough|Das Kind hustet die ganze Nacht.
+v|bluten|blutet|blutete|hat geblutet|to bleed|Mein Finger blutet.
+v|einnehmen|nimmt ein|nahm ein|hat eingenommen|to take (medicine)|Nehmen Sie die Tabletten nach dem Essen ein.
+v|verschreiben|verschreibt|verschrieb|hat verschrieben|to prescribe|Die Ärztin verschreibt mir ein Medikament.
+v|messen|misst|maß|hat gemessen|to measure|Die Krankenschwester misst das Fieber.
+v|sich hinlegen|legt sich hin|legte sich hin|hat sich hingelegt|to lie down|Ich lege mich kurz hin.
+v|brechen|bricht|brach|hat gebrochen|to break|Er hat sich das Bein gebrochen.
+v|landen|landet|landete|ist gelandet|to land|Das Flugzeug ist pünktlich gelandet.
+v|starten|startet|startete|ist gestartet|to take off; to start|Das Flugzeug startet in zehn Minuten.
+v|reservieren|reserviert|reservierte|hat reserviert|to reserve, to book|Ich möchte einen Tisch für vier Personen reservieren.
+v|sich erholen|erholt sich|erholte sich|hat sich erholt|to recover, to relax|Im Urlaub erhole ich mich gut.
+v|mitbringen|bringt mit|brachte mit|hat mitgebracht|to bring along|Was soll ich zur Party mitbringen?
+v|sich sonnen|sonnt sich|sonnte sich|hat sich gesonnt|to sunbathe|Wir sonnen uns am Strand.
+w|weh|sore, painful|Mir tut der Kopf weh.
+w|schlimm|bad, serious|Ist es schlimm, Herr Doktor?
+w|verletzt|injured|Er ist am Arm verletzt.
+w|erkältet|having a cold|Ich bin seit Montag erkältet.
+w|schwanger|pregnant|Meine Frau ist schwanger.
+w|dick|fat, thick|Das Buch ist sehr dick.
+w|dünn|thin|Er ist sehr dünn geworden.
+w|wach|awake|Bist du schon wach?
+w|blass|pale|Du siehst blass aus.
+w|gefährlich|dangerous|Das ist nicht gefährlich.
+w|wieder|again|Ich bin wieder gesund.
+w|täglich|daily|Nehmen Sie die Tabletten zweimal täglich.
+w|einmal|once|Ich war einmal in Spanien.
+w|zweimal|twice|Wir waren zweimal in Italien.
+w|lange|for a long time|Wir haben lange gewartet.
+w|gegen|against; at about (time)|Ich komme gegen acht Uhr.
+w|ohne|without|Ich trinke Kaffee ohne Zucker.
+w|für|for|Das Geschenk ist für dich.
+w|geöffnet|open|Die Apotheke ist am Sonntag geöffnet.
+w|geschlossen|closed|Das Museum ist montags geschlossen.
+w|ab|from (time)|Ab Montag arbeite ich wieder.
+w|am Meer|by the sea|Wir machen Urlaub am Meer.
+w|in den Bergen|in the mountains|Wir wandern gern in den Bergen.
+p|Ich möchte einen Termin vereinbaren.|I'd like to make an appointment.
+p|Haben Sie heute noch einen Termin frei?|Do you have an appointment free today?
+p|Mir ist schlecht.|I feel sick.
+p|Ich bin allergisch gegen ...|I'm allergic to ...
+p|Bleiben Sie zwei Tage im Bett.|Stay in bed for two days.
+p|Haben Sie noch ein Zimmer frei?|Do you have a room free?
+p|Ist das Frühstück inklusive?|Is breakfast included?
+p|Gute Reise!|Have a good trip!
+p|Schönen Urlaub!|Have a nice holiday!
+p|Ruf sofort den Notarzt!|Call the emergency doctor right away!
 
 ## 5 | Arbeit, Schule, Kindheit, Reisen
 n|die|Arbeit|Arbeiten|work|Die Arbeit macht mir Spaß.
@@ -413,6 +816,81 @@ w|danach|afterwards|Danach habe ich gekocht.
 w|zum Schluss|finally|Zum Schluss sind wir ins Kino gegangen.
 w|vor einem Jahr|a year ago|Vor einem Jahr bin ich nach Deutschland gekommen.
 w|seit|since, for|Ich lerne seit drei Monaten Deutsch.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Kantine|Kantinen|canteen|Mittags esse ich in der Kantine.
+n|die|Besprechung|Besprechungen|meeting|Die Besprechung beginnt um zehn Uhr.|Words ending in -ung are die
+n|die|Sitzung|Sitzungen|meeting, session|Er ist gerade in einer Sitzung.|Words ending in -ung are die
+n|der|Drucker|Drucker|printer|Der Drucker funktioniert nicht.
+n|der|Schreibtisch|Schreibtische|desk|Auf meinem Schreibtisch liegen viele Papiere.
+n|das|Papier|Papiere|paper|Hast du ein Blatt Papier für mich?
+n|der|Kugelschreiber|Kugelschreiber|ballpoint pen|Kann ich deinen Kugelschreiber benutzen?
+n|der|Bleistift|Bleistifte|pencil|Schreiben Sie bitte mit Bleistift.
+n|das|Heft|Hefte|exercise book|Schreibt die Wörter ins Heft.
+n|die|Tafel|Tafeln|board (in class)|Die Lehrerin schreibt an die Tafel.
+n|die|Seite|Seiten|page; side|Öffnet das Buch auf Seite 20.
+n|der|Test|Tests|test|Morgen schreiben wir einen Test.
+n|der|Stundenplan|Stundenpläne|timetable (school)|Am Montag haben wir laut Stundenplan Mathe.
+n|die|Mathematik|-|mathematics|Mathematik war mein Lieblingsfach.
+n|das|Deutsch|-|German (language, subject)|Deutsch ist nicht so schwer.
+n|das|Englisch|-|English (language, subject)|Sie spricht sehr gut Englisch.
+n|die|Grundschule|Grundschulen|primary school|Meine Tochter geht in die Grundschule.
+n|das|Gymnasium|Gymnasien|grammar school, high school|Nach der Grundschule geht er aufs Gymnasium.
+n|der|Schulhof|Schulhöfe|school playground|Die Kinder spielen auf dem Schulhof.
+n|die|Puppe|Puppen|doll|Als Kind hatte ich viele Puppen.
+n|der|Spielplatz|Spielplätze|playground|Wir gehen mit den Kindern auf den Spielplatz.
+n|das|Geschenk|Geschenke|present, gift|Das Geschenk ist für meine Mutter.
+n|die|Kerze|Kerzen|candle|Auf dem Kuchen sind sieben Kerzen.
+n|die|Bahn|Bahnen|railway; train|Ich fahre mit der Bahn nach Berlin.
+n|die|Abfahrt|Abfahrten|departure|Die Abfahrt ist um 8:15 Uhr.
+n|die|Ankunft|Ankünfte|arrival|Die Ankunft in Wien ist um 12 Uhr.
+n|der|Ausgang|Ausgänge|exit|Wo ist der Ausgang?
+n|der|Eingang|Eingänge|entrance|Der Eingang ist um die Ecke.
+n|die|Auskunft|Auskünfte|information (desk)|Fragen Sie an der Auskunft.
+n|die|Information|Informationen|information|Ich brauche mehr Informationen.
+n|die|Durchsage|Durchsagen|announcement|Achtung, eine Durchsage!
+n|der|Wagen|Wagen|carriage; car|Ihr Platz ist in Wagen 12.
+n|die|Rückfahrkarte|Rückfahrkarten|return ticket|Eine Rückfahrkarte nach Köln, bitte.
+v|abschreiben|schreibt ab|schrieb ab|hat abgeschrieben|to copy (writing)|Du darfst nicht abschreiben!
+v|ergänzen|ergänzt|ergänzte|hat ergänzt|to complete, to add|Ergänzen Sie die Sätze.
+v|markieren|markiert|markierte|hat markiert|to mark, to highlight|Markieren Sie die wichtigen Wörter.
+v|drucken|druckt|druckte|hat gedruckt|to print|Kannst du das Dokument drucken?
+v|kopieren|kopiert|kopierte|hat kopiert|to copy|Ich kopiere die Seite für dich.
+v|besprechen|bespricht|besprach|hat besprochen|to discuss|Das besprechen wir morgen.
+v|sich verabreden|verabredet sich|verabredete sich|hat sich verabredet|to arrange to meet|Ich habe mich mit Tom verabredet.
+v|weggehen|geht weg|ging weg|ist weggegangen|to go away, to leave|Geh nicht weg!
+v|mitmachen|macht mit|machte mit|hat mitgemacht|to join in|Machst du beim Spiel mit?
+v|schenken|schenkt|schenkte|hat geschenkt|to give (as a present)|Was schenkst du deiner Mutter?
+v|gratulieren|gratuliert|gratulierte|hat gratuliert|to congratulate|Ich gratuliere dir zum Geburtstag!
+v|sich beeilen|beeilt sich|beeilte sich|hat sich beeilt|to hurry|Beeil dich, der Bus kommt!
+w|klug|clever|Sie ist ein kluges Mädchen.
+w|dumm|stupid|Das war eine dumme Idee.
+w|bereit|ready|Bist du bereit?
+w|fertig|finished, ready|Ich bin mit der Arbeit fertig.
+w|beschäftigt|busy|Ich bin heute sehr beschäftigt.
+w|anstrengend|exhausting|Die Arbeit ist anstrengend.
+w|krankgeschrieben|signed off sick|Ich bin diese Woche krankgeschrieben.
+p|Am Freitag habe ich frei.|I am off on Friday.
+w|letzte|last|Letzten Sommer waren wir in Italien.
+w|nächste|next|Nächste Woche habe ich Urlaub.
+w|vorbei|over, past|Der Sommer ist vorbei.
+w|meistens|mostly, usually|Meistens fahre ich mit dem Rad.
+w|selten|rarely|Wir gehen selten ins Theater.
+w|ungefähr|about, approximately|Die Fahrt dauert ungefähr eine Stunde.
+w|während|during; while|Während der Fahrt habe ich gelesen.
+w|nachher|afterwards|Wir sehen uns nachher.
+w|vorher|before(hand)|Ruf mich vorher an.
+w|hin und zurück|return (ticket), there and back|Einmal Berlin hin und zurück, bitte.
+w|mal|times; just|Komm mal her!
+p|Herzlichen Glückwunsch zum Geburtstag!|Happy birthday!
+p|Alles Gute!|All the best!
+p|Viel Erfolg!|Good luck!
+p|Viel Spaß!|Have fun!
+p|Wie war die Reise?|How was the trip?
+p|Der Zug hat zehn Minuten Verspätung.|The train is ten minutes late.
+p|Von welchem Gleis fährt der Zug ab?|Which platform does the train leave from?
+p|Wie sagt man das auf Deutsch?|How do you say that in German?
+p|Können Sie das bitte noch einmal sagen?|Can you say that again, please?
+p|Als Kind wollte ich Pilot werden.|As a child I wanted to be a pilot.
 
 ## 6 | Gefühle, Medien, Internet
 n|das|Gefühl|Gefühle|feeling|Ich habe ein gutes Gefühl.
@@ -484,6 +962,101 @@ w|spannend|exciting|Das Spiel war spannend.
 w|online|online|Ich kaufe viel online.
 w|leise|quiet(ly)|Sprich bitte leise.
 w|wichtig|important|Das ist sehr wichtig.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Wut|-|anger, rage|Er hat vor Wut die Tür zugeschlagen.
+n|die|Trauer|-|grief, sadness|Nach dem Tod ihres Vaters war die Trauer groß.
+n|der|Spaß|Späße|fun|Das Spiel macht viel Spaß.
+n|die|Lust|-|desire, wish|Ich habe keine Lust zu kochen.
+n|die|Hoffnung|Hoffnungen|hope|Wir haben noch Hoffnung.|Words ending in -ung are die
+n|die|Geduld|-|patience|Man braucht viel Geduld beim Deutschlernen.
+n|das|Vertrauen|-|trust|Vertrauen ist in einer Freundschaft wichtig.
+n|die|Freundschaft|Freundschaften|friendship|Unsere Freundschaft ist mir wichtig.|Words ending in -schaft are die
+n|der|Streit|Streite|argument, quarrel|Sie hatten einen Streit über Geld.
+n|der|Witz|Witze|joke|Er erzählt immer gute Witze.
+n|das|Lächeln|-|smile|Sie hat ein schönes Lächeln.
+n|die|Träne|Tränen|tear|Sie hatte Tränen in den Augen.
+n|das|Medium|Medien|medium; (pl) the media|Kinder nutzen Medien immer früher.
+n|der|Artikel|Artikel|article|Ich habe einen interessanten Artikel gelesen.
+n|die|Nachrichten|(pl)|the news|Um 20 Uhr sehe ich die Nachrichten.
+n|der|Bericht|Berichte|report|Im Radio kam ein Bericht über das Wetter.
+n|der|Krimi|Krimis|crime film, crime novel|Am Sonntag sehe ich gern einen Krimi.
+n|die|Serie|Serien|series|Welche Serie schaust du gerade?
+n|der|Kanal|Kanäle|channel|Auf welchem Kanal kommt das Spiel?
+n|der|Laptop|Laptops|laptop|Ich arbeite mit meinem Laptop im Café.
+n|das|Tablet|Tablets|tablet (computer)|Mein Sohn spielt auf dem Tablet.
+n|die|Tastatur|Tastaturen|keyboard|Die Tastatur hat keine Umlaute.
+n|die|Maus|Mäuse|mouse|Die Maus funktioniert nicht mehr.
+n|die|Datei|Dateien|file|Ich schicke dir die Datei per E-Mail.|Words ending in -ei are die
+n|der|Anhang|Anhänge|attachment|Im Anhang finden Sie meinen Lebenslauf.
+n|der|Link|Links|link|Klick auf den Link!
+n|der|Benutzername|Benutzernamen|username|Bitte geben Sie Ihren Benutzernamen ein.
+n|das|Smartphone|Smartphones|smartphone|Fast jeder hat heute ein Smartphone.
+n|der|Akku|Akkus|battery (rechargeable)|Mein Akku ist leer.
+n|das|Ladegerät|Ladegeräte|charger|Hast du ein Ladegerät für mich?
+n|der|Anruf|Anrufe|phone call|Danke für deinen Anruf.
+n|der|Anrufbeantworter|Anrufbeantworter|answering machine|Bitte sprechen Sie auf den Anrufbeantworter.
+n|die|Mailbox|Mailboxen|voicemail|Ich habe dir auf die Mailbox gesprochen.
+n|die|SMS|SMS|text message|Schick mir eine SMS!
+n|das|Gespräch|Gespräche|conversation|Wir hatten ein langes Gespräch.
+n|das|Netzwerk|Netzwerke|network|Soziale Netzwerke sind bei Jugendlichen beliebt.
+n|der|Kommentar|Kommentare|comment|Sie hat einen Kommentar unter das Foto geschrieben.
+v|sich freuen auf|freut sich|freute sich|hat sich gefreut|to look forward to|Ich freue mich auf den Urlaub.
+v|sich freuen über|freut sich|freute sich|hat sich gefreut|to be happy about|Sie freut sich über das Geschenk.
+v|lächeln|lächelt|lächelte|hat gelächelt|to smile|Das Baby lächelt.
+v|sich streiten|streitet sich|stritt sich|hat sich gestritten|to argue|Die Kinder streiten sich oft.
+v|sich aufregen|regt sich auf|regte sich auf|hat sich aufgeregt|to get upset|Reg dich nicht so auf!
+v|sich langweilen|langweilt sich|langweilte sich|hat sich gelangweilt|to be bored|Im Unterricht langweilt er sich.
+p|Mach dir keine Sorgen!|Don't worry!
+v|sich wundern|wundert sich|wunderte sich|hat sich gewundert|to be surprised|Ich wundere mich über seine Antwort.
+v|enttäuschen|enttäuscht|enttäuschte|hat enttäuscht|to disappoint|Der Film hat mich enttäuscht.
+v|überraschen|überrascht|überraschte|hat überrascht|to surprise|Wir wollen sie zum Geburtstag überraschen.
+v|vertrauen|vertraut|vertraute|hat vertraut|to trust|Ich vertraue dir.
+v|verzeihen|verzeiht|verzieh|hat verziehen|to forgive|Bitte verzeih mir!
+v|klicken|klickt|klickte|hat geklickt|to click|Klicken Sie hier.
+v|eingeben|gibt ein|gab ein|hat eingegeben|to enter (data)|Geben Sie Ihr Passwort ein.
+v|sich einloggen|loggt sich ein|loggte sich ein|hat sich eingeloggt|to log in|Ich kann mich nicht einloggen.
+v|löschen|löscht|löschte|hat gelöscht|to delete|Ich habe die Nachricht aus Versehen gelöscht.
+v|posten|postet|postete|hat gepostet|to post (online)|Sie postet jeden Tag ein Foto.
+v|chatten|chattet|chattete|hat gechattet|to chat (online)|Ich chatte abends mit meinen Freunden.
+v|aufladen|lädt auf|lud auf|hat aufgeladen|to charge|Ich muss mein Handy aufladen.
+v|zurückrufen|ruft zurück|rief zurück|hat zurückgerufen|to call back|Ich rufe Sie später zurück.
+v|ausdrucken|druckt aus|druckte aus|hat ausgedruckt|to print out|Kannst du mir das Ticket ausdrucken?
+v|berichten|berichtet|berichtete|hat berichtet|to report|Die Zeitung berichtet über den Unfall.
+v|anschauen|schaut an|schaute an|hat angeschaut|to look at, to watch|Wir schauen uns heute einen Film an.
+v|erfahren|erfährt|erfuhr|hat erfahren|to find out, to learn|Wie hast du das erfahren?
+w|aufgeregt|excited, nervous|Vor der Prüfung bin ich immer aufgeregt.
+w|ängstlich|anxious, fearful|Das Kind ist sehr ängstlich.
+w|stolz|proud|Ich bin stolz auf dich.
+w|eifersüchtig|jealous|Er ist eifersüchtig auf seinen Bruder.
+w|neugierig|curious|Ich bin neugierig, wie der Film endet.
+w|verliebt|in love|Sie ist in ihn verliebt.
+w|böse|angry; evil|Bist du mir böse?
+w|sauer|annoyed; sour|Mein Chef ist sauer auf mich.
+w|unglücklich|unhappy|Er ist mit seiner Arbeit unglücklich.
+w|gelangweilt|bored|Die Schüler sehen gelangweilt aus.
+w|beliebt|popular|Die App ist bei Jugendlichen sehr beliebt.
+w|bekannt|well-known|Der Schauspieler ist sehr bekannt.
+w|aktuell|current, up to date|Das sind die aktuellen Nachrichten.
+w|digital|digital|Viele Dokumente sind heute digital.
+w|sozial|social|Bist du in sozialen Netzwerken aktiv?
+w|zum Glück|luckily|Zum Glück ist nichts passiert.
+w|eigentlich|actually|Eigentlich habe ich keine Zeit.
+w|wirklich|really|Das ist wirklich lustig.
+w|ziemlich|quite, rather|Der Film war ziemlich lang.
+w|total|totally|Ich bin total müde.
+w|furchtbar|terrible, terribly|Das Wetter ist furchtbar.
+w|toll|great|Die Party war toll!
+w|super|super, great|Das hast du super gemacht!
+p|Das macht mir Spaß.|I enjoy that.
+p|Ich habe keine Lust.|I don't feel like it.
+p|Das ist mir egal.|I don't care.
+p|Das tut mir leid.|I'm sorry.
+p|Kopf hoch!|Chin up!
+p|Ich drücke dir die Daumen!|I'll keep my fingers crossed for you!
+p|Was ist los?|What's the matter?
+p|Ich bin sauer auf dich.|I'm annoyed with you.
+p|Schick mir den Link!|Send me the link!
+p|Kannst du mich zurückrufen?|Can you call me back?
 
 ## 7 | Menschen, Biografie, Wohnen
 n|der|Mensch|Menschen|human, person|Er ist ein netter Mensch.
@@ -560,6 +1133,96 @@ w|möbliert|furnished|Das Zimmer ist möbliert.
 w|zuerst ... dann|first ... then|Zuerst studierte ich, dann arbeitete ich.
 w|als|when (single event in the past)|Als ich zehn war, zogen wir um.
 w|nachdem|after (conjunction)|Nachdem ich gegessen hatte, ging ich los.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|der|Erwachsene|Erwachsenen|adult|Der Eintritt kostet für Erwachsene zehn Euro.
+n|der|Jugendliche|Jugendlichen|young person, teenager|Viele Jugendliche spielen Computerspiele.
+n|der|Senior|Senioren|senior citizen|Im Park sitzen viele Senioren.
+n|der|Verwandte|Verwandten|relative|Zu Weihnachten besuchen wir unsere Verwandten.
+n|der|Schwiegervater|Schwiegerväter|father-in-law|Mein Schwiegervater ist Arzt.
+n|die|Schwiegermutter|Schwiegermütter|mother-in-law|Meine Schwiegermutter kocht sehr gut.
+n|der|Neffe|Neffen|nephew|Mein Neffe ist zwölf Jahre alt.
+n|die|Nichte|Nichten|niece|Meine Nichte studiert Medizin.
+n|der|Bekannte|Bekannten|acquaintance|Er ist ein Bekannter von mir.
+n|die|Beziehung|Beziehungen|relationship|Sie leben seit fünf Jahren in einer Beziehung.|Words ending in -ung are die
+n|die|Trennung|Trennungen|separation|Nach der Trennung ist sie umgezogen.|Words ending in -ung are die
+n|die|Scheidung|Scheidungen|divorce|Die Scheidung war schwer für die Kinder.|Words ending in -ung are die
+n|der|Rentner|Rentner|pensioner|Als Rentner hat er viel Zeit.
+n|das|Ereignis|Ereignisse|event|Die Hochzeit war ein wichtiges Ereignis.
+n|die|Generation|Generationen|generation|In unserem Haus wohnen drei Generationen.
+n|die|Eigenschaft|Eigenschaften|characteristic, quality|Ehrlichkeit ist eine wichtige Eigenschaft.|Words ending in -schaft are die
+n|die|Figur|Figuren|figure|Sie hat eine sportliche Figur.
+n|der|Wohnort|Wohnorte|place of residence|Bitte nennen Sie Ihren Wohnort.
+n|der|Umzug|Umzüge|move (house)|Der Umzug war sehr anstrengend.
+n|die|Wohngemeinschaft|Wohngemeinschaften|shared flat|Als Student habe ich in einer Wohngemeinschaft gewohnt.|Words ending in -schaft are die
+n|die|Kaltmiete|Kaltmieten|rent without bills|Die Kaltmiete beträgt 600 Euro.
+n|die|Warmmiete|Warmmieten|rent including heating|Die Warmmiete ist 750 Euro.
+n|der|Dachboden|Dachböden|attic|Die alten Sachen sind auf dem Dachboden.
+n|die|Garage|Garagen|garage|Das Auto steht in der Garage.
+n|die|Terrasse|Terrassen|terrace, patio|Im Sommer frühstücken wir auf der Terrasse.
+n|der|Briefkasten|Briefkästen|letterbox|Im Briefkasten liegt ein Brief für dich.
+n|der|Hof|Höfe|courtyard; farm|Die Fahrräder stehen im Hof.
+n|die|Steckdose|Steckdosen|socket|Wo ist hier eine Steckdose?
+n|das|Licht|Lichter|light|Mach bitte das Licht an.
+n|der|Wasserhahn|Wasserhähne|tap|Der Wasserhahn tropft.
+n|die|Mikrowelle|Mikrowellen|microwave|Ich mache das Essen in der Mikrowelle warm.
+n|die|Spülmaschine|Spülmaschinen|dishwasher|Kannst du die Spülmaschine ausräumen?
+n|der|Topf|Töpfe|pot, saucepan|Das Wasser im Topf kocht.
+n|die|Pfanne|Pfannen|frying pan|Ich brate die Eier in der Pfanne.
+n|der|Teller|Teller|plate|Stell die Teller auf den Tisch.
+n|die|Tasse|Tassen|cup|Möchtest du eine Tasse Tee?
+n|das|Glas|Gläser|glass|Ein Glas Wasser, bitte.
+n|das|Messer|Messer|knife|Das Messer ist sehr scharf.
+n|die|Gabel|Gabeln|fork|Kinder essen oft mit der Gabel.
+n|der|Löffel|Löffel|spoon|Ich brauche einen Löffel für die Suppe.
+n|der|Spiegel|Spiegel|mirror|Im Bad hängt ein großer Spiegel.
+n|das|Handtuch|Handtücher|towel|Vergiss dein Handtuch nicht!
+n|das|Kissen|Kissen|cushion; pillow|Auf dem Sofa liegen viele Kissen.
+n|der|Vorhang|Vorhänge|curtain|Mach bitte die Vorhänge zu.
+n|die|Pflanze|Pflanzen|plant|Ich habe viele Pflanzen auf dem Balkon.
+v|erziehen|erzieht|erzog|hat erzogen|to bring up (children)|Sie haben ihre Kinder streng erzogen.
+v|sich trennen|trennt sich|trennte sich|hat sich getrennt|to separate, to split up|Sie haben sich letztes Jahr getrennt.
+v|sich scheiden lassen|lässt sich scheiden|ließ sich scheiden|hat sich scheiden lassen|to get divorced|Meine Eltern haben sich scheiden lassen.
+v|sich erinnern|erinnert sich|erinnerte sich|hat sich erinnert|to remember|Ich erinnere mich gut an meine Schulzeit.
+v|verbringen|verbringt|verbrachte|hat verbracht|to spend (time)|Ich habe meine Kindheit in Kandy verbracht.
+v|ähneln|ähnelt|ähnelte|hat geähnelt|to resemble|Sie ähnelt ihrer Mutter sehr.
+v|sich verstehen|versteht sich|verstand sich|hat sich verstanden|to get on (with)|Ich verstehe mich gut mit meiner Schwester.
+v|wegziehen|zieht weg|zog weg|ist weggezogen|to move away|Mein bester Freund ist nach Berlin weggezogen.
+v|renovieren|renoviert|renovierte|hat renoviert|to renovate|Wir renovieren gerade die Küche.
+v|streichen|streicht|strich|hat gestrichen|to paint (walls)|Wir streichen das Schlafzimmer blau.
+v|einrichten|richtet ein|richtete ein|hat eingerichtet|to furnish|Sie hat die Wohnung schön eingerichtet.
+v|aufhängen|hängt auf|hängte auf|hat aufgehängt|to hang up|Ich hänge die Wäsche auf.
+v|abwaschen|wäscht ab|wusch ab|hat abgewaschen|to wash up|Wer wäscht heute ab?
+v|staubsaugen|staubsaugt|staubsaugte|hat gestaubsaugt|to vacuum|Am Samstag staubsauge ich die Wohnung.
+v|gießen|gießt|goss|hat gegossen|to water (plants)|Kannst du meine Blumen gießen?
+v|braten|brät|briet|hat gebraten|to fry, to roast|Er brät das Fleisch in der Pfanne.
+v|stören|stört|störte|hat gestört|to disturb|Die laute Musik stört mich.
+w|blond|blond|Sie hat lange blonde Haare.
+w|glatt|straight (hair); smooth|Er hat glatte schwarze Haare.
+w|attraktiv|attractive|Er ist ein attraktiver Mann.
+w|sportlich|sporty, athletic|Mein Bruder ist sehr sportlich.
+w|offen|open; open-minded|Sie ist ein offener Mensch.
+w|geduldig|patient|Die Lehrerin ist sehr geduldig.
+w|ungeduldig|impatient|Sei nicht so ungeduldig!
+w|zuverlässig|reliable|Er ist ein zuverlässiger Kollege.
+w|lieb|kind, dear|Das ist sehr lieb von dir.
+w|unfreundlich|unfriendly|Der Verkäufer war unfreundlich.
+w|unhöflich|rude, impolite|Das war sehr unhöflich.
+w|witzig|funny, witty|Mein Onkel ist sehr witzig.
+w|ernst|serious|Warum bist du so ernst?
+w|egoistisch|selfish|Er ist manchmal egoistisch.
+w|tot|dead|Seine Großeltern sind schon tot.
+w|getrennt|separated; separately|Zahlen Sie zusammen oder getrennt?
+w|ähnlich|similar|Die Geschwister sehen sich ähnlich.
+w|verschieden|different|Wir haben verschiedene Interessen.
+w|bevor|before|Bevor ich zur Arbeit gehe, frühstücke ich.
+w|seitdem|since then|Seitdem wohne ich in Hamburg.
+w|inzwischen|meanwhile; by now|Inzwischen spreche ich ganz gut Deutsch.
+p|Ich bin in Colombo geboren und aufgewachsen.|I was born and grew up in Colombo.
+p|Wir kennen uns seit der Schulzeit.|We have known each other since school.
+p|Er sieht aus wie sein Vater.|He looks like his father.
+p|Wie sieht er aus?|What does he look like?
+p|Die Wohnung ist ab 1. März frei.|The flat is free from 1 March.
+p|Darf ich Haustiere haben?|Am I allowed to have pets?
 
 ## 8 | Bildung, Kurse, Berufe
 n|die|Bildung|-|education|Bildung ist wichtig.
@@ -627,6 +1290,95 @@ w|dass|that (conjunction)|Ich hoffe, dass ich bestehe.
 w|wenn|if, when(ever)|Wenn ich Zeit habe, lerne ich.
 w|deshalb|therefore|Ich bin krank, deshalb bleibe ich zu Hause.
 w|trotzdem|nevertheless|Es regnet, trotzdem gehe ich spazieren.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|der|Teilnehmer|Teilnehmer|participant|Der Kurs hat zwölf Teilnehmer.
+n|die|Teilnehmerin|Teilnehmerinnen|participant (female)|Jede Teilnehmerin bekommt ein Zertifikat.
+n|der|Kursleiter|Kursleiter|course instructor|Der Kursleiter erklärt die Grammatik sehr gut.
+n|die|Lektion|Lektionen|lesson, unit|Heute beginnen wir mit Lektion 5.
+n|das|Niveau|Niveaus|level|Welches Niveau hat der Kurs?
+n|die|Stufe|Stufen|level, stage; step|Nach dieser Stufe kommt B1.
+n|der|Wortschatz|-|vocabulary|Ich lerne jeden Tag neuen Wortschatz.
+n|die|Bedeutung|Bedeutungen|meaning|Was ist die Bedeutung von diesem Wort?|Words ending in -ung are die
+n|der|Fehler|Fehler|mistake|Ich mache noch viele Fehler.
+n|das|Beispiel|Beispiele|example|Können Sie ein Beispiel geben?
+n|der|Text|Texte|text|Lesen Sie den Text und beantworten Sie die Fragen.
+n|die|Muttersprache|Muttersprachen|native language|Meine Muttersprache ist Tamil.
+n|die|Fremdsprache|Fremdsprachen|foreign language|Deutsch ist meine zweite Fremdsprache.
+n|das|Semester|Semester|semester, term|Ich bin im dritten Semester.
+n|die|Vorlesung|Vorlesungen|lecture|Die Vorlesung beginnt um 9 Uhr.|Words ending in -ung are die
+n|das|Stipendium|Stipendien|scholarship|Sie hat ein Stipendium bekommen.
+n|die|Berufsschule|Berufsschulen|vocational school|Zweimal pro Woche geht er in die Berufsschule.
+n|der|Azubi|Azubis|trainee, apprentice|Unsere Firma sucht zwei Azubis.
+n|die|Lehre|Lehren|apprenticeship|Er macht eine Lehre als Elektriker.
+n|der|Anwalt|Anwälte|lawyer|Sie braucht einen Anwalt.
+n|die|Anwältin|Anwältinnen|lawyer (female)|Meine Schwester arbeitet als Anwältin.
+n|der|Friseur|Friseure|hairdresser|Ich habe morgen einen Termin beim Friseur.
+n|die|Friseurin|Friseurinnen|hairdresser (female)|Die Friseurin schneidet mir die Haare.
+n|der|Bäcker|Bäcker|baker|Der Bäcker steht um drei Uhr auf.
+n|der|Kellner|Kellner|waiter|Der Kellner bringt die Speisekarte.
+n|die|Kellnerin|Kellnerinnen|waitress|Die Kellnerin ist sehr freundlich.
+n|der|Elektriker|Elektriker|electrician|Wir brauchen einen Elektriker.
+n|der|Maler|Maler|painter|Der Maler streicht die Wände.
+n|der|Bauer|Bauern|farmer|Der Bauer hat viele Kühe.
+n|der|Journalist|Journalisten|journalist|Er arbeitet als Journalist bei einer Zeitung.
+n|der|Erzieher|Erzieher|nursery teacher|Der Erzieher spielt mit den Kindern.
+n|die|Altenpflegerin|Altenpflegerinnen|care worker for the elderly (female)|Sie arbeitet als Altenpflegerin.
+n|der|Beamte|Beamten|civil servant|Der Beamte prüft meinen Pass.
+n|der|Angestellte|Angestellten|employee|Er ist Angestellter bei einer Bank.
+n|der|Schauspieler|Schauspieler|actor|Der Schauspieler ist sehr berühmt.
+n|der|Sänger|Sänger|singer|Der Sänger singt auf Englisch.
+n|der|Wissenschaftler|Wissenschaftler|scientist|Wissenschaftler forschen an einem neuen Medikament.
+n|der|Informatiker|Informatiker|computer scientist|Mein Mann ist Informatiker.
+n|die|Branche|Branchen|industry, sector|In welcher Branche arbeiten Sie?
+n|die|Schicht|Schichten|shift|Ich arbeite diese Woche in der Nachtschicht.
+n|der|Arbeitstag|Arbeitstage|working day|Mein Arbeitstag beginnt um acht.
+n|die|Werkstatt|Werkstätten|workshop, garage|Das Auto ist in der Werkstatt.
+n|die|Fabrik|Fabriken|factory|Er arbeitet in einer Fabrik.
+n|das|Werkzeug|Werkzeuge|tool|Der Handwerker bringt sein Werkzeug mit.
+n|die|Maschine|Maschinen|machine|Die Maschine ist kaputt.
+v|beibringen|bringt bei|brachte bei|hat beigebracht|to teach|Mein Vater hat mir das Schwimmen beigebracht.
+v|nachschlagen|schlägt nach|schlug nach|hat nachgeschlagen|to look up|Ich schlage das Wort im Wörterbuch nach.
+v|übersetzen|übersetzt|übersetzte|hat übersetzt|to translate|Kannst du mir den Brief übersetzen?
+v|beantworten|beantwortet|beantwortete|hat beantwortet|to answer|Bitte beantworten Sie die Fragen.
+v|aussprechen|spricht aus|sprach aus|hat ausgesprochen|to pronounce|Wie spricht man das aus?
+v|sich konzentrieren|konzentriert sich|konzentrierte sich|hat sich konzentriert|to concentrate|Ich kann mich nicht konzentrieren.
+v|merken|merkt|merkte|hat gemerkt|to notice|Ich habe den Fehler nicht gemerkt.
+v|durchfallen|fällt durch|fiel durch|ist durchgefallen|to fail (an exam)|Er ist leider durch die Prüfung gefallen.
+v|forschen|forscht|forschte|hat geforscht|to research|Sie forscht an der Universität.
+v|herstellen|stellt her|stellte her|hat hergestellt|to produce, to manufacture|Die Firma stellt Autos her.
+v|leiten|leitet|leitete|hat geleitet|to lead, to manage|Sie leitet ein kleines Team.
+v|bedienen|bedient|bediente|hat bedient|to serve; to operate|Werden Sie schon bedient?
+v|ausbilden|bildet aus|bildete aus|hat ausgebildet|to train|Die Firma bildet jedes Jahr drei Lehrlinge aus.
+v|sich informieren|informiert sich|informierte sich|hat sich informiert|to find out (about)|Ich informiere mich über Sprachkurse.
+w|fließend|fluent(ly)|Sie spricht fließend Englisch.
+w|perfekt|perfect|Niemand spricht perfekt.
+w|deutlich|clear(ly)|Bitte sprechen Sie deutlich.
+w|genau|exact(ly)|Das ist genau richtig.
+w|kompliziert|complicated|Die Grammatik ist kompliziert.
+w|verständlich|understandable|Die Erklärung ist gut verständlich.
+w|intensiv|intensive|Der Kurs ist sehr intensiv.
+w|kreativ|creative|Sie hat einen kreativen Beruf.
+w|körperlich|physical(ly)|Die Arbeit ist körperlich anstrengend.
+w|interessiert|interested|Ich bin an Technik interessiert.
+w|verantwortlich|responsible|Er ist für das Team verantwortlich.
+w|nebenbei|on the side|Sie studiert und arbeitet nebenbei.
+w|außerdem|besides, moreover|Außerdem spreche ich Englisch.
+w|denn|because, since|Ich lerne Deutsch, denn ich will in Deutschland arbeiten.
+w|sondern|but (rather)|Er ist nicht Lehrer, sondern Arzt.
+w|also|so, therefore|Ich habe Zeit, also komme ich mit.
+w|ob|whether, if|Ich weiß nicht, ob er kommt.
+w|darum|that's why|Ich war krank, darum war ich nicht im Kurs.
+w|sowohl ... als auch|both ... and|Ich spreche sowohl Englisch als auch Deutsch.
+w|entweder ... oder|either ... or|Wir fahren entweder mit dem Zug oder mit dem Auto.
+w|weder ... noch|neither ... nor|Er spricht weder Französisch noch Spanisch.
+p|Was sind Sie von Beruf?|What do you do for a living?
+p|Ich arbeite als Krankenpfleger.|I work as a nurse.
+p|Ich habe den Kurs erfolgreich abgeschlossen.|I successfully completed the course.
+p|Wie viel kostet der Kurs?|How much does the course cost?
+p|Wann beginnt der nächste Kurs?|When does the next course start?
+p|Was bedeutet dieses Wort?|What does this word mean?
+p|Wie schreibt man das?|How do you write that?
+p|Ich kann mir die Wörter nicht merken.|I can't remember the words.
 
 ## 9 | Umwelt, Reiseerlebnisse
 n|die|Umwelt|-|environment|Wir müssen die Umwelt schützen.
@@ -692,6 +1444,90 @@ w|überall|everywhere|Überall lag Müll.
 w|plötzlich|suddenly|Plötzlich fing es an zu regnen.
 w|endlich|finally, at last|Endlich sind wir angekommen.
 w|leider nicht|unfortunately not|Das hat leider nicht geklappt.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|der|Umweltschutz|-|environmental protection|Umweltschutz ist mir sehr wichtig.
+n|die|Verschmutzung|Verschmutzungen|pollution|Die Verschmutzung der Meere ist ein großes Problem.|Words ending in -ung are die
+n|die|Umweltverschmutzung|-|environmental pollution|Autos tragen zur Umweltverschmutzung bei.|Words ending in -ung are die
+n|der|Biomüll|-|organic waste|Kartoffelschalen kommen in den Biomüll.
+n|das|Altpapier|-|waste paper|Die Zeitungen kommen ins Altpapier.
+n|die|Verpackung|Verpackungen|packaging|Diese Verpackung ist aus Plastik.|Words ending in -ung are die
+n|das|Recycling|-|recycling|Recycling spart Rohstoffe.
+n|der|Rohstoff|Rohstoffe|raw material|Öl ist ein wichtiger Rohstoff.
+n|die|Sonnenenergie|-|solar energy|Auf dem Dach haben wir Sonnenenergie.
+n|die|Hitze|-|heat|Bei dieser Hitze kann ich nicht schlafen.
+n|die|Kälte|-|cold|Die Kälte im Winter macht mir nichts aus.
+n|die|Überschwemmung|Überschwemmungen|flood|Nach dem Regen gab es Überschwemmungen.|Words ending in -ung are die
+n|der|Sturm|Stürme|storm|Der Sturm hat viele Bäume umgeworfen.
+n|die|Erde|-|earth; soil|Die Erde wird immer wärmer.
+n|die|Welt|Welten|world|Ich möchte die ganze Welt sehen.
+n|der|Vogel|Vögel|bird|Am Morgen singen die Vögel.
+n|die|Kuh|Kühe|cow|Auf der Wiese stehen Kühe.
+n|das|Pferd|Pferde|horse|Meine Tochter reitet gern auf Pferden.
+n|das|Schwein|Schweine|pig|Der Bauer hat viele Schweine.
+n|das|Huhn|Hühner|hen, chicken|Die Hühner legen jeden Tag Eier.
+n|das|Schaf|Schafe|sheep|Auf dem Deich stehen viele Schafe.
+n|die|Wiese|Wiesen|meadow|Die Kinder spielen auf der Wiese.
+n|das|Feld|Felder|field|Der Bauer arbeitet auf dem Feld.
+n|der|Hügel|Hügel|hill|Hinter dem Dorf ist ein kleiner Hügel.
+n|das|Tal|Täler|valley|Das Dorf liegt in einem Tal.
+n|das|Ufer|Ufer|bank, shore|Wir machen ein Picknick am Ufer.
+n|die|Wüste|Wüsten|desert|In der Wüste regnet es selten.
+n|der|Stein|Steine|stone|Am Strand liegen viele Steine.
+n|der|Sand|-|sand|Die Kinder spielen im Sand.
+n|der|Sonnenuntergang|Sonnenuntergänge|sunset|Der Sonnenuntergang war wunderschön.
+n|der|Aufenthalt|Aufenthalte|stay|Wir wünschen Ihnen einen schönen Aufenthalt.
+n|die|Pension|Pensionen|guesthouse|Wir haben in einer kleinen Pension übernachtet.
+n|die|Ferienwohnung|Ferienwohnungen|holiday flat|Wir mieten eine Ferienwohnung an der Ostsee.
+n|die|Reiseleiterin|Reiseleiterinnen|tour guide (female)|Die Reiseleiterin zeigt uns die Altstadt.
+n|die|Altstadt|Altstädte|old town|Die Altstadt ist sehr schön.
+n|das|Schloss|Schlösser|castle, palace; lock|Wir besichtigen ein altes Schloss.
+n|die|Burg|Burgen|castle (fortress)|Auf dem Berg steht eine Burg.
+n|der|Dom|Dome|cathedral|Der Kölner Dom ist sehr berühmt.
+n|das|Denkmal|Denkmäler|monument|In der Stadt gibt es viele Denkmäler.
+n|der|Eintritt|Eintritte|admission, entry|Der Eintritt ist frei.
+n|die|Panne|Pannen|breakdown|Wir hatten auf der Autobahn eine Panne.
+n|der|Zoll|Zölle|customs|Am Flughafen müssen wir durch den Zoll.
+v|recyceln|recycelt|recycelte|hat recycelt|to recycle|In Deutschland recycelt man viel.
+v|vermeiden|vermeidet|vermied|hat vermieden|to avoid|Wir versuchen, Plastik zu vermeiden.
+v|zerstören|zerstört|zerstörte|hat zerstört|to destroy|Der Sturm hat das Dach zerstört.
+v|retten|rettet|rettete|hat gerettet|to save, to rescue|Wir müssen die Wälder retten.
+v|ausschalten|schaltet aus|schaltete aus|hat ausgeschaltet|to switch off|Schalte das Licht aus, wenn du gehst.
+v|einschalten|schaltet ein|schaltete ein|hat eingeschaltet|to switch on|Kannst du die Heizung einschalten?
+v|blühen|blüht|blühte|hat geblüht|to bloom|Im Frühling blühen die Bäume.
+v|besichtigen|besichtigt|besichtigte|hat besichtigt|to visit (a sight), to tour|Wir besichtigen heute den Dom.
+v|sich verfahren|verfährt sich|verfuhr sich|hat sich verfahren|to get lost (driving)|Ohne Navi verfahre ich mich immer.
+v|abschließen|schließt ab|schloss ab|hat abgeschlossen|to lock|Hast du die Tür abgeschlossen?
+v|auspacken|packt aus|packte aus|hat ausgepackt|to unpack|Ich packe zuerst den Koffer aus.
+v|tauchen|taucht|tauchte|hat/ist getaucht|to dive|Im Urlaub sind wir jeden Tag getaucht.
+v|segeln|segelt|segelte|ist/hat gesegelt|to sail|Wir sind über den See gesegelt.
+v|zelten|zeltet|zeltete|hat gezeltet|to camp|Wir haben am See gezeltet.
+v|sich verspäten|verspätet sich|verspätete sich|hat sich verspätet|to be late|Der Flug hat sich um eine Stunde verspätet.
+w|nachhaltig|sustainable|Wir möchten nachhaltig leben.
+w|ökologisch|ecological|Ökologische Produkte sind oft teurer.
+w|biologisch|organic, biological|Ich kaufe biologisches Gemüse.
+w|giftig|poisonous, toxic|Diese Pflanze ist giftig.
+w|wild|wild|Im Wald leben viele wilde Tiere.
+w|still|quiet, still|Im Wald war es ganz still.
+w|herrlich|wonderful, glorious|Das Wetter war herrlich.
+w|abenteuerlich|adventurous|Die Fahrt war ziemlich abenteuerlich.
+w|berühmt|famous|Das Schloss ist sehr berühmt.
+w|fremd|foreign, strange|Am Anfang war alles fremd für mich.
+w|typisch|typical|Was ist typisch für dein Land?
+w|preiswert|good value|Die Pension war sauber und preiswert.
+w|ausgebucht|fully booked|Das Hotel ist leider ausgebucht.
+w|weg|away, gone|Mein Koffer ist weg!
+w|zurück|back|Wann bist du zurück?
+w|nirgends|nowhere|Ich finde meinen Pass nirgends.
+w|irgendwo|somewhere|Ich habe den Schlüssel irgendwo hingelegt.
+w|dort|there|Dort drüben ist der Strand.
+w|dorthin|there (direction)|Wie komme ich dorthin?
+w|trotz|despite|Trotz des Regens sind wir gewandert.
+w|wegen|because of|Wegen des Streiks fährt kein Zug.
+p|Was hast du im Urlaub gemacht?|What did you do on holiday?
+p|Wir hatten großes Glück mit dem Wetter.|We were very lucky with the weather.
+p|Das hat mir am besten gefallen.|That's what I liked best.
+p|Mach bitte das Licht aus.|Please turn off the light.
+p|Wohin kommt der Müll?|Where does the rubbish go?
 
 ## 10 | Gesundheit, Sport, Zukunftspläne
 n|die|Gesundheit|-|health|Gesundheit ist das Wichtigste.
@@ -753,6 +1589,88 @@ w|um ... zu|in order to|Ich lerne Deutsch, um die Prüfung zu bestehen.
 w|damit|so that|Ich spare, damit ich reisen kann.
 w|besser|better|Ich spreche jetzt besser Deutsch.
 w|am besten|best|Am besten lernst du jeden Tag.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Fitness|-|fitness|Für meine Fitness gehe ich dreimal pro Woche laufen.
+n|die|Sportart|Sportarten|type of sport|Welche Sportart machst du am liebsten?
+n|der|Wettkampf|Wettkämpfe|competition|Am Sonntag hat sie einen Wettkampf.
+n|die|Meisterschaft|Meisterschaften|championship|Die Mannschaft hat die Meisterschaft gewonnen.|Words ending in -schaft are die
+n|der|Sieg|Siege|victory, win|Nach dem Sieg haben wir gefeiert.
+n|die|Niederlage|Niederlagen|defeat|Die Niederlage war bitter.
+n|das|Tor|Tore|goal; gate|Er hat zwei Tore geschossen.
+n|der|Spieler|Spieler|player|Der Spieler ist verletzt.
+n|der|Trainer|Trainer|coach|Unser Trainer ist sehr streng.
+n|der|Fan|Fans|fan|Die Fans singen im Stadion.
+n|das|Stadion|Stadien|stadium|Das Stadion hat 50.000 Plätze.
+n|der|Sportplatz|Sportplätze|sports ground|Wir treffen uns auf dem Sportplatz.
+n|die|Halle|Hallen|hall|Im Winter trainieren wir in der Halle.
+n|das|Mitglied|Mitglieder|member|Ich bin Mitglied im Tennisverein.
+n|der|Muskel|Muskeln|muscle|Nach dem Training tun mir die Muskeln weh.
+n|die|Kraft|Kräfte|strength, power|Er hat viel Kraft.
+n|der|Schlaf|-|sleep|Ausreichend Schlaf ist wichtig für die Gesundheit.
+n|das|Vitamin|Vitamine|vitamin|Obst hat viele Vitamine.
+n|das|Fett|Fette|fat|Das Essen hat zu viel Fett.
+n|die|Kalorie|Kalorien|calorie|Eine Cola hat viele Kalorien.
+n|das|Übergewicht|-|excess weight|Viele Kinder haben Übergewicht.
+n|die|Zigarette|Zigaretten|cigarette|Er raucht zehn Zigaretten am Tag.
+n|der|Alkohol|-|alcohol|Ich trinke keinen Alkohol.
+n|die|Gewohnheit|Gewohnheiten|habit|Rauchen ist eine schlechte Gewohnheit.|Words ending in -heit are die
+n|die|Entspannung|-|relaxation|Yoga ist gut zur Entspannung.|Words ending in -ung are die
+n|die|Freizeitaktivität|Freizeitaktivitäten|leisure activity|Wandern ist meine liebste Freizeitaktivität.
+n|die|Vorsorge|-|preventive care|Gehen Sie regelmäßig zur Vorsorge.
+n|die|Impfung|Impfungen|vaccination|Für die Reise brauche ich eine Impfung.|Words ending in -ung are die
+n|die|Operation|Operationen|operation|Die Operation ist gut gelaufen.
+n|der|Gips|Gipse|plaster cast|Sein Arm ist in Gips.
+n|das|Pflaster|Pflaster|plaster (for a cut)|Hast du ein Pflaster für mich?
+n|die|Absicht|Absichten|intention|Ich habe die Absicht, in Deutschland zu bleiben.
+n|die|Entscheidung|Entscheidungen|decision|Das war eine schwierige Entscheidung.|Words ending in -ung are die
+n|der|Erfolg|Erfolge|success|Ich wünsche dir viel Erfolg!
+n|die|Karriere|Karrieren|career|Sie möchte Karriere machen.
+n|die|Familienplanung|-|family planning|Familienplanung ist bei uns noch kein Thema.
+v|sich anstrengen|strengt sich an|strengte sich an|hat sich angestrengt|to make an effort|Du musst dich mehr anstrengen.
+v|sich entspannen|entspannt sich|entspannte sich|hat sich entspannt|to relax|Am Wochenende entspanne ich mich.
+v|sich ernähren|ernährt sich|ernährte sich|hat sich ernährt|to eat, to feed oneself|Ich ernähre mich gesund.
+v|schießen|schießt|schoss|hat geschossen|to shoot|Er hat ein Tor geschossen.
+v|werfen|wirft|warf|hat geworfen|to throw|Wirf mir den Ball zu!
+v|springen|springt|sprang|ist gesprungen|to jump|Der Hund springt über den Zaun.
+v|reiten|reitet|ritt|ist geritten|to ride (a horse)|Sie reitet seit ihrer Kindheit.
+v|Ski fahren|fährt Ski|fuhr Ski|ist Ski gefahren|to ski|Im Winter fahren wir Ski.
+v|turnen|turnt|turnte|hat geturnt|to do gymnastics|Die Kinder turnen in der Halle.
+v|sich aufwärmen|wärmt sich auf|wärmte sich auf|hat sich aufgewärmt|to warm up|Vor dem Training wärmen wir uns auf.
+v|operieren|operiert|operierte|hat operiert|to operate|Das Knie muss operiert werden.
+v|impfen|impft|impfte|hat geimpft|to vaccinate|Haben Sie Ihr Kind impfen lassen?
+v|heilen|heilt|heilte|ist/hat geheilt|to heal|Die Wunde heilt gut.
+v|sich entscheiden|entscheidet sich|entschied sich|hat sich entschieden|to decide|Ich habe mich für den Kurs entschieden.
+v|erfüllen|erfüllt|erfüllte|hat erfüllt|to fulfil|Er hat sich einen Traum erfüllt.
+v|verbessern|verbessert|verbesserte|hat verbessert|to improve|Ich möchte mein Deutsch verbessern.
+v|vorbereiten|bereitet vor|bereitete vor|hat vorbereitet|to prepare|Ich bereite das Essen vor.
+w|fettig|greasy, fatty|Pommes sind sehr fettig.
+w|ausgewogen|balanced|Eine ausgewogene Ernährung ist wichtig.
+w|ausreichend|sufficient|Trinken Sie ausreichend Wasser.
+w|aktiv|active|Mein Opa ist noch sehr aktiv.
+w|erschöpft|exhausted|Nach dem Marathon war ich erschöpft.
+w|ehrgeizig|ambitious|Sie ist sehr ehrgeizig.
+w|professionell|professional|Er spielt professionell Fußball.
+w|unentschieden|draw; undecided|Das Spiel endete unentschieden.
+w|zukünftig|future|Mein zukünftiger Chef ist sehr nett.
+w|möglichst|as ... as possible|Ich möchte möglichst schnell B1 schaffen.
+w|wahrscheinlich|probably|Wahrscheinlich ziehen wir nächstes Jahr um.
+w|bestimmt|definitely|Das schaffst du bestimmt!
+w|hoffentlich|hopefully|Hoffentlich bestehe ich die Prüfung.
+w|vorhin|a moment ago|Ich habe vorhin mit ihm telefoniert.
+w|demnächst|soon, shortly|Demnächst beginne ich einen neuen Kurs.
+w|eines Tages|one day|Eines Tages möchte ich ein Haus kaufen.
+w|spätestens|at the latest|Spätestens um acht bin ich zu Hause.
+w|frühestens|at the earliest|Ich komme frühestens am Montag.
+w|lieber|rather, preferably|Ich trinke lieber Tee.
+w|am liebsten|most of all, best|Am liebsten spiele ich Tennis.
+p|Ich habe vor, nächstes Jahr ...|I'm planning to ... next year.
+p|Mein Ziel ist es, die B1-Prüfung zu bestehen.|My goal is to pass the B1 exam.
+p|Ich treibe dreimal pro Woche Sport.|I do sport three times a week.
+p|Wer hat gewonnen?|Who won?
+p|Wie ist das Spiel ausgegangen?|How did the match end?
+p|Halt dich fit!|Keep fit!
+p|Das Training lohnt sich.|The training is worth it.
+p|Was wünschst du dir zum Geburtstag?|What would you like for your birthday?
 
 ## 11 | Arbeit, Bewerbung, Geld, Beschwerden
 n|die|Bewerbung|Bewerbungen|application|Ich schreibe eine Bewerbung.
@@ -820,6 +1738,87 @@ p|Mit freundlichen Grüßen|Kind regards (formal letter ending)
 p|Hiermit bewerbe ich mich um die Stelle als ...|I hereby apply for the position of ...
 p|Ich möchte mich über ... beschweren.|I would like to complain about ...
 p|Ich bitte Sie, mir das Geld zurückzuerstatten.|I ask you to refund the money.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Arbeitszeit|Arbeitszeiten|working hours|Ich habe flexible Arbeitszeiten.
+n|die|Gleitzeit|-|flexitime|Bei uns gibt es Gleitzeit.
+n|das|Homeoffice|-|working from home|Zweimal pro Woche arbeite ich im Homeoffice.
+n|die|Probezeit|Probezeiten|probation period|Die Probezeit dauert sechs Monate.
+n|der|Urlaubsanspruch|Urlaubsansprüche|holiday entitlement|Ich habe 30 Tage Urlaubsanspruch.
+n|die|Qualifikation|Qualifikationen|qualification|Welche Qualifikationen haben Sie?
+n|die|Voraussetzung|Voraussetzungen|requirement|Gute Deutschkenntnisse sind Voraussetzung.|Words ending in -ung are die
+n|die|Berufserfahrung|-|work experience|Ich habe fünf Jahre Berufserfahrung.|Words ending in -ung are die
+n|die|Stärke|Stärken|strength|Meine Stärke ist die Teamarbeit.
+n|die|Schwäche|Schwächen|weakness|Was sind Ihre Schwächen?
+n|das|Team|Teams|team|Ich arbeite gern im Team.
+n|die|Abteilung|Abteilungen|department|In welcher Abteilung arbeiten Sie?|Words ending in -ung are die
+n|der|Betrieb|Betriebe|company, business|Der Betrieb hat 200 Mitarbeiter.
+n|das|Unternehmen|Unternehmen|company, enterprise|Sie arbeitet bei einem großen Unternehmen.
+n|der|Auftrag|Aufträge|order, assignment|Wir haben einen neuen Auftrag bekommen.
+n|das|Projekt|Projekte|project|Das Projekt dauert ein Jahr.
+n|die|Gewerkschaft|Gewerkschaften|trade union|Die Gewerkschaft fordert mehr Lohn.|Words ending in -schaft are die
+n|der|Streik|Streiks|strike|Wegen des Streiks fahren keine Busse.
+n|die|Arbeitslosigkeit|-|unemployment|Die Arbeitslosigkeit ist gesunken.|Words ending in -keit are die
+n|das|Einkommen|Einkommen|income|Mein Einkommen reicht zum Leben.
+n|die|Gehaltserhöhung|Gehaltserhöhungen|pay rise|Ich möchte eine Gehaltserhöhung.|Words ending in -ung are die
+n|der|Bonus|Boni|bonus|Am Jahresende gibt es einen Bonus.
+n|der|Geldautomat|Geldautomaten|cash machine|Wo ist der nächste Geldautomat?
+n|das|Bargeld|-|cash|Ich habe kein Bargeld dabei.
+n|die|Münze|Münzen|coin|Hast du eine Münze für den Einkaufswagen?
+n|der|Schein|Scheine|banknote|Kannst du mir einen Zehn-Euro-Schein wechseln?
+n|die|EC-Karte|EC-Karten|debit card|Kann ich mit EC-Karte zahlen?
+n|die|Geheimzahl|Geheimzahlen|PIN|Geben Sie bitte Ihre Geheimzahl ein.
+n|der|Kontoauszug|Kontoauszüge|bank statement|Ich drucke meinen Kontoauszug aus.
+n|der|Kredit|Kredite|loan, credit|Wir brauchen einen Kredit für das Haus.
+n|die|Zinsen|(pl)|interest|Die Zinsen sind gerade niedrig.
+n|der|Betrag|Beträge|amount|Bitte überweisen Sie den Betrag bis Freitag.
+n|die|Mahnung|Mahnungen|payment reminder|Ich habe eine Mahnung bekommen.|Words ending in -ung are die
+n|die|Reklamation|Reklamationen|complaint (about goods)|Ich habe eine Reklamation.
+n|das|Gerät|Geräte|device, appliance|Das Gerät funktioniert nicht mehr.
+n|der|Ersatz|-|replacement|Wir schicken Ihnen sofort Ersatz.
+n|die|Rücksendung|Rücksendungen|return (of goods)|Die Rücksendung ist kostenlos.|Words ending in -ung are die
+n|das|Missverständnis|Missverständnisse|misunderstanding|Das war ein Missverständnis.
+v|verhandeln|verhandelt|verhandelte|hat verhandelt|to negotiate|Wir verhandeln über das Gehalt.
+v|befördern|befördert|beförderte|hat befördert|to promote|Sie wurde zur Abteilungsleiterin befördert.
+v|entlassen|entlässt|entließ|hat entlassen|to dismiss, to lay off|Die Firma hat 50 Mitarbeiter entlassen.
+v|streiken|streikt|streikte|hat gestreikt|to strike|Die Piloten streiken heute.
+v|abheben|hebt ab|hob ab|hat abgehoben|to withdraw (money)|Ich hebe 100 Euro ab.
+v|einzahlen|zahlt ein|zahlte ein|hat eingezahlt|to pay in|Ich zahle das Geld auf mein Konto ein.
+v|reichen|reicht|reichte|hat gereicht|to be enough|Das Geld reicht nicht.
+v|eröffnen|eröffnet|eröffnete|hat eröffnet|to open (an account, a shop)|Ich möchte ein Konto eröffnen.
+v|reklamieren|reklamiert|reklamierte|hat reklamiert|to complain about (goods)|Ich möchte diesen Toaster reklamieren.
+v|ersetzen|ersetzt|ersetzte|hat ersetzt|to replace|Wir ersetzen Ihnen das kaputte Gerät.
+v|mitteilen|teilt mit|teilte mit|hat mitgeteilt|to inform|Bitte teilen Sie uns Ihre neue Adresse mit.
+v|bestätigen|bestätigt|bestätigte|hat bestätigt|to confirm|Bitte bestätigen Sie den Termin.
+v|verschieben|verschiebt|verschob|hat verschoben|to postpone|Wir müssen das Treffen verschieben.
+v|annehmen|nimmt an|nahm an|hat angenommen|to accept; to assume|Ich nehme die Stelle an.
+v|verlangen|verlangt|verlangte|hat verlangt|to demand|Der Kunde verlangt sein Geld zurück.
+v|sich bedanken|bedankt sich|bedankte sich|hat sich bedankt|to say thank you|Ich bedanke mich für Ihre Hilfe.
+w|flexibel|flexible|Ich bin zeitlich flexibel.
+w|teamfähig|able to work in a team|Wir suchen teamfähige Mitarbeiter.
+w|belastbar|able to work under pressure|Sie sind belastbar und zuverlässig.
+w|motiviert|motivated|Ich bin sehr motiviert.
+w|qualifiziert|qualified|Er ist gut qualifiziert.
+w|erfahren|experienced|Wir suchen eine erfahrene Köchin.
+w|angestellt|employed|Ich bin bei einer Bank angestellt.
+w|gerecht|fair, just|Das ist nicht gerecht.
+w|reich|rich|Er ist sehr reich.
+w|arm|poor|Viele Menschen sind arm.
+w|kostenpflichtig|subject to a charge|Die Hotline ist kostenpflichtig.
+w|inklusive|including|Der Preis ist inklusive Mehrwertsteuer.
+w|beschädigt|damaged|Das Paket war beschädigt.
+w|defekt|faulty, broken|Der Fernseher ist defekt.
+w|dringend|urgent(ly)|Ich brauche dringend einen Termin.
+w|innerhalb|within|Bitte zahlen Sie innerhalb von zwei Wochen.
+w|bereits|already|Ich habe bereits bezahlt.
+w|stattdessen|instead|Stattdessen bekam ich einen Gutschein.
+w|ansonsten|otherwise|Ansonsten ist alles in Ordnung.
+p|Ich interessiere mich für die Stelle als ...|I'm interested in the position of ...
+p|Über eine Einladung zu einem Vorstellungsgespräch freue ich mich sehr.|I would be very pleased to be invited to an interview.
+p|Ich warte seit drei Wochen auf meine Bestellung.|I've been waiting three weeks for my order.
+p|Ich erwarte eine schnelle Lösung.|I expect a quick solution.
+p|Können Sie mir einen Teil des Preises erstatten?|Can you refund part of the price?
+p|Das ist nicht in Ordnung.|That's not OK.
+p|Ein neues Auto können wir uns nicht leisten.|We can't afford a new car.
 
 ## 12 | Gesellschaft, Kultur, Politik
 n|die|Gesellschaft|Gesellschaften|society|Wir leben in einer offenen Gesellschaft.
@@ -881,6 +1880,98 @@ w|erlaubt|allowed|Ist Fotografieren erlaubt?
 w|einerseits ... andererseits|on the one hand ... on the other|Einerseits ist es teuer, andererseits praktisch.
 w|obwohl|although|Obwohl es regnet, gehe ich raus.
 w|zum Beispiel|for example|Zum Beispiel in Bayern.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Kunst|Künste|art|Sie interessiert sich für moderne Kunst.
+n|der|Künstler|Künstler|artist|Der Künstler stellt seine Bilder aus.
+n|das|Gemälde|Gemälde|painting|Das Gemälde hängt im Museum.
+n|die|Oper|Opern|opera|Wir gehen heute Abend in die Oper.
+n|das|Orchester|Orchester|orchestra|Das Orchester spielt Beethoven.
+n|die|Bühne|Bühnen|stage|Die Schauspieler stehen auf der Bühne.
+n|die|Vorstellung|Vorstellungen|performance, show|Die Vorstellung beginnt um 20 Uhr.|Words ending in -ung are die
+n|das|Publikum|-|audience|Das Publikum hat lange geklatscht.
+n|der|Roman|Romane|novel|Ich lese gerade einen spannenden Roman.
+n|der|Schriftsteller|Schriftsteller|writer|Goethe ist ein berühmter Schriftsteller.
+n|das|Gedicht|Gedichte|poem|Die Kinder lernen ein Gedicht.
+n|das|Festival|Festivals|festival|Im Sommer fahren wir auf ein Musikfestival.
+n|der|Karneval|Karnevale|carnival|In Köln feiert man Karneval.
+n|das|Weihnachten|-|Christmas|Weihnachten feiern wir mit der Familie.
+n|das|Ostern|-|Easter|An Ostern suchen die Kinder Eier.
+n|das|Silvester|-|New Year's Eve|An Silvester gibt es ein Feuerwerk.
+n|der|Brauch|Bräuche|custom|Das ist ein alter Brauch.
+n|die|Sitte|Sitten|custom, practice|Andere Länder, andere Sitten.
+n|der|Glaube|-|belief, faith|Der Glaube ist für sie sehr wichtig.
+n|die|Moschee|Moscheen|mosque|Am Freitag geht er in die Moschee.
+n|der|Tempel|Tempel|temple|In der Stadt gibt es einen Hindu-Tempel.
+n|die|Minderheit|Minderheiten|minority|In Deutschland gibt es mehrere Minderheiten.|Words ending in -heit are die
+n|die|Herkunft|-|origin|Die Herkunft spielt keine Rolle.
+n|die|Migration|-|migration|Migration verändert die Gesellschaft.
+n|der|Flüchtling|Flüchtlinge|refugee|Viele Flüchtlinge lernen Deutsch.
+n|die|Gleichheit|-|equality|Gleichheit vor dem Gesetz ist ein Grundrecht.|Words ending in -heit are die
+n|die|Diskriminierung|Diskriminierungen|discrimination|Diskriminierung ist verboten.|Words ending in -ung are die
+n|die|Armut|-|poverty|Armut ist ein großes Problem.
+n|der|Reichtum|Reichtümer|wealth|Reichtum macht nicht immer glücklich.
+n|die|Arbeitswelt|-|world of work|Die Arbeitswelt verändert sich schnell.
+n|die|Technik|Techniken|technology; technique|Die Technik entwickelt sich sehr schnell.
+n|die|Entwicklung|Entwicklungen|development|Das ist eine gute Entwicklung.|Words ending in -ung are die
+n|der|Politiker|Politiker|politician|Der Politiker hält eine Rede.
+n|die|Rede|Reden|speech|Die Rede war sehr lang.
+n|der|Wähler|Wähler|voter|Die Wähler haben entschieden.
+n|die|Stimme|Stimmen|voice; vote|Jede Stimme zählt.
+n|der|Minister|Minister|minister|Der Minister hat ein neues Gesetz vorgestellt.
+n|die|Ministerin|Ministerinnen|minister (female)|Die Ministerin besucht die Schule.
+n|die|Demonstration|Demonstrationen|demonstration|Tausende Menschen kamen zur Demonstration.
+n|die|Gemeinde|Gemeinden|municipality; community|Die Gemeinde baut einen neuen Kindergarten.
+n|die|Hilfe|Hilfen|help|Danke für deine Hilfe!
+n|die|Spende|Spenden|donation|Die Organisation lebt von Spenden.
+n|die|Organisation|Organisationen|organisation|Sie arbeitet für eine internationale Organisation.
+n|die|Kritik|Kritiken|criticism; review|Der Film hat gute Kritiken bekommen.
+n|die|Lage|Lagen|situation; location|Die wirtschaftliche Lage ist schwierig.
+n|die|Wirtschaft|-|economy|Die Wirtschaft wächst.|Words ending in -schaft are die
+v|ausstellen|stellt aus|stellte aus|hat ausgestellt|to exhibit; to issue|Das Museum stellt Bilder von Picasso aus.
+v|klatschen|klatscht|klatschte|hat geklatscht|to clap|Am Ende hat das Publikum laut geklatscht.
+v|auftreten|tritt auf|trat auf|ist aufgetreten|to perform; to appear|Die Band tritt heute Abend auf.
+v|glauben an|glaubt|glaubte|hat geglaubt|to believe in|Sie glaubt an Gott.
+v|beten|betet|betete|hat gebetet|to pray|Er betet jeden Tag.
+v|respektieren|respektiert|respektierte|hat respektiert|to respect|Wir respektieren andere Meinungen.
+v|akzeptieren|akzeptiert|akzeptierte|hat akzeptiert|to accept|Ich akzeptiere deine Entscheidung.
+v|kritisieren|kritisiert|kritisierte|hat kritisiert|to criticise|Die Opposition kritisiert die Regierung.
+v|fordern|fordert|forderte|hat gefordert|to demand|Die Menschen fordern mehr Klimaschutz.
+v|spenden|spendet|spendete|hat gespendet|to donate|Wir spenden jedes Jahr für Kinder in Not.
+v|sich einsetzen für|setzt sich ein|setzte sich ein|hat sich eingesetzt|to stand up for|Sie setzt sich für Frauenrechte ein.
+v|sich verändern|verändert sich|veränderte sich|hat sich verändert|to change|Die Stadt hat sich sehr verändert.
+v|sich entwickeln|entwickelt sich|entwickelte sich|hat sich entwickelt|to develop|Das Kind entwickelt sich gut.
+v|beeinflussen|beeinflusst|beeinflusste|hat beeinflusst|to influence|Die Medien beeinflussen unsere Meinung.
+v|abstimmen|stimmt ab|stimmte ab|hat abgestimmt|to vote|Das Parlament stimmt heute über das Gesetz ab.
+v|behaupten|behauptet|behauptete|hat behauptet|to claim|Er behauptet, dass er recht hat.
+v|herrschen|herrscht|herrschte|hat geherrscht|to prevail; to rule|In der Stadt herrscht Chaos.
+v|erfinden|erfindet|erfand|hat erfunden|to invent|Wer hat das Telefon erfunden?
+w|kulturell|cultural|Die Stadt hat ein großes kulturelles Angebot.
+w|religiös|religious|Meine Eltern sind sehr religiös.
+w|christlich|Christian|Weihnachten ist ein christliches Fest.
+w|muslimisch|Muslim|Sie kommt aus einer muslimischen Familie.
+w|jüdisch|Jewish|In Berlin gibt es ein jüdisches Museum.
+w|gesellschaftlich|social, societal|Das ist ein gesellschaftliches Problem.
+w|wirtschaftlich|economic|Die wirtschaftliche Situation ist gut.
+w|fremdenfeindlich|xenophobic|Fremdenfeindliche Parolen sind inakzeptabel.
+w|multikulturell|multicultural|Berlin ist eine multikulturelle Stadt.
+w|ehrenamtlich|voluntary, unpaid|Sie arbeitet ehrenamtlich im Altenheim.
+w|umstritten|controversial|Das Thema ist sehr umstritten.
+w|national|national|Heute ist ein nationaler Feiertag.
+w|klassisch|classical|Er hört gern klassische Musik.
+w|weltweit|worldwide|Das Lied ist weltweit bekannt.
+w|meiner Meinung nach|in my opinion|Meiner Meinung nach ist das richtig.
+w|dagegen|against it; in contrast|Ich bin dagegen.
+w|dafür|for it, in favour|Die meisten sind dafür.
+w|deswegen|therefore, that's why|Es regnet, deswegen bleiben wir zu Hause.
+w|jedoch|however|Das Konzert war gut, jedoch zu teuer.
+w|allerdings|however; certainly|Das Essen war gut, allerdings etwas teuer.
+p|Ich bin dafür, dass ...|I'm in favour of ...
+p|Ich bin dagegen, weil ...|I'm against it because ...
+p|Frohe Weihnachten!|Merry Christmas!
+p|Frohe Ostern!|Happy Easter!
+p|Guten Rutsch ins neue Jahr!|Happy New Year! (said before New Year)
+p|Frohes neues Jahr!|Happy New Year!
+p|Das ist bei uns ganz anders.|It's completely different where I come from.
 
 ## 13 | Prüfung Schreiben: E-Mails und Briefe
 p|Liebe Anna, / Lieber Tom,|Dear Anna / Dear Tom (informal)
@@ -917,6 +2008,87 @@ n|die|Anfrage|Anfragen|enquiry|Vielen Dank für Ihre Anfrage.
 n|die|Einladung|Einladungen|invitation|Danke für die Einladung!
 n|die|Absage|Absagen|cancellation, refusal|Ich habe eine Absage bekommen.
 n|die|Zusage|Zusagen|acceptance, confirmation|Wir freuen uns über Ihre Zusage.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|der|Absender|Absender|sender|Der Absender steht oben links.
+n|der|Empfänger|Empfänger|recipient|Schreiben Sie den Namen des Empfängers auf den Umschlag.
+n|der|Umschlag|Umschläge|envelope|Ich brauche einen Umschlag für den Brief.
+n|die|Mitteilung|Mitteilungen|notice, message|Wir haben eine wichtige Mitteilung für Sie.|Words ending in -ung are die
+n|die|Bitte|Bitten|request|Ich habe eine Bitte an Sie.
+n|der|Dank|-|thanks|Vielen Dank für Ihre schnelle Antwort.
+n|der|Glückwunsch|Glückwünsche|congratulations|Herzlichen Glückwunsch zur Hochzeit!
+n|die|Feier|Feiern|celebration, party|Die Feier beginnt um 19 Uhr.
+n|das|Treffen|Treffen|meeting|Das Treffen findet am Montag statt.
+n|die|Veranstaltung|Veranstaltungen|event|Die Veranstaltung ist kostenlos.|Words ending in -ung are die
+n|der|Anlass|Anlässe|occasion|Zu welchem Anlass feiert ihr?
+n|die|Verabredung|Verabredungen|appointment, date|Ich habe heute Abend eine Verabredung.|Words ending in -ung are die
+n|der|Grund|Gründe|reason|Aus diesem Grund kann ich nicht kommen.
+n|die|Ursache|Ursachen|cause|Was ist die Ursache für das Problem?
+n|die|Folge|Folgen|consequence|Das hat negative Folgen.
+n|der|Zweck|Zwecke|purpose|Zu welchem Zweck brauchen Sie die Bescheinigung?
+n|die|Situation|Situationen|situation|Die Situation ist schwierig.
+n|der|Fall|Fälle|case|In diesem Fall rufen Sie bitte an.
+n|die|Ausnahme|Ausnahmen|exception|Das ist eine Ausnahme.
+n|die|Regel|Regeln|rule|Ich halte mich an die Regeln.
+n|das|Ende|Enden|end|Ende Mai ziehe ich um.
+n|der|Anfang|Anfänge|beginning|Am Anfang war alles neu.
+n|die|Mitte|-|middle|Ich komme Mitte Juni.
+n|die|Hälfte|Hälften|half|Die Hälfte der Teilnehmer kommt aus Asien.
+n|das|Viertel|Viertel|quarter; district|Wir wohnen in einem ruhigen Viertel.
+n|die|Menge|Mengen|quantity, lot|Wir haben eine Menge Arbeit.
+n|die|Zahl|Zahlen|number|Die Zahl der Teilnehmer steigt.
+n|der|Teil|Teile|part|Der erste Teil war leicht.
+n|die|Art|Arten|kind, type; way|Welche Art von Musik hörst du gern?
+n|die|Sache|Sachen|thing, matter|Ich muss noch ein paar Sachen erledigen.
+n|das|Ding|Dinge|thing|Wie heißt das Ding auf Deutsch?
+n|die|Gelegenheit|Gelegenheiten|opportunity|Bei Gelegenheit rufe ich dich an.|Words ending in -heit are die
+n|die|Ahnung|Ahnungen|idea, clue|Ich habe keine Ahnung.|Words ending in -ung are die
+n|der|Eindruck|Eindrücke|impression|Ich hatte einen guten Eindruck.
+n|die|Wahrheit|Wahrheiten|truth|Sag mir die Wahrheit!|Words ending in -heit are die
+n|der|Zusammenhang|Zusammenhänge|connection, context|In diesem Zusammenhang möchte ich fragen ...
+v|sich erkundigen|erkundigt sich|erkundigte sich|hat sich erkundigt|to enquire|Ich möchte mich nach dem Preis erkundigen.
+v|zusagen|sagt zu|sagte zu|hat zugesagt|to accept (an invitation)|Ich habe für Samstag zugesagt.
+v|sich melden|meldet sich|meldete sich|hat sich gemeldet|to get in touch|Melde dich, wenn du angekommen bist!
+v|beilegen|legt bei|legte bei|hat beigelegt|to enclose|Ich lege eine Kopie meines Zeugnisses bei.
+v|weiterleiten|leitet weiter|leitete weiter|hat weitergeleitet|to forward|Ich leite dir die E-Mail weiter.
+v|erhalten|erhält|erhielt|hat erhalten|to receive|Ich habe Ihren Brief erhalten.
+v|hinweisen|weist hin|wies hin|hat hingewiesen|to point out|Ich möchte darauf hinweisen, dass ...
+v|vorkommen|kommt vor|kam vor|ist vorgekommen|to happen, to occur|So etwas kommt nicht wieder vor.
+v|klären|klärt|klärte|hat geklärt|to clarify, to sort out|Wir müssen das noch klären.
+v|erledigen|erledigt|erledigte|hat erledigt|to deal with, to get done|Ich muss noch einiges erledigen.
+v|organisieren|organisiert|organisierte|hat organisiert|to organise|Wer organisiert die Party?
+v|beschreiben|beschreibt|beschrieb|hat beschrieben|to describe|Beschreiben Sie Ihre Wohnung.
+v|begründen|begründet|begründete|hat begründet|to give reasons for|Begründen Sie Ihre Meinung.
+v|erwähnen|erwähnt|erwähnte|hat erwähnt|to mention|Sie hat das Problem nicht erwähnt.
+v|nennen|nennt|nannte|hat genannt|to name, to call|Nennen Sie zwei Beispiele.
+v|zusammenfassen|fasst zusammen|fasste zusammen|hat zusammengefasst|to summarise|Kannst du den Text kurz zusammenfassen?
+w|herzlich|warm, cordial|Herzliche Grüße aus Berlin!
+w|persönlich|personal(ly)|Ich möchte Sie persönlich kennenlernen.
+w|schriftlich|in writing|Bitte antworten Sie schriftlich.
+w|mündlich|oral(ly)|Die mündliche Prüfung ist am Nachmittag.
+w|telefonisch|by phone|Ich bin telefonisch erreichbar.
+w|erreichbar|reachable|Ab 18 Uhr bin ich erreichbar.
+w|baldig|early, speedy|Ich freue mich auf eine baldige Antwort.
+w|beiliegend|enclosed|Beiliegend finden Sie meinen Lebenslauf.
+w|natürlich|of course|Natürlich helfe ich dir.
+w|gern geschehen|you're welcome|Danke! – Gern geschehen.
+w|übrigens|by the way|Übrigens, hast du schon gehört?
+w|nämlich|you see, namely|Ich kann nicht kommen, ich bin nämlich krank.
+w|falls|in case, if|Falls du Fragen hast, ruf mich an.
+w|sobald|as soon as|Ich melde mich, sobald ich zu Hause bin.
+w|sodass|so that (result)|Es regnete, sodass wir zu Hause blieben.
+w|ohne dass|without (+ clause)|Er ging, ohne dass er sich verabschiedete.
+w|statt|instead of|Statt eines Briefes schreibe ich eine E-Mail.
+w|bezüglich|regarding|Bezüglich Ihrer Anfrage kann ich Ihnen mitteilen ...
+p|Ich schreibe Ihnen wegen ...|I'm writing to you about ...
+p|Vielen Dank für die Einladung, ich komme gern.|Thanks for the invitation, I'd love to come.
+p|Leider muss ich absagen.|Unfortunately I have to cancel.
+p|Könnten Sie mir bitte Bescheid geben?|Could you please let me know?
+p|Ich wäre Ihnen dankbar, wenn ...|I would be grateful if ...
+p|Für Rückfragen stehe ich gern zur Verfügung.|I'm happy to answer any further questions.
+p|Ich hoffe, es geht dir gut.|I hope you're well.
+p|Grüß deine Familie von mir!|Say hello to your family from me!
+p|Schreib mir bald!|Write soon!
+p|Herzlichen Glückwunsch zur Hochzeit!|Congratulations on your wedding!
 
 ## 14 | Prüfung Sprechen: Vorstellen und Präsentation
 p|Darf ich mich kurz vorstellen? Ich heiße ...|May I briefly introduce myself? My name is ...
@@ -948,6 +2120,95 @@ n|die|Präsentation|Präsentationen|presentation|Meine Präsentation dauert drei
 n|der|Punkt|Punkte|point|Das ist ein wichtiger Punkt.
 n|die|Folie|Folien|slide|Auf der ersten Folie sehen Sie das Thema.
 n|das|Thema|Themen|topic|Das Thema ist Umwelt.|-ma is mostly das: das Thema, das Klima
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Speisekarte|Speisekarten|menu|Könnte ich bitte die Speisekarte haben?
+n|die|Vorspeise|Vorspeisen|starter|Als Vorspeise nehme ich die Suppe.
+n|das|Hauptgericht|Hauptgerichte|main course|Als Hauptgericht empfehle ich den Fisch.
+n|die|Nachspeise|Nachspeisen|dessert|Möchten Sie noch eine Nachspeise?
+n|die|Zutat|Zutaten|ingredient|Welche Zutaten brauchen wir?
+n|das|Mehl|-|flour|Für den Kuchen brauche ich 500 Gramm Mehl.
+n|das|Öl|Öle|oil|Brate das Gemüse in etwas Öl.
+n|der|Essig|-|vinegar|Der Salat braucht noch Essig.
+n|die|Soße|Soßen|sauce|Die Soße ist sehr lecker.
+n|das|Gewürz|Gewürze|spice|In der indischen Küche benutzt man viele Gewürze.
+n|der|Knoblauch|-|garlic|Ich mag keinen Knoblauch.
+n|die|Karotte|Karotten|carrot|Karotten sind gut für die Augen.
+n|die|Gurke|Gurken|cucumber|Ich mache einen Gurkensalat.
+n|die|Paprika|Paprikas|pepper (vegetable)|Die rote Paprika ist süß.
+n|die|Nuss|Nüsse|nut|Ich esse gern Nüsse.
+n|der|Joghurt|Joghurts|yoghurt|Zum Frühstück esse ich Joghurt mit Obst.
+n|die|Sahne|-|cream|Möchten Sie den Kuchen mit Sahne?
+n|das|Rindfleisch|-|beef|Ich esse kein Rindfleisch.
+n|das|Schweinefleisch|-|pork|Viele Muslime essen kein Schweinefleisch.
+n|der|Imbiss|Imbisse|snack bar; snack|Mittags essen wir schnell am Imbiss.
+n|die|Mahlzeit|Mahlzeiten|meal|Das Frühstück ist die wichtigste Mahlzeit.
+n|der|Durst|-|thirst|Ich habe großen Durst.
+n|der|Hunger|-|hunger|Hast du Hunger?
+n|der|Appetit|-|appetite|Guten Appetit!
+n|das|Trinkgeld|Trinkgelder|tip|In Deutschland gibt man etwa zehn Prozent Trinkgeld.
+n|das|Prozent|Prozente|per cent|Die Preise sind um fünf Prozent gestiegen.
+n|der|Lieblingsort|Lieblingsorte|favourite place|Mein Lieblingsort ist der Strand.
+n|das|Interesse|Interessen|interest|Meine Interessen sind Lesen und Reisen.
+n|die|Leidenschaft|Leidenschaften|passion|Fotografieren ist meine Leidenschaft.|Words ending in -schaft are die
+n|das|Instrument|Instrumente|instrument|Spielst du ein Instrument?
+n|der|Chor|Chöre|choir|Ich singe im Kirchenchor.
+n|die|Band|Bands|band|Meine Lieblingsband spielt nächste Woche in Hamburg.
+n|das|Lied|Lieder|song|Das Lied kenne ich.
+n|der|Comic|Comics|comic|Als Kind habe ich viele Comics gelesen.
+n|das|Computerspiel|Computerspiele|computer game|Er spielt jeden Abend Computerspiele.
+n|das|Haustier|Haustiere|pet|Habt ihr ein Haustier?
+n|die|Gruppe|Gruppen|group|Wir arbeiten in Gruppen.
+n|die|Grafik|Grafiken|chart, graphic|Die Grafik zeigt, wie viele Menschen Sport treiben.
+n|die|Statistik|Statistiken|statistics|Laut Statistik lesen Frauen mehr als Männer.
+n|der|Inhalt|Inhalte|content|Was ist der Inhalt des Textes?
+n|die|Einleitung|Einleitungen|introduction|In der Einleitung nennen Sie das Thema.|Words ending in -ung are die
+n|der|Schluss|Schlüsse|end, conclusion|Zum Schluss sage ich meine Meinung.
+n|der|Unterschied|Unterschiede|difference|Was ist der Unterschied zwischen den Ländern?
+n|die|Gemeinsamkeit|Gemeinsamkeiten|thing in common|Wir haben viele Gemeinsamkeiten.|Words ending in -keit are die
+v|vorstellen|stellt vor|stellte vor|hat vorgestellt|to present, to introduce|Ich stelle Ihnen heute mein Thema vor.
+v|präsentieren|präsentiert|präsentierte|hat präsentiert|to present|Wir präsentieren unsere Ergebnisse.
+v|darstellen|stellt dar|stellte dar|hat dargestellt|to show, to represent|Die Grafik stellt die Ergebnisse dar.
+v|betragen|beträgt|betrug|hat betragen|to amount to|Der Anteil beträgt 30 Prozent.
+v|unterscheiden|unterscheidet|unterschied|hat unterschieden|to distinguish|Man kann zwei Gruppen unterscheiden.
+v|sich unterscheiden|unterscheidet sich|unterschied sich|hat sich unterschieden|to differ|Die Länder unterscheiden sich stark.
+v|sammeln|sammelt|sammelte|hat gesammelt|to collect|Mein Sohn sammelt Briefmarken.
+v|basteln|bastelt|bastelte|hat gebastelt|to make crafts|Die Kinder basteln Sterne für Weihnachten.
+v|stricken|strickt|strickte|hat gestrickt|to knit|Meine Oma strickt mir einen Schal.
+v|grillen|grillt|grillte|hat gegrillt|to barbecue|Am Wochenende grillen wir im Garten.
+v|würzen|würzt|würzte|hat gewürzt|to season|Würz die Suppe mit Salz und Pfeffer.
+v|mischen|mischt|mischte|hat gemischt|to mix|Mischen Sie Mehl und Zucker.
+v|rühren|rührt|rührte|hat gerührt|to stir|Rühr die Soße langsam um.
+v|schälen|schält|schälte|hat geschält|to peel|Ich schäle die Kartoffeln.
+v|aufwärmen|wärmt auf|wärmte auf|hat aufgewärmt|to heat up|Ich wärme die Suppe von gestern auf.
+w|vegan|vegan|Meine Schwester lebt vegan.
+w|satt|full (after eating)|Danke, ich bin satt.
+w|hungrig|hungry|Nach dem Sport bin ich immer hungrig.
+w|durstig|thirsty|Die Kinder sind durstig.
+w|roh|raw|Sushi ist roher Fisch.
+w|gekocht|boiled, cooked|Ich esse gern gekochte Eier.
+w|gebraten|fried|Zum Mittagessen gibt es gebratenen Fisch.
+w|bitter|bitter|Der Kaffee ist sehr bitter.
+w|mild|mild|Das Curry ist mild.
+w|regional|regional|Wir kaufen regionale Produkte.
+w|insgesamt|in total, overall|Insgesamt haben 500 Personen teilgenommen.
+w|im Vergleich zu|compared to|Im Vergleich zu Sri Lanka ist es hier kalt.
+w|im Gegensatz zu|in contrast to|Im Gegensatz zu mir ist mein Bruder sehr ruhig.
+w|erstens|first(ly)|Erstens ist es billig.
+w|zweitens|second(ly)|Zweitens ist es gesund.
+w|schließlich|finally; after all|Schließlich haben wir uns geeinigt.
+w|zuletzt|last; most recently|Zuletzt möchte ich noch etwas sagen.
+w|besonders|especially|Besonders gut gefällt mir das Essen.
+w|vor allem|above all|Vor allem junge Leute nutzen die App.
+w|etwa|about, roughly|Etwa die Hälfte ist dafür.
+w|fast|almost|Fast alle haben ein Handy.
+w|kaum|hardly|Ich habe kaum Zeit.
+p|Ich möchte gern bestellen.|I'd like to order, please.
+p|Was empfehlen Sie?|What do you recommend?
+p|Zusammen oder getrennt?|Together or separately?
+p|Das schmeckt sehr gut.|That tastes very good.
+p|Die Grafik zeigt, dass ...|The chart shows that ...
+p|Es fällt auf, dass ...|It is striking that ...
+p|Ich möchte kurz etwas über mich erzählen.|I'd like to tell you a little about myself.
 
 ## 15 | Prüfung Sprechen: Meinung, Diskussion, gemeinsam planen
 p|Ich bin der Meinung, dass ...|I am of the opinion that ...
@@ -982,6 +2243,88 @@ v|überlegen|überlegt|überlegte|hat überlegt|to think about, consider|Ich mus
 v|übernehmen|übernimmt|übernahm|hat übernommen|to take over|Ich übernehme die Getränke.
 v|sich einigen|einigt sich|einigte sich|hat sich geeinigt|to agree, come to an agreement|Wir haben uns geeinigt.
 v|widersprechen|widerspricht|widersprach|hat widersprochen|to contradict|Ich muss dir widersprechen.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|der|Standpunkt|Standpunkte|point of view|Ich verstehe deinen Standpunkt.
+n|die|Ansicht|Ansichten|view, opinion|Ich bin anderer Ansicht.
+n|der|Gegenstand|Gegenstände|object|Auf dem Tisch liegen verschiedene Gegenstände.
+n|die|Einigung|Einigungen|agreement|Wir haben eine Einigung gefunden.|Words ending in -ung are die
+n|der|Kompromiss|Kompromisse|compromise|Wir müssen einen Kompromiss finden.
+n|die|Alternative|Alternativen|alternative|Gibt es eine Alternative?
+n|die|Planung|Planungen|planning|Die Planung der Feier dauert lange.|Words ending in -ung are die
+n|die|Vorbereitung|Vorbereitungen|preparation|Die Vorbereitungen laufen gut.|Words ending in -ung are die
+n|die|Aufgabenverteilung|-|division of tasks|Wir müssen noch über die Aufgabenverteilung sprechen.|Words ending in -ung are die
+n|die|Überraschungsparty|Überraschungspartys|surprise party|Wir planen eine Überraschungsparty für Tom.
+n|das|Picknick|Picknicks|picnic|Am Sonntag machen wir ein Picknick im Park.
+n|der|Abschied|Abschiede|farewell|Zum Abschied gibt es ein Essen.
+n|das|Budget|Budgets|budget|Unser Budget ist 200 Euro.
+n|der|Treffpunkt|Treffpunkte|meeting point|Unser Treffpunkt ist vor dem Bahnhof.
+n|die|Verantwortung|Verantwortungen|responsibility|Eltern haben eine große Verantwortung.|Words ending in -ung are die
+n|das|Risiko|Risiken|risk|Das Risiko ist zu groß.
+n|die|Gefahr|Gefahren|danger|Das Internet hat auch Gefahren.
+n|der|Nutzen|-|benefit, use|Welchen Nutzen hat das?
+n|der|Standard|Standards|standard|Der Standard ist hier sehr hoch.
+n|die|Rolle|Rollen|role|Geld spielt keine Rolle.
+n|die|Bedingung|Bedingungen|condition|Unter einer Bedingung komme ich mit.|Words ending in -ung are die
+n|der|Zweifel|Zweifel|doubt|Ich habe da meine Zweifel.
+n|die|Zustimmung|-|approval, agreement|Der Vorschlag fand viel Zustimmung.|Words ending in -ung are die
+v|recht haben|hat recht|hatte recht|hat recht gehabt|to be right|Du hast recht.
+v|überzeugen|überzeugt|überzeugte|hat überzeugt|to convince|Das Argument überzeugt mich nicht.
+v|bezweifeln|bezweifelt|bezweifelte|hat bezweifelt|to doubt|Ich bezweifle, dass das funktioniert.
+v|befürchten|befürchtet|befürchtete|hat befürchtet|to fear|Ich befürchte, wir haben keine Zeit.
+v|betonen|betont|betonte|hat betont|to stress, to emphasise|Ich möchte betonen, dass das wichtig ist.
+v|unterbrechen|unterbricht|unterbrach|hat unterbrochen|to interrupt|Darf ich kurz unterbrechen?
+v|ausreden|redet aus|redete aus|hat ausgeredet|to finish speaking|Lass mich bitte ausreden!
+v|zuhören|hört zu|hörte zu|hat zugehört|to listen|Hör mir bitte zu!
+v|verteilen|verteilt|verteilte|hat verteilt|to distribute|Wir verteilen die Aufgaben.
+v|besorgen|besorgt|besorgte|hat besorgt|to get, to buy|Ich besorge die Getränke.
+v|abmachen|macht ab|machte ab|hat abgemacht|to agree on|Wir haben abgemacht, dass jeder etwas mitbringt.
+v|festlegen|legt fest|legte fest|hat festgelegt|to fix, to set|Wir müssen noch das Datum festlegen.
+v|sich treffen|trifft sich|traf sich|hat sich getroffen|to meet (each other)|Wir treffen uns um acht.
+v|klappen|klappt|klappte|hat geklappt|to work out|Hat alles geklappt?
+v|Bescheid sagen|sagt Bescheid|sagte Bescheid|hat Bescheid gesagt|to let someone know|Sag mir bitte Bescheid, ob du kommst.
+v|sich beteiligen|beteiligt sich|beteiligte sich|hat sich beteiligt|to take part, to contribute|Jeder beteiligt sich mit zehn Euro.
+v|bevorzugen|bevorzugt|bevorzugte|hat bevorzugt|to prefer|Ich bevorzuge den Samstag.
+v|zweifeln|zweifelt|zweifelte|hat gezweifelt|to doubt|Ich zweifle nicht daran.
+w|einverstanden|agreed|Einverstanden!
+w|sinnvoll|sensible, meaningful|Das ist eine sinnvolle Idee.
+w|sinnlos|pointless|Das ist doch sinnlos.
+w|vernünftig|reasonable|Das ist ein vernünftiger Vorschlag.
+w|nützlich|useful|Das Wörterbuch ist sehr nützlich.
+w|notwendig|necessary|Ist das wirklich notwendig?
+w|nötig|necessary|Das ist nicht nötig.
+w|überflüssig|unnecessary|Diese Diskussion ist überflüssig.
+w|positiv|positive|Das finde ich sehr positiv.
+w|negativ|negative|Das hat auch negative Seiten.
+w|realistisch|realistic|Ist der Plan realistisch?
+w|unmöglich|impossible|Das ist unmöglich.
+w|wahr|true|Das ist nicht wahr!
+w|klar|clear; sure|Klar, das machen wir!
+w|offensichtlich|obvious(ly)|Offensichtlich hat er keine Lust.
+w|tatsächlich|actually, really|Das ist tatsächlich passiert.
+w|eher|rather|Ich bin eher dagegen.
+w|lieber nicht|better not|Das machen wir lieber nicht.
+w|genauso|just as, the same|Das sehe ich genauso.
+w|ebenfalls|likewise|Schönes Wochenende! – Danke, ebenfalls!
+w|jedenfalls|in any case|Ich komme jedenfalls mit.
+w|sonst|otherwise|Beeil dich, sonst verpassen wir den Zug.
+w|außer|except|Alle kommen außer Tom.
+w|je ... desto|the ... the|Je früher wir anfangen, desto besser.
+w|zwar ... aber|it's true ... but|Das ist zwar teuer, aber sehr gut.
+w|nicht nur ... sondern auch|not only ... but also|Er spricht nicht nur Deutsch, sondern auch Französisch.
+w|einige|some, a few|Einige Leute sind schon da.
+w|mehrere|several|Ich habe mehrere Vorschläge.
+w|beide|both|Beide Ideen sind gut.
+w|jeder|every, each|Jeder bringt etwas mit.
+w|niemand|nobody|Niemand hat Zeit.
+w|jemand|somebody|Kann jemand helfen?
+p|Was hältst du davon?|What do you think of it?
+p|Das ist eine gute Idee, aber ...|That's a good idea, but ...
+p|Ich verstehe deinen Punkt, aber ...|I see your point, but ...
+p|Da muss ich dir widersprechen.|I have to disagree with you there.
+p|Lass uns doch ...|Let's ...
+p|Wie wäre es, wenn wir ...?|How about if we ...?
+p|Einverstanden, so machen wir das.|Agreed, let's do it that way.
+p|Wer ist für was zuständig?|Who is responsible for what?
 
 ## 16 | Leben in Deutschland: Staat und Geschichte
 n|das|Grundgesetz|-|Basic Law (German constitution)|Das Grundgesetz gilt seit 1949.
@@ -1016,6 +2359,88 @@ w|unantastbar|inviolable|Die Würde des Menschen ist unantastbar.
 w|gleichberechtigt|equal (in rights)|Männer und Frauen sind gleichberechtigt.
 w|geheim|secret|Die Wahl ist geheim.
 w|frei|free|Die Wahlen sind frei.
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Verfassung|Verfassungen|constitution|Das Grundgesetz ist die Verfassung Deutschlands.|Words ending in -ung are die
+n|das|Parlament|Parlamente|parliament|Das Parlament beschließt die Gesetze.
+n|der|Abgeordnete|Abgeordneten|member of parliament|Die Abgeordneten sitzen im Bundestag.
+n|die|Bundesregierung|-|federal government|Die Bundesregierung hat ein neues Gesetz geplant.|Words ending in -ung are die
+n|die|Landesregierung|Landesregierungen|state government|Jedes Bundesland hat eine Landesregierung.|Words ending in -ung are die
+n|der|Ministerpräsident|Ministerpräsidenten|state premier|Der Ministerpräsident leitet die Landesregierung.
+n|der|Bürgermeister|Bürgermeister|mayor|Der Bürgermeister eröffnet das Fest.
+n|die|Bundestagswahl|Bundestagswahlen|federal election|Die Bundestagswahl ist alle vier Jahre.
+n|die|Kommunalwahl|Kommunalwahlen|local election|Bei Kommunalwahlen dürfen auch EU-Bürger wählen.
+n|der|Wahlkampf|Wahlkämpfe|election campaign|Im Wahlkampf gibt es viele Plakate.
+n|die|Koalition|Koalitionen|coalition|Zwei Parteien bilden eine Koalition.
+n|der|Kandidat|Kandidaten|candidate|Welchen Kandidaten wählst du?
+n|die|Verwaltung|Verwaltungen|administration|Die Verwaltung ist im Rathaus.|Words ending in -ung are die
+n|die|Polizei|-|police|Ruf die Polizei!|Words ending in -ei are die
+n|der|Richter|Richter|judge|Der Richter hat ein Urteil gesprochen.
+n|das|Urteil|Urteile|verdict, judgement|Das Urteil ist gerecht.
+n|die|Strafe|Strafen|punishment; fine|Für Falschparken muss man eine Strafe zahlen.
+n|das|Verbrechen|Verbrechen|crime|Diebstahl ist ein Verbrechen.
+n|der|Dieb|Diebe|thief|Der Dieb hat mein Fahrrad gestohlen.
+n|der|Zeuge|Zeugen|witness|Gibt es Zeugen für den Unfall?
+n|die|Sicherheit|-|security, safety|Sicherheit ist wichtig.|Words ending in -heit are die
+n|die|Religionsfreiheit|-|freedom of religion|In Deutschland gilt Religionsfreiheit.|Words ending in -heit are die
+n|die|Pressefreiheit|-|freedom of the press|Pressefreiheit ist ein Grundrecht.|Words ending in -heit are die
+n|das|Menschenrecht|Menschenrechte|human right|Die Menschenrechte gelten für alle.
+n|die|Sozialversicherung|Sozialversicherungen|social insurance|Die Sozialversicherung schützt bei Krankheit und im Alter.|Words ending in -ung are die
+n|die|Arbeitslosenversicherung|-|unemployment insurance|Die Arbeitslosenversicherung zahlt, wenn man keine Arbeit hat.|Words ending in -ung are die
+n|die|Pflegeversicherung|-|long-term care insurance|Die Pflegeversicherung hilft alten Menschen.|Words ending in -ung are die
+n|das|Jahrhundert|Jahrhunderte|century|Im 20. Jahrhundert gab es zwei Weltkriege.
+n|das|Jahrzehnt|Jahrzehnte|decade|Das Haus steht seit Jahrzehnten leer.
+n|der|Weltkrieg|Weltkriege|world war|Der Zweite Weltkrieg endete 1945.
+n|die|Bundesrepublik|-|federal republic|Die Bundesrepublik Deutschland wurde 1949 gegründet.
+n|die|Teilung|Teilungen|division|Nach dem Krieg kam die Teilung Deutschlands.|Words ending in -ung are die
+n|der|Mauerfall|-|fall of the Wall|Der Mauerfall war am 9. November 1989.
+n|die|Wende|-|turning point (German reunification)|Nach der Wende ist er nach Westdeutschland gezogen.
+n|der|Osten|-|east|Leipzig liegt im Osten Deutschlands.
+n|der|Westen|-|west|Köln liegt im Westen.
+n|der|Norden|-|north|Hamburg liegt im Norden.
+n|der|Süden|-|south|München liegt im Süden.
+n|der|Einwohner|Einwohner|inhabitant|Berlin hat fast vier Millionen Einwohner.
+n|die|Million|Millionen|million|Deutschland hat etwa 84 Millionen Einwohner.
+n|der|Nachbarstaat|Nachbarstaaten|neighbouring country|Deutschland hat neun Nachbarstaaten.
+n|die|Währung|Währungen|currency|Die Währung in Deutschland ist der Euro.|Words ending in -ung are die
+n|das|Wappen|Wappen|coat of arms|Das Wappen zeigt einen Adler.
+n|der|Nationalfeiertag|Nationalfeiertage|national holiday|Der 3. Oktober ist der deutsche Nationalfeiertag.
+v|beschließen|beschließt|beschloss|hat beschlossen|to decide, to pass (a law)|Der Bundestag hat das Gesetz beschlossen.
+v|bilden|bildet|bildete|hat gebildet|to form|Die Parteien bilden eine Regierung.
+v|vertreten|vertritt|vertrat|hat vertreten|to represent|Die Abgeordneten vertreten das Volk.
+v|garantieren|garantiert|garantierte|hat garantiert|to guarantee|Die Verfassung garantiert die Meinungsfreiheit.
+v|bestrafen|bestraft|bestrafte|hat bestraft|to punish|Wer stiehlt, wird bestraft.
+v|stehlen|stiehlt|stahl|hat gestohlen|to steal|Man hat mir die Tasche gestohlen.
+v|anzeigen|zeigt an|zeigte an|hat angezeigt|to report (to police)|Ich habe den Diebstahl angezeigt.
+v|teilen|teilt|teilte|hat geteilt|to divide; to share|Nach dem Krieg wurde Deutschland geteilt.
+v|fliehen|flieht|floh|ist geflohen|to flee|Viele Menschen sind aus der DDR geflohen.
+v|bauen|baut|baute|hat gebaut|to build|Die Mauer wurde 1961 gebaut.
+v|enden|endet|endete|hat geendet|to end|Der Krieg endete 1945.
+v|erinnern an|erinnert|erinnerte|hat erinnert|to remind of, to commemorate|Das Denkmal erinnert an die Opfer.
+v|verfolgen|verfolgt|verfolgte|hat verfolgt|to persecute; to follow|Im Nationalsozialismus wurden Juden verfolgt.
+v|ermorden|ermordet|ermordete|hat ermordet|to murder|Millionen Menschen wurden ermordet.
+v|befreien|befreit|befreite|hat befreit|to liberate, to free|1945 wurde das Land befreit.
+v|einwandern|wandert ein|wanderte ein|ist eingewandert|to immigrate|Seine Eltern sind 1970 eingewandert.
+v|auswandern|wandert aus|wanderte aus|ist ausgewandert|to emigrate|Sie ist nach Kanada ausgewandert.
+v|sich einbürgern lassen|lässt sich einbürgern|ließ sich einbürgern|hat sich einbürgern lassen|to become naturalised|Er möchte sich einbürgern lassen.
+w|deutsch|German|Ich habe die deutsche Staatsangehörigkeit.
+w|europäisch|European|Deutschland ist Mitglied der Europäischen Union.
+w|ausländisch|foreign|Viele ausländische Studenten studieren hier.
+w|staatlich|state, public|Das ist eine staatliche Schule.
+w|föderal|federal|Deutschland ist ein föderaler Staat.
+w|gesetzlich|legal, statutory|Ich bin gesetzlich krankenversichert.
+w|illegal|illegal|Das ist illegal.
+w|legal|legal|Ist das in Deutschland legal?
+w|unabhängig|independent|Die Gerichte sind unabhängig.
+w|historisch|historic(al)|Das ist ein historischer Tag.
+w|östlich|eastern, east of|Polen liegt östlich von Deutschland.
+w|westlich|western, west of|Frankreich liegt westlich von Deutschland.
+w|nördlich|northern, north of|Dänemark liegt nördlich von Deutschland.
+w|südlich|southern, south of|Österreich liegt südlich von Deutschland.
+w|gemeinsam|together, common|Wir haben eine gemeinsame Geschichte.
+p|Die Würde des Menschen ist unantastbar.|Human dignity is inviolable.
+p|Alle Menschen sind vor dem Gesetz gleich.|All people are equal before the law.
+p|Am 3. Oktober feiert man den Tag der Deutschen Einheit.|On 3 October people celebrate German Unity Day.
+p|Man darf ab 18 Jahren wählen.|You can vote from the age of 18.
 
 ## 17 | Leben in Deutschland: Alltag, Ämter, Prüfungstag
 n|das|Amt|Ämter|(government) office|Ich muss zum Amt.
@@ -1058,3 +2483,83 @@ p|Ich hätte gern einen Termin.|I'd like an appointment.
 p|Welche Unterlagen brauche ich?|Which documents do I need?
 p|Bis wann muss ich das abgeben?|By when do I have to hand that in?
 p|Ich verstehe das nicht ganz. Können Sie das einfacher erklären?|I don't quite understand. Can you explain more simply?
+# --- added: Goethe/Telc A1-B1 word lists ---
+n|die|Meldebescheinigung|Meldebescheinigungen|certificate of registration|Für das Konto brauche ich eine Meldebescheinigung.|Words ending in -ung are die
+n|der|Personalausweis|Personalausweise|identity card|Bitte zeigen Sie Ihren Personalausweis.
+n|der|Führerschein|Führerscheine|driving licence|Ich mache gerade den Führerschein.
+n|die|Geburtsurkunde|Geburtsurkunden|birth certificate|Bringen Sie bitte Ihre Geburtsurkunde mit.
+n|die|Kopie|Kopien|copy|Brauchen Sie das Original oder eine Kopie?
+n|das|Original|Originale|original|Bitte bringen Sie das Original mit.
+n|der|Schalter|Schalter|counter|Bitte gehen Sie zu Schalter 3.
+n|die|Öffnungszeit|Öffnungszeiten|opening hours|Wie sind die Öffnungszeiten?
+n|die|Wartezeit|Wartezeiten|waiting time|Die Wartezeit beträgt etwa eine Stunde.
+n|der|Sachbearbeiter|Sachbearbeiter|clerk, case worker|Der Sachbearbeiter prüft meinen Antrag.
+n|die|Genehmigung|Genehmigungen|permit, permission|Dafür brauchen Sie eine Genehmigung.|Words ending in -ung are die
+n|die|Arbeitserlaubnis|Arbeitserlaubnisse|work permit|Ich habe eine Arbeitserlaubnis bekommen.
+n|die|Staatsbürgerschaft|Staatsbürgerschaften|citizenship|Er hat die deutsche Staatsbürgerschaft.|Words ending in -schaft are die
+n|die|Familienversicherung|-|family insurance cover|Die Kinder sind über die Familienversicherung versichert.|Words ending in -ung are die
+n|die|Haftpflichtversicherung|Haftpflichtversicherungen|liability insurance|In Deutschland hat fast jeder eine Haftpflichtversicherung.|Words ending in -ung are die
+n|der|Beitrag|Beiträge|contribution, fee|Der Beitrag wird jeden Monat abgebucht.
+n|der|Bescheid|Bescheide|official notice|Ich habe noch keinen Bescheid bekommen.
+n|der|Rundfunkbeitrag|Rundfunkbeiträge|TV and radio licence fee|Jeder Haushalt zahlt den Rundfunkbeitrag.
+n|der|Haushalt|Haushalte|household|In unserem Haushalt leben vier Personen.
+n|die|Elternzeit|-|parental leave|Mein Mann nimmt ein Jahr Elternzeit.
+n|das|Elterngeld|-|parental allowance|Während der Elternzeit bekommt man Elterngeld.
+n|die|Kita|Kitas|daycare centre|Unsere Tochter geht in die Kita.
+n|der|Kitaplatz|Kitaplätze|daycare place|Es ist schwer, einen Kitaplatz zu finden.
+n|die|Beratung|Beratungen|advice, counselling|Die Beratung ist kostenlos.|Words ending in -ung are die
+n|die|Beratungsstelle|Beratungsstellen|advice centre|Gehen Sie zur Beratungsstelle der Stadt.
+n|die|Polizeiwache|Polizeiwachen|police station|Die Polizeiwache ist am Marktplatz.
+n|die|Feuerwehr|Feuerwehren|fire brigade|Ruf die Feuerwehr!
+n|der|Notruf|Notrufe|emergency call|Die Nummer für den Notruf ist 112.
+n|die|Mülltrennung|-|waste separation|Mülltrennung ist in Deutschland Pflicht.|Words ending in -ung are die
+n|die|Ruhezeit|Ruhezeiten|quiet hours|Von 22 bis 6 Uhr ist Ruhezeit.
+n|der|Lärm|-|noise|Der Lärm von der Baustelle stört mich.
+n|die|Baustelle|Baustellen|building site; roadworks|Wegen einer Baustelle ist die Straße gesperrt.
+n|die|Umleitung|Umleitungen|diversion|Wegen der Umleitung kommt der Bus später.|Words ending in -ung are die
+n|der|Strafzettel|Strafzettel|parking ticket|Ich habe einen Strafzettel bekommen.
+n|die|Prüfungsvorbereitung|-|exam preparation|Die Prüfungsvorbereitung dauert drei Monate.|Words ending in -ung are die
+n|der|Modelltest|Modelltests|practice test|Mach vor der Prüfung einen Modelltest.
+n|die|Anleitung|Anleitungen|instructions|Lesen Sie die Anleitung genau.|Words ending in -ung are die
+n|der|Antwortbogen|Antwortbögen|answer sheet|Schreiben Sie die Lösungen auf den Antwortbogen.
+n|die|Punktzahl|Punktzahlen|score|Für B1 braucht man 60 Prozent der Punktzahl.
+n|die|Bewertung|Bewertungen|assessment, rating|Die Bewertung kommt nach vier Wochen.|Words ending in -ung are die
+n|das|Sprechen|-|speaking|Im Teil Sprechen arbeitet man mit einem Partner.
+n|das|Schreiben|-|writing|Im Teil Schreiben schreibt man eine E-Mail.
+v|sich abmelden|meldet sich ab|meldete sich ab|hat sich abgemeldet|to deregister|Vor dem Umzug ins Ausland muss man sich abmelden.
+v|vorlegen|legt vor|legte vor|hat vorgelegt|to present, to show (documents)|Bitte legen Sie Ihren Ausweis vor.
+v|abgeben|gibt ab|gab ab|hat abgegeben|to hand in|Geben Sie den Antrag am Schalter ab.
+v|bearbeiten|bearbeitet|bearbeitete|hat bearbeitet|to process|Ihr Antrag wird bearbeitet.
+v|genehmigen|genehmigt|genehmigte|hat genehmigt|to approve|Der Antrag wurde genehmigt.
+v|prüfen|prüft|prüfte|hat geprüft|to check, to examine|Wir prüfen Ihre Unterlagen.
+v|nachweisen|weist nach|wies nach|hat nachgewiesen|to prove|Sie müssen Deutschkenntnisse nachweisen.
+v|versichern|versichert|versicherte|hat versichert|to insure|Ist dein Fahrrad versichert?
+v|abbuchen|bucht ab|buchte ab|hat abgebucht|to debit|Die Miete wird am Monatsanfang abgebucht.
+v|beraten|berät|beriet|hat beraten|to advise|Die Mitarbeiterin berät mich gut.
+v|sich wenden an|wendet sich|wandte sich|hat sich gewandt|to turn to, to contact|Wenden Sie sich bitte an die Information.
+v|eintragen|trägt ein|trug ein|hat eingetragen|to enter, to write in|Tragen Sie Ihren Namen hier ein.
+v|lösen|löst|löste|hat gelöst|to solve|Lösen Sie die Aufgaben in 30 Minuten.
+v|sich verlassen auf|verlässt sich|verließ sich|hat sich verlassen|to rely on|Du kannst dich auf mich verlassen.
+v|aufpassen|passt auf|passte auf|hat aufgepasst|to pay attention|Pass gut auf!
+w|amtlich|official|Brauchen Sie eine amtliche Übersetzung?
+w|beglaubigt|certified|Bitte legen Sie eine beglaubigte Kopie vor.
+w|vollständig|complete|Die Unterlagen sind nicht vollständig.
+w|ungültig|invalid|Ihr Pass ist ungültig.
+w|abgelaufen|expired|Mein Visum ist abgelaufen.
+w|verpflichtet|obliged|Sie sind verpflichtet, sich anzumelden.
+w|freiwillig|voluntary|Die Teilnahme ist freiwillig.
+w|obligatorisch|compulsory|Der Kurs ist obligatorisch.
+w|versichert|insured|Sind Sie gesetzlich versichert?
+w|verwitwet|widowed|Meine Oma ist verwitwet.
+w|anschließend|afterwards|Anschließend gehen Sie zu Zimmer 12.
+w|rechtzeitig|in good time|Melden Sie sich rechtzeitig an.
+w|vorläufig|provisional(ly)|Das ist nur eine vorläufige Bescheinigung.
+w|ausgezeichnet|excellent|Ihr Ergebnis ist ausgezeichnet.
+w|bestanden|passed|Alle Teile sind bestanden.
+p|Ich möchte mich anmelden.|I'd like to register.
+p|Wo bekomme ich eine Wartenummer?|Where do I get a queue number?
+p|Bin ich hier richtig?|Am I in the right place?
+p|Wie lange dauert die Bearbeitung?|How long does processing take?
+p|Ich habe die Prüfung bestanden!|I passed the exam!
+p|Ich drücke dir für die Prüfung die Daumen.|I'll keep my fingers crossed for your exam.
+p|Viel Glück!|Good luck!
