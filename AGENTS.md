@@ -10,6 +10,7 @@ This file is the single source of context for AI tools (Claude Code, GitHub Copi
 
 - About 2,500 words over a **17-week plan** (nouns, verbs, other words, phrases), grouped by week and theme: weeks 1-5
   are mostly A1, 6-10 A2, 11-17 B1 (based on the Goethe/Telc A1, A2 and B1 word lists).
+- A **Grammar** path: 40 interactive lessons from A1 to B1 in 6 stages (see "Grammar lessons").
 - Spaced-repetition flashcards (SM-2, like Anki), article (der/die/das) drills with memory hints, plural drills,
   verb-form drills with full conjugation tables, a word list, progress stats and points.
 - Real German pronunciation from a self-hosted **Piper TTS** voice (browser speech sounded English, so it is not used
@@ -59,11 +60,13 @@ app/                    Next.js App Router
   layout.js             <html>, theme script (sets data-theme before paint), Inter font, <Shell>
   globals.css           all styles; tokens on :root, dark values under [data-theme="dark"] / prefers-color-scheme
   page.js               Today: week, next-step button, stats, quick links to every practice page (from nav.js)
+  grammar/page.js       Grammar path: 40 steps in 6 stages; each lesson = See it, Notice, Rule, Practice (8/10 passes), Use it
   learn/page.js         Flashcards (SRS): EN->DE / DE->EN, optional typed answer, multiple-choice fallback, grades 0-3
   sentences/page.js     sentence translation DE->EN: graded, grammar note, adaptive Easy/Medium/Hard, rounds of 10
   articles/page.js      der/die/das drill with hints
   plurals/page.js       plural drill (uses TypedDrill)
-  verbs/page.js         verb-form drill: er-present, Präteritum, Perfekt (uses TypedDrill)
+  verbs/page.js         verb-form drill: er-present, Perfekt, Präteritum (uses TypedDrill); a form opens only once its
+                        grammar step is done (lib/grammar.js VERB_UNLOCK: present 6, Perfekt 13, Präteritum 28)
   dictation/page.js     dictation: the voice reads a bank sentence, the learner types it, checked word by word (no AI)
   speak/page.js         speaking partner: AI role play in simple German (B1 Sprechen), mic in German, feedback at the end
   write/page.js         writing practice: B1-style email/forum tasks, AI tips (never a score), drafts in localStorage
@@ -81,6 +84,7 @@ app/                    Next.js App Router
     review/             POST {id, g, day, pts}: grade one card; the server schedules from its stored card, returns it
     quiz/               POST save one drill result
     sentences/          GET  sentence bank + grammar topics
+    grammar/            GET lessons (?index=1: id, step, title, tags, ready); POST {id, right, total, mode: check|review, day}
     sentence/           POST save one sentence answer (schedule, points from the sentence level, adaptive level)
     settings/           PUT  update settings
     import/ export/     POST import progress JSON / GET export it
@@ -88,6 +92,7 @@ app/                    Next.js App Router
     reload/             POST add new entries from the data/ files to the database (admin only, content is shared)
     ai/                 GET  {ok, model, installing}; ai/explain POST {kind, ...} -> streamed text. kind: sentence
                         {id, answer, result}, card {id, mode: learn/article/plural/verb/word, answer}, write {task, text},
+                        grammar {id, text} (tips on the learner's own sentences in a lesson),
                         talk {task}, weak {}; follow-ups add {history, ask}, {more: true} or (talk) {feedback: true};
                         ai/rate POST {kind, ref, q, a, vote: 1|-1} (👍/👎, stored in `airate`);
                         ai/transcribe POST audio body (?lang=en|de&prompt=) -> {text} via the stt service;
@@ -120,6 +125,8 @@ lib/
   check.js              answer checking: check, checkPerf (Perfekt), checkTyped (scores 10/5/2/0)
   choices.js            checkMeaning (typed English, DE->EN) and pickChoices (multiple-choice options + distractors)
   hints.js              article rules and hints (endings, compounds, natural gender, exceptions)
+  grammar.js            grammar lessons: checkExercise, markedWords, scheduleStep (review gaps 1/3/7/14/30 days),
+                        pickReview, unlockedForms (Verbs page)
   sentences.js          sentence practice: gradeTranslation, nextLevel (adaptive), schedule, pickSentence, word glosses
   conjugate.js          builds full Präsens/Präteritum/Perfekt tables for all pronouns from 4 stored forms
   spoken.js             compareGerman(target, got): word-by-word match (LCS, typo/umlaut tolerant) for Say it and dictation
@@ -130,6 +137,7 @@ data/
   examples-en.txt       English translation for every example sentence: German|English
   sentences-data.txt    sentences to translate: s|id|E/M/H|German|English / English|tags|grammar note (see file header)
   grammar.txt           grammar topic per tag: tag|A1/A2/B1|Title|Explanation
+  grammar-lessons.json  the 40 grammar lessons (see "Grammar lessons")
 tts/                    Dockerfile + server.py (Piper). GET /tts?text=, GET /health
 stt/                    Dockerfile + server.py (Whisper). POST /transcribe?lang=&prompt= (audio body), GET /health
                         (status, model, size/expected for progress, stats), POST /model?name= (delete old, then download)
@@ -204,6 +212,7 @@ at the right CEFR level for the week's theme, with natural example sentences.
 | `words` | card id | parsed entry: `t` (n/v/w/p), `de`, `art`, `pl`, `pres`, `prat`, `perf`, `en`, `ex`, `exEn`, `hint`, `week`, `order`, `src` (file/import) |
 | `sentences` | sentence id | `week`, `lv` (E/M/H), `de`, `en` [accepted answers], `tags`, `note`, `order`, `src` |
 | `grammar` | tag | `level` (A1/A2/B1), `title`, `text`, `src` |
+| `lessons` | lesson id (`g01`…`g40`) | one grammar lesson (fields below), `src` |
 | `meta` | `weeks` / `config` | week themes; app config `{signup}` (shared by everyone) |
 | `users` | username | `{name, admin, hash, created}`; hash is `scrypt$salt$hash` |
 | `sessions` | SHA-256 of token | `{u, exp}`; TTL index removes expired logins |
@@ -212,6 +221,7 @@ at the right CEFR level for the week's theme, with natural example sentences.
 | `quiz` | `<user>/<card id>` | `u`, `k` + drill tallies `{<kind>: {0: right, 1: wrong}}` |
 | `log` | `<user>/YYYY-MM-DD` | `u`, `k` (day) + daily counters `{rev, nw, ok, bad, quiz, quizOk, sent, sentOk, pts}` |
 | `sent` | `<user>/<sentence id>` | `u`, `k` + `{ok, almost, bad, streak, due, last, own}` (own = answers the learner marked right) |
+| `gram` | `<user>/<lesson id>` | `u`, `k` + `{best (%), done, streak, due, n, last}` |
 | `ailog` | `YYYY-MM-DD` | AI questions per kind that day, plus `cached` |
 | `airate` | random | `{u, at, vote, kind, ref, q, a}`: 👍/👎 on AI answers (admins see the 👎 ones on the AI page) |
 
@@ -220,7 +230,7 @@ Dictation results go into `quiz` as kind `d` with the id `s:<sentence id>`.
 Every progress query filters by `u` (indexed). Card ids themselves never change; only the stored `_id` gets the user
 prefix, and the API strips `u`/`k` again, so the client and export format still see plain card ids.
 
-Export/import JSON: `{app: "deutsch-vokabeln", version: 2, settings, cards, quiz, log, sent}` (quiz as `[right, wrong]`).
+Export/import JSON: `{app: "deutsch-vokabeln", version: 2, settings, cards, quiz, log, sent, gram}` (quiz as `[right, wrong]`).
 Import replaces current progress.
 
 ## Accounts
@@ -271,6 +281,24 @@ Import replaces current progress.
   er-Präteritum, Perfekt) plus irregular tables for sein, haben, werden, wissen, modal verbs and tun. It handles
   vowel changes, separable particles, reflexives (`mich/dich/sich/uns/euch/sich`) and `werden` passives.
   If a verb comes out wrong, prefer fixing the rule or adding to the irregular table over special-casing in the UI.
+
+## Grammar lessons
+
+- 40 steps in 6 stages (A1: 1-2, A2: 3-4, B1: 5-6), ordered so each step builds on the earlier ones. The plan behind
+  them is a Claude Doc shared with the learner. `data/grammar-lessons.json` seeds the `lessons` collection like the
+  other content (file entries refresh, imported ones are kept); the content JSON import/export also takes `lessons`.
+- Lesson fields: `id`, `step`, `stage`, `level`, `title`, `goal`, `tags` (tags from grammar.txt; the Sentences page
+  links a grammar note to the lesson with that tag), `see` [{de, en}] (brackets in `de` mark the part to notice:
+  `Ich wohn[e] in Berlin.`), `notice` (the question), `rule` [paragraphs, `**bold**` allowed], `table` {head, rows},
+  `tip`, `practice` [exercises], `use` {task, model[]}. A lesson without `practice` shows as "coming soon".
+- Exercises: `pick` {q with one ___, o: options, a: the right option}, `gap` {q with one ___, h: hint, a: [answers]},
+  `order` {a: [accepted sentences]; tiles = the words of the first one}, `tr` {q: sentence, task, a: [answers]}.
+  All take `en` and `why` (shown after the answer). Typed answers ignore final punctuation; capitals/umlauts written
+  as ae/oe/ue count as right with a note.
+- Practice: a wrong answer comes back once at the end; only first tries count. 80% (8 of 10) marks the step done.
+  +2 points per right answer (log `gram`, `gramOk`, `pts`). Done steps come back in Review after 1, 3, 7, 14, 30 days
+  (a perfect review moves up a gap, a miss starts again at 1 day).
+- Write and check every German sentence by hand; the AI only gives tips on the learner's own sentences.
 
 ## Audio
 

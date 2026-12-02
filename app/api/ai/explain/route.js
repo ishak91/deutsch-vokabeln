@@ -1,8 +1,8 @@
 import {
-  chat, sentencePrompt, cardPrompt, wordFacts, writePrompt, talkPrompt, weakPrompt, TALK_FEEDBACK, followUps, MORE,
+  chat, sentencePrompt, cardPrompt, wordFacts, writePrompt, grammarPrompt, talkPrompt, weakPrompt, TALK_FEEDBACK, followUps, MORE,
   streamText, cached, remember, allow, logUse,
 } from "@/lib/ai";
-import { getSentences, getWords } from "@/lib/content";
+import { getSentences, getWords, getLessons } from "@/lib/content";
 import { getState } from "@/lib/db";
 import { hintAfter } from "@/lib/hints";
 import { conjugate, PRONOUNS } from "@/lib/conjugate";
@@ -44,6 +44,13 @@ async function start(b, user) {
     if (body.split(/\s+/).length < 5) throw new Error("Write a few sentences first.");
     return { kind, prompt: writePrompt(t, body), maxTokens: 650 };
   }
+  if (kind === "grammar") {
+    const l = (await getLessons()).find(x => x.id === b.id);
+    const body = String(b.text || "").trim().slice(0, 1500);
+    if (!l) throw new Error("Unknown lesson.");
+    if (body.split(/\s+/).length < 3) throw new Error("Write a sentence or two first.");
+    return { kind, prompt: grammarPrompt(l, body), maxTokens: 500 };
+  }
   if (kind === "talk") {
     const t = talkById(b.task);
     if (!t) throw new Error("Unknown situation.");
@@ -63,6 +70,7 @@ async function start(b, user) {
 //   sentence { id, answer, result }   Sentences page ("Ask AI why")
 //   card     { id, mode, answer }     Flashcards, Articles, Plurals, Verbs, Words (mode learn/article/plural/verb/word)
 //   write    { task, text }           Writing tips
+//   grammar  { id, text }             Grammar lesson tips on the learner's own sentences
 //   talk     { task }                 Speaking partner (role play in German)
 //   weak     {}                       Weak spots on the Progress page
 // Follow-ups add { history: [answer, question, answer, ...], ask: "question" }, or { more: true } ("Explain more"),

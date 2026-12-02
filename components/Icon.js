@@ -5,6 +5,7 @@ const P = {
   sentences: <><path d="M4 5h16v11H9l-5 4z" /><path d="M8 9h8M8 12h5" /></>,
   articles: <><circle cx="6" cy="12" r="2.6" /><circle cx="12" cy="12" r="2.6" /><circle cx="18" cy="12" r="2.6" /></>,
   plurals: <><rect x="3" y="3" width="8" height="8" rx="2" /><rect x="13" y="3" width="8" height="8" rx="2" /><rect x="3" y="13" width="8" height="8" rx="2" /><rect x="13" y="13" width="8" height="8" rx="2" /></>,
+  grammar: <><path d="M3 20h5v-5h5v-5h5V5h3" /><circle cx="20.5" cy="5" r=".5" /></>,
   verbs: <><path d="M13 3 5 14h6l-1 7 8-11h-6z" /></>,
   dictation: <><path d="M4 9v6M8 6v12M12 9v6M16 4v16M20 9v6" /></>,
   speak: <><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></>,

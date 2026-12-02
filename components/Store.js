@@ -2,6 +2,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { DAY, dayKey, schedule } from "@/lib/srs";
 import { pointsFor } from "@/lib/sentences";
+import { scheduleStep } from "@/lib/grammar";
 
 const Ctx = createContext(null);
 export const useStore = () => useContext(Ctx);
@@ -104,13 +105,26 @@ export function StoreProvider({ children }) {
     track(post("/api/sentence", { id: s.id, result, p, day, level, run, own }));
   }, [track]);
 
+  // One grammar practice result (a lesson's check, or that lesson's part of a review round). +2 points per right answer.
+  const grammarResult = useCallback((id, right, total, mode) => {
+    const st = stateRef.current, day = dayKey();
+    const L = { rev: 0, nw: 0, ok: 0, bad: 0, quiz: 0, quizOk: 0, ...(st.log[day] || {}) };
+    L.gram = (L.gram || 0) + total; L.gramOk = (L.gramOk || 0) + right; L.pts = (L.pts || 0) + right * 2;
+    const p = scheduleStep(st.gram?.[id], { right, total, mode });
+    setState({ ...st, gram: { ...(st.gram || {}), [id]: p }, log: { ...st.log, [day]: L } });
+    track(post("/api/grammar", { id, right, total, mode, day }).then(r => {
+      if (r.p && stateRef.current) setState(cur => ({ ...cur, gram: { ...(cur.gram || {}), [id]: r.p } }));
+    }));
+    return p;
+  }, [track]);
+
   const updateSettings = useCallback((patch) => {
     const s = stateRef.current;
     setState({ ...s, settings: { ...s.settings, ...patch } });
     track(post("/api/settings", patch, "PUT"));
   }, [track]);
 
-  const value = { auth, user: auth?.user || null, logout, data, state, derived, error, saving, reload: load, grade, quizResult, sentenceResult, updateSettings, post };
+  const value = { auth, user: auth?.user || null, logout, data, state, derived, error, saving, reload: load, grade, quizResult, sentenceResult, grammarResult, updateSettings, post };
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

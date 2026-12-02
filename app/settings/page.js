@@ -105,7 +105,7 @@ function Content() {
     try {
       const r = await post("/api/content?save=1", file.json);
       setFile(null); await reload();
-      setMsg(`Imported: ${r.words.add} new and ${r.words.update} changed words, ${r.sentences.add} new and ${r.sentences.update} changed sentences, ${r.grammar.add + r.grammar.update} grammar topics.`);
+      setMsg(`Imported: ${r.words.add} new and ${r.words.update} changed words, ${r.sentences.add} new and ${r.sentences.update} changed sentences, ${r.grammar.add + r.grammar.update} grammar topics, ${r.lessons.add + r.lessons.update} grammar lessons.`);
     } catch (e) { setMsg("Import failed: " + e.message); }
   };
   const p = file?.preview;
@@ -128,6 +128,7 @@ function Content() {
             <li>Words: {p.words.add} new, {p.words.update} replace existing</li>
             <li>Sentences: {p.sentences.add} new, {p.sentences.update} replace existing</li>
             <li>Grammar topics: {p.grammar.add} new, {p.grammar.update} replace existing</li>
+            {p.lessons.add + p.lessons.update > 0 && <li>Grammar lessons: {p.lessons.add} new, {p.lessons.update} replace existing</li>}
             {p.weeks > 0 && <li>Week names: {p.weeks}</li>}
           </ul>
           {p.errors.length > 0 && <div className="small importerr"><b>Fix these first ({p.errors.length}):</b><ul>{p.errors.slice(0, 20).map((e, i) => <li key={i}>{e}</li>)}</ul></div>}
@@ -139,7 +140,7 @@ function Content() {
         </div>
       )}
       {user.admin && <div className="row" style={{ marginTop: 12 }}>
-        <button className="btn ghost" onClick={async () => { const r = await post("/api/reload", {}); await reload(); setMsg(`From the data files: ${r.words.added} new words, ${r.sentences.added} new sentences, ${r.grammar.added} new grammar topics.`); }}>Add new entries from the data files</button>
+        <button className="btn ghost" onClick={async () => { const r = await post("/api/reload", {}); await reload(); setMsg(`From the data files: ${r.words.added} new words, ${r.sentences.added} new sentences, ${r.grammar.added} new grammar topics, ${r.lessons.added} new grammar lessons.`); }}>Add new entries from the data files</button>
       </div>}
       {msg && <p className="small" style={{ marginTop: 8 }}>{msg}</p>}
     </div>
