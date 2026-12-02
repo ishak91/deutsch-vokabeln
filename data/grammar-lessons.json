@@ -5230,7 +5230,201 @@
    "goal": "Read and write stories in the past: Er kam nach Hause.",
    "tags": [
     "praeteritum"
-   ]
+   ],
+   "see": [
+    {
+     "de": "Er [kam] spät nach Hause.",
+     "en": "He came home late."
+    },
+    {
+     "de": "Sie [machte] das Licht an.",
+     "en": "She switched on the light."
+    },
+    {
+     "de": "Wir [gingen] in den Park.",
+     "en": "We went to the park."
+    },
+    {
+     "de": "Das Kind [spielte] im Garten.",
+     "en": "The child played in the garden."
+    },
+    {
+     "de": "Ich [sah] einen Film.",
+     "en": "I saw a film."
+    },
+    {
+     "de": "Es [war] einmal ein König.",
+     "en": "Once upon a time there was a king."
+    }
+   ],
+   "notice": "These sentences tell a story. How are the past forms made? Which ones end in -te?",
+   "rule": [
+    "The **Präteritum** is the past tense of **written** German: stories, news, reports and letters. When speaking, use the Perfekt (except war, hatte and the modal verbs).",
+    "**Regular verbs**: stem + **-te**: machen → mach**te**, spielen → spiel**te**, arbeiten → arbeit**ete**. **Irregular verbs** get a new stem and no -te: gehen → **ging**, kommen → **kam**, sehen → **sah**, fahren → **fuhr**, finden → **fand**.",
+    "ich and er/sie/es have no ending: ich ging, er ging. The others: du ging**st**, wir ging**en**, ihr ging**t**, sie ging**en**. For B1 you mainly need to **recognise** these forms when reading. Your word list shows the er form of each verb."
+   ],
+   "table": {
+    "head": [
+     "Infinitive",
+     "er (Präteritum)",
+     "Type"
+    ],
+    "rows": [
+     [
+      "machen",
+      "mach**te**",
+      "regular"
+     ],
+     [
+      "arbeiten",
+      "arbeit**ete**",
+      "regular, -ete"
+     ],
+     [
+      "gehen",
+      "**ging**",
+      "irregular"
+     ],
+     [
+      "kommen",
+      "**kam**",
+      "irregular"
+     ],
+     [
+      "fahren",
+      "**fuhr**",
+      "irregular"
+     ],
+     [
+      "schreiben",
+      "**schrieb**",
+      "irregular"
+     ],
+     [
+      "denken",
+      "**dachte**",
+      "mixed: new stem + -te"
+     ]
+    ]
+   },
+   "tip": "B1 reading texts are full of Präteritum. If you don't know a form, look for the infinitive: ging → gehen, fuhr → fahren, blieb → bleiben.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Gestern ___ ich lange.",
+     "o": [
+      "arbeitete",
+      "arbeitet"
+     ],
+     "a": "arbeitete",
+     "en": "Yesterday I worked a long time.",
+     "why": "regular, stem ends in -t: arbeit**ete**"
+    },
+    {
+     "t": "pick",
+     "q": "Er ___ um 8 Uhr nach Hause.",
+     "o": [
+      "kam",
+      "kommte"
+     ],
+     "a": "kam",
+     "en": "He came home at 8.",
+     "why": "kommen is irregular: **kam**"
+    },
+    {
+     "t": "gap",
+     "q": "Wir ___ im Garten.",
+     "h": "spielen",
+     "a": [
+      "spielten"
+     ],
+     "en": "We played in the garden.",
+     "why": "regular: spiel**ten**"
+    },
+    {
+     "t": "gap",
+     "q": "Sie ___ einen Brief.",
+     "h": "schreiben",
+     "a": [
+      "schrieb"
+     ],
+     "en": "She wrote a letter.",
+     "why": "irregular: **schrieb**"
+    },
+    {
+     "t": "gap",
+     "q": "Ich ___ den Film sehr gut.",
+     "h": "finden",
+     "a": [
+      "fand"
+     ],
+     "en": "I thought the film was very good.",
+     "why": "irregular: **fand**"
+    },
+    {
+     "t": "gap",
+     "q": "Die Kinder ___ in den Park.",
+     "h": "gehen",
+     "a": [
+      "gingen"
+     ],
+     "en": "The children went to the park.",
+     "why": "irregular: **ging**, wir/sie + -en"
+    },
+    {
+     "t": "pick",
+     "q": "\"fuhr\" comes from ___.",
+     "o": [
+      "fahren",
+      "führen",
+      "fühlen"
+     ],
+     "a": "fahren",
+     "en": "Recognise the infinitive.",
+     "why": "fahren: er fuhr, er ist gefahren"
+    },
+    {
+     "t": "pick",
+     "q": "\"blieb\" comes from ___.",
+     "o": [
+      "bleiben",
+      "blühen",
+      "blasen"
+     ],
+     "a": "bleiben",
+     "en": "Recognise the infinitive.",
+     "why": "bleiben: er blieb, er ist geblieben"
+    },
+    {
+     "t": "tr",
+     "q": "Ich mache das Fenster auf.",
+     "task": "Write it in the Präteritum.",
+     "a": [
+      "Ich machte das Fenster auf."
+     ],
+     "en": "I opened the window.",
+     "why": "regular: mach**te**, the prefix stays at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Er geht nach Hause.",
+     "task": "Write it in the Präteritum.",
+     "a": [
+      "Er ging nach Hause."
+     ],
+     "en": "He went home.",
+     "why": "gehen → **ging**"
+    }
+   ],
+   "use": {
+    "task": "Write a short story of 4 sentences in the Präteritum, starting with: Letzten Sommer …",
+    "model": [
+     "Letzten Sommer fuhr ich mit meiner Familie ans Meer.",
+     "Das Wetter war sehr schön.",
+     "Wir schwammen jeden Tag und aßen viel Fisch.",
+     "Am Abend gingen wir spazieren."
+    ]
+   }
   },
   {
    "id": "g29",
@@ -5241,7 +5435,187 @@
    "goal": "Describe with der, die, das: der Mann, der neben mir wohnt.",
    "tags": [
     "relativ"
-   ]
+   ],
+   "see": [
+    {
+     "de": "Das ist der Mann, [der] neben mir [wohnt].",
+     "en": "That's the man who lives next to me."
+    },
+    {
+     "de": "Das ist die Frau, [die] ich gestern gesehen [habe].",
+     "en": "That's the woman I saw yesterday."
+    },
+    {
+     "de": "Das Buch, [das] du mir gegeben [hast], ist toll.",
+     "en": "The book you gave me is great."
+    },
+    {
+     "de": "Der Kollege, [dem] ich [helfe], ist neu.",
+     "en": "The colleague I'm helping is new."
+    },
+    {
+     "de": "Das ist die Firma, [bei der] ich [arbeite].",
+     "en": "That's the company I work for."
+    },
+    {
+     "de": "Die Leute, [die] hier [wohnen], sind nett.",
+     "en": "The people who live here are nice."
+    }
+   ],
+   "notice": "Each sentence describes a person or thing with an extra part. Which word starts that part, and where is its verb?",
+   "rule": [
+    "A **relative clause** describes a noun: der Mann, **der** neben mir wohnt. It starts with a **relative pronoun**, has a comma before it (and after it, if the sentence goes on), and its verb goes to the **end**.",
+    "The relative pronoun has the **gender** of the noun it describes (der Mann → der, die Frau → die, das Buch → das), and the **case** of its job inside the relative clause: subject → der/die/das, object → **den**/die/das, Dativ → **dem**/**der**/**dem**, plural Dativ → **denen**.",
+    "After a preposition, the preposition comes first: die Firma, **bei der** ich arbeite. der Freund, **mit dem** ich spiele."
+   ],
+   "table": {
+    "head": [
+     "",
+     "der",
+     "die",
+     "das",
+     "plural"
+    ],
+    "rows": [
+     [
+      "Subject",
+      "der",
+      "die",
+      "das",
+      "die"
+     ],
+     [
+      "Akkusativ",
+      "**den**",
+      "die",
+      "das",
+      "die"
+     ],
+     [
+      "Dativ",
+      "**dem**",
+      "**der**",
+      "**dem**",
+      "**denen**"
+     ]
+    ]
+   },
+   "tip": "English often drops \"who\" or \"that\" (the woman I saw). German never does: die Frau, **die** ich gesehen habe.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Das ist der Mann, ___ neben mir wohnt.",
+     "o": [
+      "der",
+      "den",
+      "dem"
+     ],
+     "a": "der",
+     "en": "That's the man who lives next to me.",
+     "why": "der Mann is the subject of wohnt → **der**"
+    },
+    {
+     "t": "pick",
+     "q": "Das ist der Film, ___ ich gestern gesehen habe.",
+     "o": [
+      "der",
+      "den"
+     ],
+     "a": "den",
+     "en": "That's the film I saw yesterday.",
+     "why": "der Film is the object of gesehen → **den**"
+    },
+    {
+     "t": "pick",
+     "q": "Die Frau, ___ ich helfe, ist meine Nachbarin.",
+     "o": [
+      "die",
+      "der"
+     ],
+     "a": "der",
+     "en": "The woman I'm helping is my neighbour.",
+     "why": "helfen + Dativ, die Frau → **der**"
+    },
+    {
+     "t": "gap",
+     "q": "Das Auto, ___ dort steht, gehört mir.",
+     "h": "das Auto, subject",
+     "a": [
+      "das"
+     ],
+     "en": "The car that is standing there is mine.",
+     "why": "das Auto, subject → **das**"
+    },
+    {
+     "t": "gap",
+     "q": "Die Kinder, ___ hier spielen, sind laut.",
+     "h": "plural, subject",
+     "a": [
+      "die"
+     ],
+     "en": "The children who are playing here are loud.",
+     "why": "plural subject → **die**"
+    },
+    {
+     "t": "gap",
+     "q": "Das ist der Freund, mit ___ ich Fußball spiele.",
+     "h": "der Freund, mit + Dativ",
+     "a": [
+      "dem"
+     ],
+     "en": "That's the friend I play football with.",
+     "why": "mit + Dativ, der → **dem**"
+    },
+    {
+     "t": "gap",
+     "q": "Das ist die Stadt, in ___ ich geboren bin.",
+     "h": "die Stadt, in + Dativ",
+     "a": [
+      "der"
+     ],
+     "en": "That's the city I was born in.",
+     "why": "in (where?) + Dativ, die → **der**"
+    },
+    {
+     "t": "tr",
+     "q": "Das ist der Kollege. Er spricht Spanisch.",
+     "task": "Join with a relative clause.",
+     "a": [
+      "Das ist der Kollege, der Spanisch spricht."
+     ],
+     "en": "That's the colleague who speaks Spanish.",
+     "why": "der …, verb **spricht** at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Ich kaufe das Handy. Es ist billig.",
+     "task": "Start with: Ich kaufe das Handy, …",
+     "a": [
+      "Ich kaufe das Handy, das billig ist."
+     ],
+     "en": "I'm buying the phone that is cheap.",
+     "why": "das Handy → **das**, verb at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Das ist die Lehrerin. Ich mag sie sehr.",
+     "task": "Join with a relative clause.",
+     "a": [
+      "Das ist die Lehrerin, die ich sehr mag."
+     ],
+     "en": "That's the teacher I like very much.",
+     "why": "die Lehrerin is the object → **die**"
+    }
+   ],
+   "use": {
+    "task": "Describe 4 people or things in your life with a relative clause (der, die, das, den, dem).",
+    "model": [
+     "Ich habe eine Freundin, die in Berlin wohnt.",
+     "Das Buch, das ich gerade lese, ist spannend.",
+     "Mein Chef ist ein Mann, den alle mögen.",
+     "Das ist das Café, in dem ich oft lerne."
+    ]
+   }
   },
   {
    "id": "g30",
@@ -5252,7 +5626,181 @@
    "goal": "Ich habe vergessen, dich anzurufen.",
    "tags": [
     "zu-inf"
-   ]
+   ],
+   "see": [
+    {
+     "de": "Ich habe vergessen, dich [anzurufen].",
+     "en": "I forgot to call you."
+    },
+    {
+     "de": "Es ist schwer, Deutsch [zu lernen].",
+     "en": "It's hard to learn German."
+    },
+    {
+     "de": "Ich habe keine Lust, heute [zu kochen].",
+     "en": "I don't feel like cooking today."
+    },
+    {
+     "de": "Er versucht, pünktlich [zu sein].",
+     "en": "He tries to be on time."
+    },
+    {
+     "de": "Hast du Zeit, mir [zu helfen]?",
+     "en": "Do you have time to help me?"
+    },
+    {
+     "de": "Wir beginnen, das Haus [aufzuräumen].",
+     "en": "We're starting to tidy up the house."
+    }
+   ],
+   "notice": "Look at the end of each sentence. What comes before the infinitive? And with a separable verb?",
+   "rule": [
+    "After many verbs and phrases, a second action comes as **zu + infinitive** at the end: Ich versuche, pünktlich **zu sein**.",
+    "Common starters: versuchen, vergessen, anfangen, beginnen, aufhören, vorhaben, hoffen, Lust haben, Zeit haben, Angst haben, Es ist wichtig / schwer / schön …",
+    "With **separable verbs**, zu goes **between** the prefix and the verb, as one word: an**zu**rufen, auf**zu**stehen, ein**zu**kaufen.",
+    "No zu after modal verbs, werden, lassen and gehen: Ich **kann** kommen. Ich **gehe** schwimmen."
+   ],
+   "table": {
+    "head": [
+     "Start",
+     "…",
+     "zu + infinitive"
+    ],
+    "rows": [
+     [
+      "Ich habe vergessen,",
+      "dich",
+      "**anzurufen**."
+     ],
+     [
+      "Es ist wichtig,",
+      "jeden Tag",
+      "**zu üben**."
+     ],
+     [
+      "Ich habe keine Lust,",
+      "heute",
+      "**zu kochen**."
+     ],
+     [
+      "Er hört auf,",
+      "–",
+      "**zu rauchen**."
+     ]
+    ]
+   },
+   "tip": "Put a comma before the zu part when it has more words than just zu + infinitive. Adding it is never wrong.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Ich habe vergessen, das Fenster ___.",
+     "o": [
+      "zu schließen",
+      "schließen"
+     ],
+     "a": "zu schließen",
+     "en": "I forgot to close the window.",
+     "why": "after vergessen → **zu** + infinitive"
+    },
+    {
+     "t": "pick",
+     "q": "Ich kann heute nicht ___.",
+     "o": [
+      "zu kommen",
+      "kommen"
+     ],
+     "a": "kommen",
+     "en": "I can't come today.",
+     "why": "no zu after modal verbs"
+    },
+    {
+     "t": "gap",
+     "q": "Es ist wichtig, jeden Tag ___.",
+     "h": "üben",
+     "a": [
+      "zu üben"
+     ],
+     "en": "It's important to practise every day.",
+     "why": "Es ist wichtig, … **zu üben**"
+    },
+    {
+     "t": "gap",
+     "q": "Hast du Lust, ins Kino ___?",
+     "h": "gehen",
+     "a": [
+      "zu gehen"
+     ],
+     "en": "Do you feel like going to the cinema?",
+     "why": "Lust haben → **zu gehen**"
+    },
+    {
+     "t": "gap",
+     "q": "Ich versuche, früh ___.",
+     "h": "aufstehen",
+     "a": [
+      "aufzustehen"
+     ],
+     "en": "I try to get up early.",
+     "why": "separable: auf**zu**stehen"
+    },
+    {
+     "t": "gap",
+     "q": "Vergiss nicht, Milch ___!",
+     "h": "einkaufen",
+     "a": [
+      "einzukaufen"
+     ],
+     "en": "Don't forget to buy milk!",
+     "why": "separable: ein**zu**kaufen"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Er hat aufgehört zu rauchen."
+     ],
+     "en": "He has stopped smoking.",
+     "why": "aufhören → **zu** rauchen at the end."
+    },
+    {
+     "t": "tr",
+     "q": "Ich lerne Deutsch. Es macht Spaß.",
+     "task": "Start with: Es macht Spaß, …",
+     "a": [
+      "Es macht Spaß, Deutsch zu lernen."
+     ],
+     "en": "It's fun to learn German.",
+     "why": "**zu lernen** at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Ich rufe dich an. Ich habe es vergessen.",
+     "task": "Start with: Ich habe vergessen, …",
+     "a": [
+      "Ich habe vergessen, dich anzurufen."
+     ],
+     "en": "I forgot to call you.",
+     "why": "separable: an**zu**rufen"
+    },
+    {
+     "t": "tr",
+     "q": "Ich koche heute nicht. Ich habe keine Lust.",
+     "task": "Start with: Ich habe keine Lust, …",
+     "a": [
+      "Ich habe keine Lust, heute zu kochen."
+     ],
+     "en": "I don't feel like cooking today.",
+     "why": "Lust haben → **zu kochen**"
+    }
+   ],
+   "use": {
+    "task": "Write 4 sentences about your plans and habits with zu + infinitive (Ich versuche, … Es ist schwer, … Ich habe vor, … Ich habe keine Lust, …).",
+    "model": [
+     "Ich versuche, jeden Tag eine Stunde Deutsch zu lernen.",
+     "Es ist schwer, früh aufzustehen.",
+     "Ich habe vor, im Sommer nach Österreich zu fahren.",
+     "Am Sonntag habe ich keine Lust zu arbeiten."
+    ]
+   }
   },
   {
    "id": "g31",
@@ -5264,7 +5812,161 @@
    "tags": [
     "umzu",
     "damit"
-   ]
+   ],
+   "see": [
+    {
+     "de": "Ich lerne Deutsch, [um] in Deutschland [zu arbeiten].",
+     "en": "I learn German in order to work in Germany."
+    },
+    {
+     "de": "Er spart Geld, [um] ein Auto [zu kaufen].",
+     "en": "He saves money to buy a car."
+    },
+    {
+     "de": "Ich gehe früh ins Bett, [um] fit [zu sein].",
+     "en": "I go to bed early to be fit."
+    },
+    {
+     "de": "Ich spreche langsam, [damit] du mich [verstehst].",
+     "en": "I speak slowly so that you understand me."
+    },
+    {
+     "de": "Wir schreiben eine Liste, [damit] wir nichts [vergessen].",
+     "en": "We write a list so that we don't forget anything."
+    }
+   ],
+   "notice": "Both um … zu and damit say why. Look at the subjects: who does the second action?",
+   "rule": [
+    "**um … zu** and **damit** give a purpose (in order to, so that).",
+    "Use **um … zu** when the **same person** does both actions: **Ich** lerne Deutsch, um in Deutschland zu arbeiten. The second part has no subject: um at the start, zu + infinitive at the end.",
+    "Use **damit** when the persons are **different**: **Ich** spreche langsam, damit **du** mich verstehst. damit starts a side clause, so the verb goes to the end. (damit also works with the same person, but um … zu sounds better.)"
+   ],
+   "table": {
+    "head": [
+     "Same person: um … zu",
+     "Different person: damit"
+    ],
+    "rows": [
+     [
+      "Ich spare, **um** ein Auto **zu kaufen**.",
+      "Ich spare, **damit** meine Kinder studieren **können**."
+     ],
+     [
+      "Er joggt, **um** fit **zu bleiben**.",
+      "Er erklärt es, **damit** wir es **verstehen**."
+     ]
+    ]
+   },
+   "tip": "\"Ich lerne Deutsch, um …\" is a great sentence to know by heart for the B1 speaking test.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Ich lerne viel, ___ die Prüfung zu bestehen.",
+     "o": [
+      "um",
+      "damit"
+     ],
+     "a": "um",
+     "en": "I study a lot in order to pass the exam.",
+     "why": "same person, zu at the end → **um**"
+    },
+    {
+     "t": "pick",
+     "q": "Ich erkläre es dir, ___ du es verstehst.",
+     "o": [
+      "um",
+      "damit"
+     ],
+     "a": "damit",
+     "en": "I'm explaining it to you so that you understand it.",
+     "why": "different persons → **damit**"
+    },
+    {
+     "t": "gap",
+     "q": "Er fährt in die Stadt, um einen Anzug ___.",
+     "h": "kaufen",
+     "a": [
+      "zu kaufen"
+     ],
+     "en": "He's going into town to buy a suit.",
+     "why": "um … **zu kaufen**"
+    },
+    {
+     "t": "gap",
+     "q": "Ich stehe früh auf, um den Bus nicht ___.",
+     "h": "verpassen",
+     "a": [
+      "zu verpassen"
+     ],
+     "en": "I get up early so as not to miss the bus.",
+     "why": "um … **zu verpassen**"
+    },
+    {
+     "t": "gap",
+     "q": "Ich mache das Fenster auf, ___ frische Luft hereinkommt.",
+     "h": "so that",
+     "a": [
+      "damit"
+     ],
+     "en": "I open the window so that fresh air comes in.",
+     "why": "different subject (die Luft) → **damit**"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Ich gehe zum Arzt, um ein Rezept zu holen."
+     ],
+     "en": "I'm going to the doctor to get a prescription.",
+     "why": "um … zu holen"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Sie spricht laut, damit alle sie hören."
+     ],
+     "en": "She speaks loudly so that everyone can hear her.",
+     "why": "damit … **hören** (verb at the end)"
+    },
+    {
+     "t": "tr",
+     "q": "Ich spare Geld. Ich will reisen.",
+     "task": "Join with um … zu.",
+     "a": [
+      "Ich spare Geld, um zu reisen."
+     ],
+     "en": "I save money in order to travel.",
+     "why": "same person → um … zu reisen"
+    },
+    {
+     "t": "tr",
+     "q": "Ich gebe dir meine Nummer. Du kannst mich anrufen.",
+     "task": "Join with damit.",
+     "a": [
+      "Ich gebe dir meine Nummer, damit du mich anrufen kannst."
+     ],
+     "en": "I'll give you my number so that you can call me.",
+     "why": "damit …, **kannst** at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Ich lerne Deutsch. Ich will hier arbeiten.",
+     "task": "Join with um … zu.",
+     "a": [
+      "Ich lerne Deutsch, um hier zu arbeiten."
+     ],
+     "en": "I learn German in order to work here.",
+     "why": "um … **zu arbeiten**"
+    }
+   ],
+   "use": {
+    "task": "Write 4 sentences: 2 about why you do things (um … zu) and 2 about why you do things for other people (damit).",
+    "model": [
+     "Ich lerne Deutsch, um in Deutschland Arbeit zu finden.",
+     "Ich gehe jeden Tag spazieren, um gesund zu bleiben.",
+     "Ich koche am Sonntag viel, damit wir unter der Woche Essen haben.",
+     "Ich schreibe meiner Mutter, damit sie sich keine Sorgen macht."
+    ]
+   }
   },
   {
    "id": "g32",
@@ -5276,7 +5978,193 @@
    "tags": [
     "als",
     "bevor"
-   ]
+   ],
+   "see": [
+    {
+     "de": "[Als] ich klein war, wohnte ich auf dem Land.",
+     "en": "When I was little, I lived in the country."
+    },
+    {
+     "de": "[Wenn] ich Zeit habe, lese ich.",
+     "en": "Whenever I have time, I read."
+    },
+    {
+     "de": "[Wenn] ich nach Hause komme, rufe ich dich an.",
+     "en": "When I get home, I'll call you."
+    },
+    {
+     "de": "[Während] ich koche, höre ich Musik.",
+     "en": "While I cook, I listen to music."
+    },
+    {
+     "de": "[Bevor] ich schlafe, lese ich ein Buch.",
+     "en": "Before I sleep, I read a book."
+    },
+    {
+     "de": "Ich warte, [bis] du kommst.",
+     "en": "I'll wait until you come."
+    }
+   ],
+   "notice": "Which word is used for one time in the past, and which for things that happen again and again?",
+   "rule": [
+    "**als** = when, for **one** event or period in the **past**: **Als** ich klein war, … **Als** ich in Berlin ankam, …",
+    "**wenn** = when(ever), for things that happen **again and again** (also in the past) and for the **present and future**: **Wenn** ich Zeit habe, lese ich.",
+    "Other time words: **während** (while), **bevor** (before), **seit** (since), **bis** (until). They all start a side clause: verb at the end. If the side clause comes first, the main clause starts with its verb."
+   ],
+   "table": {
+    "head": [
+     "Word",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "als",
+      "when (once, past)",
+      "**Als** ich 18 war, …"
+     ],
+     [
+      "wenn",
+      "when(ever), if",
+      "**Wenn** es regnet, …"
+     ],
+     [
+      "während",
+      "while",
+      "**Während** ich koche, …"
+     ],
+     [
+      "bevor",
+      "before",
+      "**Bevor** ich gehe, …"
+     ],
+     [
+      "seit",
+      "since",
+      "**Seit** ich hier wohne, …"
+     ],
+     [
+      "bis",
+      "until",
+      "…, **bis** du kommst."
+     ]
+    ]
+   },
+   "tip": "Every time in the past = wenn: Immer wenn ich krank war, kochte meine Mutter Suppe. Just once = als.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "___ ich 18 war, habe ich den Führerschein gemacht.",
+     "o": [
+      "Als",
+      "Wenn"
+     ],
+     "a": "Als",
+     "en": "When I was 18, I got my driving licence.",
+     "why": "one time in the past → **Als**"
+    },
+    {
+     "t": "pick",
+     "q": "___ ich Zeit habe, gehe ich schwimmen.",
+     "o": [
+      "Als",
+      "Wenn"
+     ],
+     "a": "Wenn",
+     "en": "Whenever I have time, I go swimming.",
+     "why": "again and again, present → **Wenn**"
+    },
+    {
+     "t": "pick",
+     "q": "Immer ___ es regnete, blieben wir zu Hause.",
+     "o": [
+      "als",
+      "wenn"
+     ],
+     "a": "wenn",
+     "en": "Whenever it rained, we stayed at home.",
+     "why": "again and again in the past → **wenn**"
+    },
+    {
+     "t": "gap",
+     "q": "___ ich koche, höre ich Radio.",
+     "h": "while",
+     "a": [
+      "Während"
+     ],
+     "en": "While I cook, I listen to the radio.",
+     "why": "**Während** = while"
+    },
+    {
+     "t": "gap",
+     "q": "Putz dir die Zähne, ___ du ins Bett gehst!",
+     "h": "before",
+     "a": [
+      "bevor"
+     ],
+     "en": "Brush your teeth before you go to bed!",
+     "why": "**bevor** = before"
+    },
+    {
+     "t": "gap",
+     "q": "Ich warte hier, ___ du fertig bist.",
+     "h": "until",
+     "a": [
+      "bis"
+     ],
+     "en": "I'll wait here until you're ready.",
+     "why": "**bis** = until"
+    },
+    {
+     "t": "gap",
+     "q": "___ ich in Deutschland wohne, lerne ich Deutsch.",
+     "h": "since",
+     "a": [
+      "Seit"
+     ],
+     "en": "Since I've been living in Germany, I've been learning German.",
+     "why": "**Seit** + present tense"
+    },
+    {
+     "t": "tr",
+     "q": "Ich war ein Kind. Ich habe viel gespielt.",
+     "task": "Join, starting with Als.",
+     "a": [
+      "Als ich ein Kind war, habe ich viel gespielt."
+     ],
+     "en": "When I was a child, I played a lot.",
+     "why": "one period in the past → Als … , **habe** ich …"
+    },
+    {
+     "t": "tr",
+     "q": "Ich esse. Vorher wasche ich mir die Hände.",
+     "task": "Start with: Bevor ich esse, …",
+     "a": [
+      "Bevor ich esse, wasche ich mir die Hände."
+     ],
+     "en": "Before I eat, I wash my hands.",
+     "why": "…esse, **wasche** ich …"
+    },
+    {
+     "t": "tr",
+     "q": "Ich komme nach Hause. Dann rufe ich dich an.",
+     "task": "Start with Wenn.",
+     "a": [
+      "Wenn ich nach Hause komme, rufe ich dich an."
+     ],
+     "en": "When I get home, I'll call you.",
+     "why": "future → **Wenn**"
+    }
+   ],
+   "use": {
+    "task": "Write 4 sentences about your life: one with als (your childhood), one with wenn, one with während and one with bevor.",
+    "model": [
+     "Als ich ein Kind war, habe ich viel Fußball gespielt.",
+     "Wenn ich müde bin, trinke ich Tee.",
+     "Während ich Bus fahre, höre ich Podcasts.",
+     "Bevor ich ins Bett gehe, lerne ich neue Wörter."
+    ]
+   }
   },
   {
    "id": "g33",
@@ -5288,7 +6176,168 @@
    "tags": [
     "plusquam",
     "nachdem"
-   ]
+   ],
+   "see": [
+    {
+     "de": "Nachdem ich gegessen [hatte], ging ich spazieren.",
+     "en": "After I had eaten, I went for a walk."
+    },
+    {
+     "de": "Als wir ankamen, [war] der Zug schon [abgefahren].",
+     "en": "When we arrived, the train had already left."
+    },
+    {
+     "de": "Er [hatte] den Schlüssel [vergessen].",
+     "en": "He had forgotten the key."
+    },
+    {
+     "de": "Nachdem sie angekommen [war], rief sie ihre Mutter an.",
+     "en": "After she had arrived, she called her mother."
+    },
+    {
+     "de": "Ich [hatte] das Buch schon [gelesen].",
+     "en": "I had already read the book."
+    }
+   ],
+   "notice": "Two things happened in the past. Which one happened first, and how is its verb built?",
+   "rule": [
+    "The **Plusquamperfekt** is the past of the past: it shows what happened **before** another past event. Build it like the Perfekt, but with **hatte** or **war** instead of habe or bin: Ich **hatte** gegessen. Der Zug **war** abgefahren.",
+    "It often comes with **nachdem** (after): **Nachdem** ich gegessen **hatte**, ging ich spazieren. The nachdem part uses the Plusquamperfekt, the other part the Präteritum.",
+    "At B1 it's enough to recognise it and use it with nachdem."
+   ],
+   "table": {
+    "head": [
+     "Perfekt",
+     "Plusquamperfekt"
+    ],
+    "rows": [
+     [
+      "ich **habe** gegessen",
+      "ich **hatte** gegessen"
+     ],
+     [
+      "er **ist** gegangen",
+      "er **war** gegangen"
+     ],
+     [
+      "wir **haben** gelernt",
+      "wir **hatten** gelernt"
+     ]
+    ]
+   },
+   "tip": "nachdem needs a tense change: \"Nachdem ich esse, gehe ich\" is wrong. Say Nachdem ich gegessen habe, gehe ich (now) or Nachdem ich gegessen hatte, ging ich (past).",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Nachdem ich gegessen ___, ging ich ins Bett.",
+     "o": [
+      "hatte",
+      "habe"
+     ],
+     "a": "hatte",
+     "en": "After I had eaten, I went to bed.",
+     "why": "past of the past → **hatte**"
+    },
+    {
+     "t": "pick",
+     "q": "Als wir kamen, ___ der Film schon begonnen.",
+     "o": [
+      "hatte",
+      "war"
+     ],
+     "a": "hatte",
+     "en": "When we came, the film had already started.",
+     "why": "beginnen takes haben → **hatte**"
+    },
+    {
+     "t": "pick",
+     "q": "Der Zug ___ schon abgefahren.",
+     "o": [
+      "hatte",
+      "war"
+     ],
+     "a": "war",
+     "en": "The train had already left.",
+     "why": "abfahren = movement → sein → **war**"
+    },
+    {
+     "t": "gap",
+     "q": "Er ___ seinen Pass vergessen.",
+     "h": "haben",
+     "a": [
+      "hatte"
+     ],
+     "en": "He had forgotten his passport.",
+     "why": "vergessen takes haben → **hatte**"
+    },
+    {
+     "t": "gap",
+     "q": "Nachdem sie angekommen ___, rief sie an.",
+     "h": "sein",
+     "a": [
+      "war"
+     ],
+     "en": "After she had arrived, she called.",
+     "why": "ankommen takes sein → **war**"
+    },
+    {
+     "t": "gap",
+     "q": "Ich hatte das Buch schon ___.",
+     "h": "lesen",
+     "a": [
+      "gelesen"
+     ],
+     "en": "I had already read the book.",
+     "why": "participle: **gelesen**"
+    },
+    {
+     "t": "tr",
+     "q": "Ich habe gefrühstückt.",
+     "task": "Put it in the Plusquamperfekt.",
+     "a": [
+      "Ich hatte gefrühstückt."
+     ],
+     "en": "I had had breakfast.",
+     "why": "habe → **hatte**"
+    },
+    {
+     "t": "tr",
+     "q": "Wir sind nach Hause gegangen.",
+     "task": "Put it in the Plusquamperfekt.",
+     "a": [
+      "Wir waren nach Hause gegangen."
+     ],
+     "en": "We had gone home.",
+     "why": "sind → **waren**"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Nachdem ich die Arbeit beendet hatte, ging ich nach Hause."
+     ],
+     "en": "After I had finished work, I went home.",
+     "why": "nachdem … **hatte**, then the verb **ging**."
+    },
+    {
+     "t": "pick",
+     "q": "Nachdem er den Brief ___ hatte, war er froh.",
+     "o": [
+      "gelesen",
+      "las"
+     ],
+     "a": "gelesen",
+     "en": "After he had read the letter, he was happy.",
+     "why": "hatte + participle **gelesen**"
+    }
+   ],
+   "use": {
+    "task": "Write 3 sentences with nachdem about things you did one after the other yesterday or last week.",
+    "model": [
+     "Nachdem ich gefrühstückt hatte, fuhr ich zur Arbeit.",
+     "Nachdem wir den Film gesehen hatten, gingen wir essen.",
+     "Nachdem ich die Hausaufgaben gemacht hatte, rief ich meinen Freund an."
+    ]
+   }
   },
   {
    "id": "g34",
@@ -5299,7 +6348,178 @@
    "goal": "obwohl, entweder … oder, je … desto.",
    "tags": [
     "obwohl"
-   ]
+   ],
+   "see": [
+    {
+     "de": "[Obwohl] es regnet, gehe ich spazieren.",
+     "en": "Although it's raining, I'm going for a walk."
+    },
+    {
+     "de": "Es regnet, [trotzdem] gehe ich spazieren.",
+     "en": "It's raining, but I'm going for a walk anyway."
+    },
+    {
+     "de": "Wir fahren [entweder] mit dem Zug [oder] mit dem Auto.",
+     "en": "We're going either by train or by car."
+    },
+    {
+     "de": "Er spricht [nicht nur] Deutsch, [sondern auch] Spanisch.",
+     "en": "He speaks not only German but also Spanish."
+    },
+    {
+     "de": "Ich habe [weder] Zeit [noch] Geld.",
+     "en": "I have neither time nor money."
+    },
+    {
+     "de": "[Je] mehr ich übe, [desto] besser spreche ich.",
+     "en": "The more I practise, the better I speak."
+    }
+   ],
+   "notice": "obwohl and trotzdem mean almost the same. Where is the verb after each one?",
+   "rule": [
+    "**obwohl** (although) starts a side clause: verb at the end. **trotzdem** (anyway) stands in position 1: verb straight after it. Same meaning, different word order: **Obwohl** ich müde **bin**, arbeite ich. / Ich bin müde, **trotzdem arbeite** ich.",
+    "Two-part joiners: **entweder … oder** (either … or), **sowohl … als auch** (both … and), **weder … noch** (neither … nor), **nicht nur … sondern auch** (not only … but also), **zwar … aber** (it's true … but).",
+    "**je … desto** + comparatives: **Je** mehr ich **übe**, **desto** besser **spreche** ich. The je part has the verb at the end; in the desto part the verb comes right after the comparative."
+   ],
+   "table": {
+    "head": [
+     "Joiner",
+     "Example"
+    ],
+    "rows": [
+     [
+      "obwohl",
+      "**Obwohl** es kalt **ist**, gehe ich raus."
+     ],
+     [
+      "trotzdem",
+      "Es ist kalt, **trotzdem gehe** ich raus."
+     ],
+     [
+      "entweder … oder",
+      "**Entweder** du kommst mit **oder** du bleibst hier."
+     ],
+     [
+      "weder … noch",
+      "Ich trinke **weder** Kaffee **noch** Tee."
+     ],
+     [
+      "je … desto",
+      "**Je** älter ich werde, **desto** ruhiger bin ich."
+     ]
+    ]
+   },
+   "tip": "These connectors make your B1 writing and speaking sound much better. Try to use one or two in every text.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "___ ich müde bin, lerne ich noch.",
+     "o": [
+      "Obwohl",
+      "Trotzdem"
+     ],
+     "a": "Obwohl",
+     "en": "Although I'm tired, I'm still studying.",
+     "why": "the verb (bin) is at the end → **Obwohl**"
+    },
+    {
+     "t": "pick",
+     "q": "Ich bin müde, ___ lerne ich noch.",
+     "o": [
+      "obwohl",
+      "trotzdem"
+     ],
+     "a": "trotzdem",
+     "en": "I'm tired, but I'm still studying.",
+     "why": "verb straight after → **trotzdem**"
+    },
+    {
+     "t": "pick",
+     "q": "Ich trinke ___ Kaffee noch Tee.",
+     "o": [
+      "weder",
+      "entweder"
+     ],
+     "a": "weder",
+     "en": "I drink neither coffee nor tea.",
+     "why": "**weder** … noch"
+    },
+    {
+     "t": "gap",
+     "q": "___ du kommst jetzt oder ich gehe allein.",
+     "h": "either",
+     "a": [
+      "Entweder"
+     ],
+     "en": "Either you come now or I go alone.",
+     "why": "**Entweder** … oder"
+    },
+    {
+     "t": "gap",
+     "q": "Sie spricht nicht nur Englisch, ___ auch Französisch.",
+     "h": "but also",
+     "a": [
+      "sondern"
+     ],
+     "en": "She speaks not only English but also French.",
+     "why": "nicht nur … **sondern** auch"
+    },
+    {
+     "t": "gap",
+     "q": "Je mehr ich lese, ___ mehr Wörter kenne ich.",
+     "h": "the (more)",
+     "a": [
+      "desto"
+     ],
+     "en": "The more I read, the more words I know.",
+     "why": "je … **desto**"
+    },
+    {
+     "t": "tr",
+     "q": "Es ist kalt. Ich gehe schwimmen.",
+     "task": "Join, starting with Obwohl.",
+     "a": [
+      "Obwohl es kalt ist, gehe ich schwimmen."
+     ],
+     "en": "Although it's cold, I go swimming.",
+     "why": "Obwohl … **ist**, **gehe** ich …"
+    },
+    {
+     "t": "tr",
+     "q": "Er ist krank, aber er geht zur Arbeit.",
+     "task": "Start with: Obwohl er krank ist, …",
+     "a": [
+      "Obwohl er krank ist, geht er zur Arbeit."
+     ],
+     "en": "Although he is ill, he goes to work.",
+     "why": "…ist, **geht** er …"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Ich spiele sowohl Gitarre als auch Klavier."
+     ],
+     "en": "I play both the guitar and the piano.",
+     "why": "**sowohl** … **als auch**"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Je früher ich aufstehe, desto mehr schaffe ich."
+     ],
+     "en": "The earlier I get up, the more I get done.",
+     "why": "Je … aufstehe (end), desto mehr **schaffe** ich."
+    }
+   ],
+   "use": {
+    "task": "Write 4 sentences about learning German with obwohl, trotzdem, nicht nur … sondern auch and je … desto.",
+    "model": [
+     "Obwohl Deutsch schwer ist, macht es mir Spaß.",
+     "Ich habe wenig Zeit, trotzdem lerne ich jeden Tag.",
+     "Ich lerne nicht nur Wörter, sondern auch Grammatik.",
+     "Je mehr ich höre, desto besser verstehe ich."
+    ]
+   }
   },
   {
    "id": "g35",
@@ -5310,7 +6530,180 @@
    "goal": "Say what is done: Das Haus wird gebaut.",
    "tags": [
     "passiv"
-   ]
+   ],
+   "see": [
+    {
+     "de": "Das Haus [wird] 2027 [gebaut].",
+     "en": "The house is being built in 2027."
+    },
+    {
+     "de": "Hier [wird] Deutsch [gesprochen].",
+     "en": "German is spoken here."
+    },
+    {
+     "de": "Die Briefe [werden] morgen [geschickt].",
+     "en": "The letters will be sent tomorrow."
+    },
+    {
+     "de": "Das Auto [wurde] gestern [repariert].",
+     "en": "The car was repaired yesterday."
+    },
+    {
+     "de": "Die Fenster [wurden] [geputzt].",
+     "en": "The windows were cleaned."
+    },
+    {
+     "de": "Das Essen [muss] noch [gekocht werden].",
+     "en": "The food still has to be cooked."
+    }
+   ],
+   "notice": "Nobody says who does it. Which two verb parts make these sentences, and where are they?",
+   "rule": [
+    "The **passive** puts the focus on the action, not on the person: Das Haus **wird** gebaut. You meet it a lot in news, instructions and official letters.",
+    "Form: **werden** in position 2 + **Partizip II** at the end. Present: Das Auto **wird** repariert. Past: Das Auto **wurde** repariert. With a modal verb: Das Auto **muss** repariert **werden**.",
+    "Want to say who did it? Use **von** + Dativ: Das Haus wird **von** meinem Vater gebaut. Often it isn't said at all."
+   ],
+   "table": {
+    "head": [
+     "",
+     "Active",
+     "Passive"
+    ],
+    "rows": [
+     [
+      "Present",
+      "Man repariert das Auto.",
+      "Das Auto **wird** repariert."
+     ],
+     [
+      "Past",
+      "Man reparierte das Auto.",
+      "Das Auto **wurde** repariert."
+     ],
+     [
+      "Modal",
+      "Man muss das Auto reparieren.",
+      "Das Auto **muss** repariert **werden**."
+     ]
+    ]
+   },
+   "tip": "werden + Partizip II = passive. werden + infinitive = future (step 37). Look at the verb at the end to tell them apart.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Das Haus ___ gebaut.",
+     "o": [
+      "wird",
+      "ist",
+      "hat"
+     ],
+     "a": "wird",
+     "en": "The house is being built.",
+     "why": "passive: **werden** + Partizip II"
+    },
+    {
+     "t": "pick",
+     "q": "Die Briefe ___ gestern geschickt.",
+     "o": [
+      "wurden",
+      "wurde",
+      "werden"
+     ],
+     "a": "wurden",
+     "en": "The letters were sent yesterday.",
+     "why": "past, plural subject: **wurden**"
+    },
+    {
+     "t": "gap",
+     "q": "Hier ___ Deutsch gesprochen.",
+     "h": "werden",
+     "a": [
+      "wird"
+     ],
+     "en": "German is spoken here.",
+     "why": "Deutsch is the subject: **wird**"
+    },
+    {
+     "t": "gap",
+     "q": "Das Auto wird morgen ___.",
+     "h": "reparieren",
+     "a": [
+      "repariert"
+     ],
+     "en": "The car will be repaired tomorrow.",
+     "why": "Partizip II at the end: **repariert**"
+    },
+    {
+     "t": "gap",
+     "q": "Das Fenster wurde ___.",
+     "h": "öffnen",
+     "a": [
+      "geöffnet"
+     ],
+     "en": "The window was opened.",
+     "why": "Partizip II of öffnen: **geöffnet**"
+    },
+    {
+     "t": "gap",
+     "q": "Die Rechnung muss heute bezahlt ___.",
+     "h": "werden",
+     "a": [
+      "werden"
+     ],
+     "en": "The bill has to be paid today.",
+     "why": "modal verb + Partizip II + **werden** at the end"
+    },
+    {
+     "t": "pick",
+     "q": "Das Bild wurde ___ einem Kind gemalt.",
+     "o": [
+      "von",
+      "mit",
+      "bei"
+     ],
+     "a": "von",
+     "en": "The picture was painted by a child.",
+     "why": "who did it: **von** + Dativ"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Das Essen wird jetzt gekocht.",
+      "Jetzt wird das Essen gekocht."
+     ],
+     "en": "The food is being cooked now.",
+     "why": "werden in position 2, Partizip II at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Man repariert die Heizung.",
+     "task": "Make it passive.",
+     "a": [
+      "Die Heizung wird repariert."
+     ],
+     "en": "The heating is being repaired.",
+     "why": "the object becomes the subject: **Die Heizung wird** repariert"
+    },
+    {
+     "t": "tr",
+     "q": "Man baute die Brücke 1990.",
+     "task": "Make it passive.",
+     "a": [
+      "Die Brücke wurde 1990 gebaut.",
+      "1990 wurde die Brücke gebaut."
+     ],
+     "en": "The bridge was built in 1990.",
+     "why": "past passive: **wurde** + gebaut"
+    }
+   ],
+   "use": {
+    "task": "Describe how something is made or done, in 3 passive sentences (coffee, bread, a party …).",
+    "model": [
+     "Zuerst werden die Kaffeebohnen gemahlen.",
+     "Dann wird heißes Wasser darauf gegossen.",
+     "Am Ende wird der Kaffee mit Milch serviert."
+    ]
+   }
   },
   {
    "id": "g36",
@@ -5319,7 +6712,198 @@
    "level": "B1",
    "title": "Unreal wishes and advice",
    "goal": "Wenn ich Zeit hätte, würde ich reisen. Du solltest mehr schlafen.",
-   "tags": []
+   "tags": [
+    "konj2"
+   ],
+   "see": [
+    {
+     "de": "Wenn ich Zeit [hätte], [würde] ich mehr [reisen].",
+     "en": "If I had time, I would travel more."
+    },
+    {
+     "de": "Ich [wäre] gern am Meer.",
+     "en": "I'd like to be at the sea."
+    },
+    {
+     "de": "[Könnten] Sie mir bitte helfen?",
+     "en": "Could you help me, please?"
+    },
+    {
+     "de": "Du [solltest] mehr schlafen.",
+     "en": "You should sleep more."
+    },
+    {
+     "de": "An deiner Stelle [würde] ich zum Arzt [gehen].",
+     "en": "If I were you, I'd go to the doctor."
+    },
+    {
+     "de": "Ich [hätte] gern einen Kaffee.",
+     "en": "I'd like a coffee."
+    }
+   ],
+   "notice": "None of these things is real right now. Which verb forms show that?",
+   "rule": [
+    "**Konjunktiv II** is for things that are **not real**: wishes, dreams, polite requests and advice. English uses would, could and should.",
+    "Most verbs: **würde** + infinitive at the end: Ich **würde** gern reisen. A few common verbs have their own form: sein → **wäre**, haben → **hätte**, können → **könnte**, müssen → **müsste**, sollen → **sollte**.",
+    "**Wishes**: Wenn ich reich **wäre**, **würde** ich ein Haus kaufen. **Advice**: Du **solltest** … / An deiner Stelle **würde** ich … **Polite**: **Könnten** Sie …? Ich **hätte** gern …"
+   ],
+   "table": {
+    "head": [
+     "",
+     "ich",
+     "du",
+     "er/sie/es",
+     "wir/sie/Sie"
+    ],
+    "rows": [
+     [
+      "werden",
+      "würde",
+      "würdest",
+      "würde",
+      "würden"
+     ],
+     [
+      "sein",
+      "wäre",
+      "wärst",
+      "wäre",
+      "wären"
+     ],
+     [
+      "haben",
+      "hätte",
+      "hättest",
+      "hätte",
+      "hätten"
+     ],
+     [
+      "können",
+      "könnte",
+      "könntest",
+      "könnte",
+      "könnten"
+     ]
+    ]
+   },
+   "tip": "For B1 Sprechen and Schreiben: Ich würde vorschlagen, dass … / Wie wäre es mit …? / Könnten wir …? make you sound polite and natural.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Wenn ich Geld ___, würde ich ein Auto kaufen.",
+     "o": [
+      "hätte",
+      "habe",
+      "hatte"
+     ],
+     "a": "hätte",
+     "en": "If I had money, I'd buy a car.",
+     "why": "not real: **hätte**"
+    },
+    {
+     "t": "pick",
+     "q": "___ Sie mir bitte das Salz geben?",
+     "o": [
+      "Könnten",
+      "Konnten",
+      "Kannst"
+     ],
+     "a": "Könnten",
+     "en": "Could you pass me the salt, please?",
+     "why": "polite request: **Könnten** Sie …?"
+    },
+    {
+     "t": "gap",
+     "q": "Ich ___ gern Arzt.",
+     "h": "sein",
+     "a": [
+      "wäre"
+     ],
+     "en": "I'd like to be a doctor.",
+     "why": "sein → **wäre**"
+    },
+    {
+     "t": "gap",
+     "q": "Du ___ mehr Wasser trinken.",
+     "h": "sollen",
+     "a": [
+      "solltest"
+     ],
+     "en": "You should drink more water.",
+     "why": "advice: du **solltest**"
+    },
+    {
+     "t": "gap",
+     "q": "An deiner Stelle ___ ich das nicht machen.",
+     "h": "werden",
+     "a": [
+      "würde"
+     ],
+     "en": "If I were you, I wouldn't do that.",
+     "why": "würde + infinitive (machen) at the end"
+    },
+    {
+     "t": "gap",
+     "q": "Wenn es nicht regnen ___, würden wir spazieren gehen.",
+     "h": "werden",
+     "a": [
+      "würde"
+     ],
+     "en": "If it weren't raining, we'd go for a walk.",
+     "why": "würde + infinitive, verb at the end of the wenn clause"
+    },
+    {
+     "t": "pick",
+     "q": "Ich ___ gern ein Glas Wasser.",
+     "o": [
+      "hätte",
+      "würde",
+      "wäre"
+     ],
+     "a": "hätte",
+     "en": "I'd like a glass of water.",
+     "why": "ordering politely: Ich **hätte** gern …"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Wenn ich Zeit hätte, würde ich kommen."
+     ],
+     "en": "If I had time, I'd come.",
+     "why": "wenn clause first (verb at the end), then würde starts the main part"
+    },
+    {
+     "t": "tr",
+     "q": "Geh zum Arzt!",
+     "task": "Say it as friendly advice, starting with: Du solltest …",
+     "a": [
+      "Du solltest zum Arzt gehen."
+     ],
+     "en": "You should go to the doctor.",
+     "why": "sollten + infinitive at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Kannst du mir helfen?",
+     "task": "Make it more polite.",
+     "a": [
+      "Könntest du mir helfen?",
+      "Könntest du mir bitte helfen?",
+      "Würdest du mir helfen?",
+      "Würdest du mir bitte helfen?"
+     ],
+     "en": "Could you help me?",
+     "why": "kannst → **könntest**"
+    }
+   ],
+   "use": {
+    "task": "What would you do with a free year? Write 3 sentences with wenn, würde, wäre or hätte.",
+    "model": [
+     "Wenn ich ein freies Jahr hätte, würde ich durch Europa reisen.",
+     "Ich würde in jedem Land ein bisschen die Sprache lernen.",
+     "Das wäre toll!"
+    ]
+   }
   },
   {
    "id": "g37",
@@ -5328,7 +6912,183 @@
    "level": "B1",
    "title": "Future and the three jobs of werden",
    "goal": "Ich werde in Berlin wohnen. Er wird Arzt.",
-   "tags": []
+   "tags": [],
+   "see": [
+    {
+     "de": "Ich [werde] nächstes Jahr in Berlin [wohnen].",
+     "en": "I'll live in Berlin next year."
+    },
+    {
+     "de": "Morgen [wird] es [regnen].",
+     "en": "It will rain tomorrow."
+    },
+    {
+     "de": "Er [wird] Arzt.",
+     "en": "He's becoming a doctor."
+    },
+    {
+     "de": "Es [wird] dunkel.",
+     "en": "It's getting dark."
+    },
+    {
+     "de": "Das Haus [wird] [gebaut].",
+     "en": "The house is being built."
+    },
+    {
+     "de": "Ich [fahre] morgen nach Hamburg.",
+     "en": "I'm going to Hamburg tomorrow."
+    }
+   ],
+   "notice": "werden appears in five sentences. Does it mean the same thing each time? Look at what comes at the end.",
+   "rule": [
+    "**werden** has three jobs. **Alone**, it means become or get: Er **wird** Arzt. Es **wird** kalt.",
+    "**werden + infinitive** = future: Ich **werde** in Berlin **wohnen**. It's used for plans, promises and guesses: Er **wird** wohl krank **sein** (he's probably ill).",
+    "**werden + Partizip II** = passive (step 35): Das Haus **wird gebaut**. And remember: with a time word, Germans usually just use the **present**: Ich **fahre** morgen nach Hamburg."
+   ],
+   "table": {
+    "head": [
+     "Pattern",
+     "Example",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "werden alone",
+      "Sie **wird** Lehrerin.",
+      "she's becoming"
+     ],
+     [
+      "werden + infinitive",
+      "Sie **wird** morgen **kommen**.",
+      "future / guess"
+     ],
+     [
+      "werden + Partizip II",
+      "Sie **wird** operiert.",
+      "passive: is being …"
+     ]
+    ]
+   },
+   "tip": "werden is irregular: ich werde, du **wirst**, er **wird**, wir werden, ihr werdet, sie werden.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Ich ___ morgen um 8 Uhr kommen.",
+     "o": [
+      "werde",
+      "wird",
+      "wirst"
+     ],
+     "a": "werde",
+     "en": "I'll come at 8 tomorrow.",
+     "why": "ich **werde**"
+    },
+    {
+     "t": "pick",
+     "q": "Du ___ die Prüfung bestimmt bestehen.",
+     "o": [
+      "wirst",
+      "wird",
+      "werdest"
+     ],
+     "a": "wirst",
+     "en": "You'll surely pass the exam.",
+     "why": "du **wirst**"
+    },
+    {
+     "t": "gap",
+     "q": "Im Winter ___ es früh dunkel.",
+     "h": "werden",
+     "a": [
+      "wird"
+     ],
+     "en": "In winter it gets dark early.",
+     "why": "werden alone = get / become"
+    },
+    {
+     "t": "gap",
+     "q": "Wir werden nächstes Jahr ein Haus ___.",
+     "h": "kaufen",
+     "a": [
+      "kaufen"
+     ],
+     "en": "We'll buy a house next year.",
+     "why": "future: infinitive at the end"
+    },
+    {
+     "t": "pick",
+     "q": "\"Das Auto wird gewaschen.\" is ___.",
+     "o": [
+      "passive",
+      "future",
+      "become"
+     ],
+     "a": "passive",
+     "en": "The car is being washed.",
+     "why": "werden + Partizip II (gewaschen)"
+    },
+    {
+     "t": "pick",
+     "q": "\"Sie wird Lehrerin.\" means ___.",
+     "o": [
+      "She's becoming a teacher.",
+      "She'll teach.",
+      "She's being taught."
+     ],
+     "a": "She's becoming a teacher.",
+     "en": "",
+     "why": "werden alone = become"
+    },
+    {
+     "t": "pick",
+     "q": "\"Er wird wohl müde sein.\" means ___.",
+     "o": [
+      "He's probably tired.",
+      "He's getting tired.",
+      "He was tired."
+     ],
+     "a": "He's probably tired.",
+     "en": "",
+     "why": "werden + infinitive + wohl = a guess"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Ich werde dich morgen anrufen.",
+      "Morgen werde ich dich anrufen."
+     ],
+     "en": "I'll call you tomorrow.",
+     "why": "werden in position 2, infinitive at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Ich lerne jeden Tag.",
+     "task": "Make it a promise with werden.",
+     "a": [
+      "Ich werde jeden Tag lernen."
+     ],
+     "en": "I will study every day.",
+     "why": "werde + infinitive at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Mein Bruder ist Ingenieur.",
+     "task": "Say he is becoming one (werden).",
+     "a": [
+      "Mein Bruder wird Ingenieur."
+     ],
+     "en": "My brother is becoming an engineer.",
+     "why": "werden alone, er **wird**"
+    }
+   ],
+   "use": {
+    "task": "Write 3 sentences about your life in five years, using werden.",
+    "model": [
+     "In fünf Jahren werde ich gut Deutsch sprechen.",
+     "Ich werde in Deutschland arbeiten.",
+     "Vielleicht werde ich ein eigenes Haus haben."
+    ]
+   }
   },
   {
    "id": "g38",
@@ -5337,7 +7097,182 @@
    "level": "B1",
    "title": "Genitiv",
    "goal": "das Auto meines Vaters, wegen des Wetters.",
-   "tags": []
+   "tags": [],
+   "see": [
+    {
+     "de": "Das ist das Auto [meines Vaters].",
+     "en": "That's my father's car."
+    },
+    {
+     "de": "Die Farbe [des Hauses] ist schön.",
+     "en": "The colour of the house is nice."
+    },
+    {
+     "de": "Das ist die Tasche [meiner Mutter].",
+     "en": "That's my mother's bag."
+    },
+    {
+     "de": "[Wegen des Wetters] bleiben wir zu Hause.",
+     "en": "Because of the weather we're staying at home."
+    },
+    {
+     "de": "[Trotz des Regens] gehen wir spazieren.",
+     "en": "Despite the rain we're going for a walk."
+    },
+    {
+     "de": "Das ist [Annas] Fahrrad.",
+     "en": "That's Anna's bike."
+    }
+   ],
+   "notice": "These parts mean of or 's. What happens to the article, and to der and das nouns?",
+   "rule": [
+    "The **Genitiv** shows who something belongs to, like English **'s** or **of**: das Auto **meines** Vater**s**. It comes **after** the noun it describes.",
+    "der/das → **des** + the noun gets **-s** or **-es**: des Vater**s**, des Haus**es**. die and plural → **der**, and the noun doesn't change: der Mutter, der Kinder. Names just add -s: Anna**s** Fahrrad (no apostrophe).",
+    "Some prepositions take the Genitiv: **wegen** (because of), **trotz** (despite), **während** (during), **statt** (instead of). In speaking, people often say **von** + Dativ instead: das Auto **von** meinem Vater. That's fine too."
+   ],
+   "table": {
+    "head": [
+     "",
+     "der",
+     "die",
+     "das",
+     "plural"
+    ],
+    "rows": [
+     [
+      "the",
+      "**des** Mannes",
+      "**der** Frau",
+      "**des** Kindes",
+      "**der** Kinder"
+     ],
+     [
+      "my",
+      "**meines** Vaters",
+      "**meiner** Mutter",
+      "**meines** Kindes",
+      "**meiner** Eltern"
+     ]
+    ]
+   },
+   "tip": "For B1 you mostly need to understand the Genitiv in texts and use wegen, trotz and während. When speaking, von + Dativ is always safe.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Das ist das Zimmer ___ Bruders.",
+     "o": [
+      "meines",
+      "meinem",
+      "meiner"
+     ],
+     "a": "meines",
+     "en": "That's my brother's room.",
+     "why": "der Bruder → **meines** Bruder**s**"
+    },
+    {
+     "t": "pick",
+     "q": "Das Auto ___ Frau ist rot.",
+     "o": [
+      "der",
+      "des",
+      "die"
+     ],
+     "a": "der",
+     "en": "The woman's car is red.",
+     "why": "die → **der** in the Genitiv"
+    },
+    {
+     "t": "gap",
+     "q": "Die Farbe des ___ gefällt mir.",
+     "h": "Haus",
+     "a": [
+      "Hauses"
+     ],
+     "en": "I like the colour of the house.",
+     "why": "das Haus → des Haus**es**"
+    },
+    {
+     "t": "gap",
+     "q": "Wir bleiben wegen ___ Regens zu Hause.",
+     "h": "der Regen",
+     "a": [
+      "des"
+     ],
+     "en": "We're staying home because of the rain.",
+     "why": "wegen + Genitiv: **des** Regens"
+    },
+    {
+     "t": "gap",
+     "q": "___ des Urlaubs habe ich viel gelesen.",
+     "h": "during",
+     "a": [
+      "Während"
+     ],
+     "en": "During the holiday I read a lot.",
+     "why": "**während** + Genitiv"
+    },
+    {
+     "t": "pick",
+     "q": "Das ist ___ Handy.",
+     "o": [
+      "Peters",
+      "Peter",
+      "Petern"
+     ],
+     "a": "Peters",
+     "en": "That's Peter's phone.",
+     "why": "names add -s, no apostrophe"
+    },
+    {
+     "t": "pick",
+     "q": "___ des Regens spielen die Kinder draußen.",
+     "o": [
+      "Trotz",
+      "Statt",
+      "Seit"
+     ],
+     "a": "Trotz",
+     "en": "Despite the rain the children are playing outside.",
+     "why": "despite = **trotz**"
+    },
+    {
+     "t": "tr",
+     "q": "das Auto von meinem Vater",
+     "task": "Say it with the Genitiv.",
+     "a": [
+      "das Auto meines Vaters"
+     ],
+     "en": "my father's car",
+     "why": "von meinem Vater → **meines** Vater**s**"
+    },
+    {
+     "t": "tr",
+     "q": "die Wohnung von meinen Eltern",
+     "task": "Say it with the Genitiv.",
+     "a": [
+      "die Wohnung meiner Eltern"
+     ],
+     "en": "my parents' flat",
+     "why": "plural → **meiner** Eltern"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Wegen des Staus bin ich zu spät gekommen.",
+      "Ich bin wegen des Staus zu spät gekommen."
+     ],
+     "en": "Because of the traffic jam I was late.",
+     "why": "wegen + Genitiv; after it the verb comes next (position 2)"
+    }
+   ],
+   "use": {
+    "task": "Describe 3 things that belong to people in your family, using the Genitiv (das Auto meines Bruders …).",
+    "model": [
+     "Das Auto meines Bruders ist sehr alt.",
+     "Die Küche meiner Mutter ist immer sauber.",
+     "Das Zimmer meiner Kinder ist leider unordentlich."
+    ]
+   }
   },
   {
    "id": "g39",
@@ -5346,7 +7281,192 @@
    "level": "B1",
    "title": "n-nouns",
    "goal": "den Kollegen, dem Herrn: nouns that add -n.",
-   "tags": []
+   "tags": [],
+   "see": [
+    {
+     "de": "Ich frage [den Kollegen].",
+     "en": "I'm asking my colleague."
+    },
+    {
+     "de": "Das ist [der Kollege] von Anna.",
+     "en": "That's Anna's colleague."
+    },
+    {
+     "de": "Ich helfe [dem Nachbarn].",
+     "en": "I'm helping the neighbour."
+    },
+    {
+     "de": "Sehr geehrte Damen und [Herren],",
+     "en": "Dear Sir or Madam,"
+    },
+    {
+     "de": "Kennst du [den Studenten]?",
+     "en": "Do you know the student?"
+    },
+    {
+     "de": "Wir rufen [einen Polizisten].",
+     "en": "We're calling a police officer."
+    }
+   ],
+   "notice": "Compare der Kollege and den Kollegen. What is added to the noun?",
+   "rule": [
+    "A small group of **masculine** nouns adds **-n** or **-en** in every case except the subject (Nominativ): der Kollege → den Kollege**n**, dem Kollege**n**, des Kollege**n**.",
+    "Which nouns? Masculine nouns ending in **-e** for people and animals: der Kollege, der Junge, der Kunde, der Löwe. Many ending in **-ent, -ant, -ist**: der Student, der Präsident, der Tourist, der Polizist. Also **der Herr** (den Herr**n**), **der Mensch**, **der Nachbar** (den Nachbar**n**).",
+    "The plural ends in -n/-en too: die Kollegen, die Studenten."
+   ],
+   "table": {
+    "head": [
+     "Case",
+     "der Kollege",
+     "der Student",
+     "der Herr"
+    ],
+    "rows": [
+     [
+      "Nominativ",
+      "der Kollege",
+      "der Student",
+      "der Herr"
+     ],
+     [
+      "Akkusativ",
+      "den Kollege**n**",
+      "den Student**en**",
+      "den Herr**n**"
+     ],
+     [
+      "Dativ",
+      "dem Kollege**n**",
+      "dem Student**en**",
+      "dem Herr**n**"
+     ],
+     [
+      "Genitiv",
+      "des Kollege**n**",
+      "des Student**en**",
+      "des Herr**n**"
+     ]
+    ]
+   },
+   "tip": "Letters: Sehr geehrter Herr Müller (Nominativ), but Ich gebe Herr**n** Müller das Buch (Dativ). Watch for it in emails.",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Ich sehe ___ Jungen.",
+     "o": [
+      "den",
+      "der",
+      "dem"
+     ],
+     "a": "den",
+     "en": "I see the boy.",
+     "why": "Akkusativ: den Junge**n**"
+    },
+    {
+     "t": "gap",
+     "q": "Kennst du den neuen ___?",
+     "h": "Kollege",
+     "a": [
+      "Kollegen"
+     ],
+     "en": "Do you know the new colleague?",
+     "why": "Akkusativ: den Kollege**n**"
+    },
+    {
+     "t": "gap",
+     "q": "Ich gebe dem ___ meine Adresse.",
+     "h": "Nachbar",
+     "a": [
+      "Nachbarn"
+     ],
+     "en": "I'm giving the neighbour my address.",
+     "why": "Dativ: dem Nachbar**n**"
+    },
+    {
+     "t": "gap",
+     "q": "Der ___ wartet an der Kasse.",
+     "h": "Kunde",
+     "a": [
+      "Kunde"
+     ],
+     "en": "The customer is waiting at the till.",
+     "why": "subject (Nominativ): no extra -n"
+    },
+    {
+     "t": "pick",
+     "q": "Wir fragen einen ___.",
+     "o": [
+      "Polizisten",
+      "Polizist",
+      "Polizistes"
+     ],
+     "a": "Polizisten",
+     "en": "We ask a police officer.",
+     "why": "Akkusativ: einen Polizist**en**"
+    },
+    {
+     "t": "pick",
+     "q": "Die Lehrerin hilft dem ___.",
+     "o": [
+      "Studenten",
+      "Student",
+      "Studentes"
+     ],
+     "a": "Studenten",
+     "en": "The teacher helps the student.",
+     "why": "helfen + Dativ: dem Student**en**"
+    },
+    {
+     "t": "gap",
+     "q": "Das Buch gehört ___ Schmidt.",
+     "h": "Herr",
+     "a": [
+      "Herrn"
+     ],
+     "en": "The book belongs to Mr Schmidt.",
+     "why": "gehören + Dativ: Herr**n**"
+    },
+    {
+     "t": "pick",
+     "q": "___ is not an n-noun.",
+     "o": [
+      "der Lehrer",
+      "der Kollege",
+      "der Tourist"
+     ],
+     "a": "der Lehrer",
+     "en": "",
+     "why": "der Lehrer ends in -er: den Lehrer, no -n"
+    },
+    {
+     "t": "tr",
+     "q": "Ich besuche der Patient.",
+     "task": "Fix the mistake.",
+     "a": [
+      "Ich besuche den Patienten."
+     ],
+     "en": "I'm visiting the patient.",
+     "why": "Akkusativ + n-noun: den Patient**en**"
+    },
+    {
+     "t": "tr",
+     "q": "Das ist der Mensch.",
+     "task": "Start with: Ich kenne …",
+     "a": [
+      "Ich kenne den Menschen."
+     ],
+     "en": "I know the person.",
+     "why": "Akkusativ: den Mensch**en**"
+    }
+   ],
+   "use": {
+    "task": "Write 3 sentences about people at your work or school, using n-nouns like Kollege, Kunde, Student, Nachbar.",
+    "model": [
+     "Ich arbeite gern mit meinem Kollegen Tom zusammen.",
+     "Heute habe ich einem Kunden geholfen.",
+     "Meinen Nachbarn sehe ich jeden Morgen im Bus."
+    ]
+   }
   },
   {
    "id": "g40",
@@ -5355,7 +7475,186 @@
    "level": "B1",
    "title": "lassen, brauchen … zu",
    "goal": "Ich lasse mein Auto reparieren. Du brauchst nicht zu kommen.",
-   "tags": []
+   "tags": [],
+   "see": [
+    {
+     "de": "Ich [lasse] mein Auto [reparieren].",
+     "en": "I'm having my car repaired."
+    },
+    {
+     "de": "Sie [lässt] sich die Haare [schneiden].",
+     "en": "She's getting her hair cut."
+    },
+    {
+     "de": "[Lass] mich [helfen]!",
+     "en": "Let me help!"
+    },
+    {
+     "de": "Du [brauchst] nicht [zu kommen].",
+     "en": "You don't need to come."
+    },
+    {
+     "de": "Ich [habe] mein Handy zu Hause [gelassen].",
+     "en": "I left my phone at home."
+    },
+    {
+     "de": "Wir [brauchen] heute nur bis 12 Uhr [zu arbeiten].",
+     "en": "We only need to work until 12 today."
+    }
+   ],
+   "notice": "lassen and brauchen come with a second verb. Where is that verb, and when does zu appear?",
+   "rule": [
+    "**lassen + infinitive** = have something done, or let someone do something: Ich **lasse** mein Auto **reparieren** (a mechanic does it). **Lass** mich **helfen**! lassen changes its vowel: du **lässt**, er **lässt**.",
+    "**lassen alone** = leave: Ich habe das Handy zu Hause **gelassen**.",
+    "**brauchen … zu** + infinitive = need to, usually with **nicht** or **nur**: Du **brauchst nicht zu** kommen (= du musst nicht kommen). It's like müssen, but needs **zu**. With separable verbs, zu goes in the middle: an**zu**rufen."
+   ],
+   "table": {
+    "head": [
+     "Pattern",
+     "Example",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "lassen + infinitive",
+      "Ich lasse die Uhr **reparieren**.",
+      "have it done"
+     ],
+     [
+      "lassen + infinitive",
+      "Lass mich **gehen**!",
+      "let"
+     ],
+     [
+      "lassen alone",
+      "Ich lasse den Schlüssel hier.",
+      "leave"
+     ],
+     [
+      "nicht brauchen zu",
+      "Du brauchst nicht **zu** warten.",
+      "don't need to"
+     ]
+    ]
+   },
+   "tip": "Du musst nicht kommen and Du brauchst nicht zu kommen mean the same. Careful: Du darfst nicht kommen means you're not allowed to!",
+   "practice": [
+    {
+     "t": "pick",
+     "q": "Ich ___ meine Haare schneiden.",
+     "o": [
+      "lasse",
+      "lässt",
+      "lassen"
+     ],
+     "a": "lasse",
+     "en": "I'm getting my hair cut.",
+     "why": "ich **lasse**"
+    },
+    {
+     "t": "pick",
+     "q": "Er ___ sein Fahrrad reparieren.",
+     "o": [
+      "lässt",
+      "lasst",
+      "lasse"
+     ],
+     "a": "lässt",
+     "en": "He's having his bike repaired.",
+     "why": "er **lässt** (vowel change)"
+    },
+    {
+     "t": "gap",
+     "q": "Du brauchst nicht ___ warten.",
+     "h": "one small word",
+     "a": [
+      "zu"
+     ],
+     "en": "You don't need to wait.",
+     "why": "nicht brauchen **zu** + infinitive"
+    },
+    {
+     "t": "gap",
+     "q": "___ mich bitte schlafen!",
+     "h": "lassen, du",
+     "a": [
+      "Lass"
+     ],
+     "en": "Let me sleep, please!",
+     "why": "imperative of lassen: **Lass**"
+    },
+    {
+     "t": "pick",
+     "q": "Du ___ heute nicht zu kochen.",
+     "o": [
+      "brauchst",
+      "musst",
+      "sollst"
+     ],
+     "a": "brauchst",
+     "en": "You don't need to cook today.",
+     "why": "only brauchen takes **zu** here"
+    },
+    {
+     "t": "pick",
+     "q": "\"Ich lasse mein Auto waschen.\" means ___.",
+     "o": [
+      "Someone washes my car for me.",
+      "I wash my car.",
+      "I let my car get dirty."
+     ],
+     "a": "Someone washes my car for me.",
+     "en": "",
+     "why": "lassen + infinitive = have it done"
+    },
+    {
+     "t": "gap",
+     "q": "Ich habe meine Brille im Büro ___.",
+     "h": "lassen",
+     "a": [
+      "gelassen"
+     ],
+     "en": "I left my glasses at the office.",
+     "why": "Perfekt of lassen alone: **gelassen**"
+    },
+    {
+     "t": "order",
+     "a": [
+      "Du brauchst morgen nicht zu kommen.",
+      "Morgen brauchst du nicht zu kommen."
+     ],
+     "en": "You don't need to come tomorrow.",
+     "why": "brauchen in position 2, zu + infinitive at the end"
+    },
+    {
+     "t": "tr",
+     "q": "Du musst nicht anrufen.",
+     "task": "Say it with brauchen.",
+     "a": [
+      "Du brauchst nicht anzurufen."
+     ],
+     "en": "You don't need to call.",
+     "why": "separable verb: zu goes in the middle: an**zu**rufen"
+    },
+    {
+     "t": "tr",
+     "q": "Der Friseur schneidet mir die Haare.",
+     "task": "Say it with lassen, starting with: Ich lasse …",
+     "a": [
+      "Ich lasse mir die Haare schneiden."
+     ],
+     "en": "I'm having my hair cut.",
+     "why": "lassen + infinitive at the end"
+    }
+   ],
+   "use": {
+    "task": "Write 3 sentences: two things you have done for you (lassen) and one thing you don't need to do (brauchen nicht zu).",
+    "model": [
+     "Ich lasse meine Wohnung jede Woche putzen.",
+     "Nächste Woche lasse ich mein Auto reparieren.",
+     "Am Sonntag brauche ich nicht früh aufzustehen."
+    ]
+   }
   }
  ]
 }
