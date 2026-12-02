@@ -2,11 +2,12 @@
 export const GROUPS = [
   { title: null, items: [{ href: "/", label: "Today", icon: "today" }] },
   { title: "Practice", items: [
+    { href: "/grammar", label: "Grammar", icon: "grammar", desc: "Step-by-step lessons, A1 to B1" },
     { href: "/learn", label: "Flashcards", icon: "cards", desc: "Spaced-repetition reviews and new words" },
     { href: "/sentences", label: "Sentences", icon: "sentences", desc: "Translate German sentences" },
     { href: "/articles", label: "der · die · das", icon: "articles", desc: "Pick the right article" },
     { href: "/plurals", label: "Plurals", icon: "plurals", desc: "Type the plural form" },
-    { href: "/verbs", label: "Verbs", icon: "verbs", desc: "Present, Präteritum, Perfekt" },
+    { href: "/verbs", label: "Verbs", icon: "verbs", desc: "Practise the verb forms you've learned" },
   ] },
   { title: "Skills", items: [
     { href: "/dictation", label: "Dictation", icon: "dictation", desc: "Listen and type" },

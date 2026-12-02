@@ -191,7 +191,7 @@ function Voice({ stt, post, reload }) {
   );
 }
 
-const KINDS = { sentence: "Sentences", card: "Drills (why?)", word: "Word list", write: "Writing tips", talk: "Speaking partner", weak: "Weak spots" };
+const KINDS = { sentence: "Sentences", card: "Drills (why?)", word: "Word list", write: "Writing tips", grammar: "Grammar tips", talk: "Speaking partner", weak: "Weak spots" };
 
 // How much the AI is used, and the answers learners marked 👎 (to spot bad explanations)
 function Usage({ u }) {

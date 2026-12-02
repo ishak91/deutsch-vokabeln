@@ -15,8 +15,8 @@ export default function Today() {
   const today = state.log[dayKey()] || {};
   const newLeft = Math.min(Math.max(0, state.settings.newPerDay - (today.nw || 0)), data.words.filter(w => w.week <= c && !state.cards[w.id]).length);
   const count = t => ww.filter(w => w.t === t).length;
-  let streak = 0; const d = new Date(); if (!today.rev && !today.quiz) d.setTime(d.getTime() - DAY);
-  for (;;) { const l = state.log[dayKey(d)]; if (l && (l.rev || l.quiz)) { streak++; d.setTime(d.getTime() - DAY); } else break; }
+  let streak = 0; const d = new Date(); if (!today.rev && !today.quiz && !today.gram) d.setTime(d.getTime() - DAY);
+  for (;;) { const l = state.log[dayKey(d)]; if (l && (l.rev || l.quiz || l.gram)) { streak++; d.setTime(d.getTime() - DAY); } else break; }
   const pct = (n) => (ww.length ? (n / ww.length) * 100 : 0) + "%";
 
   const next = due ? `Review ${due} card${due === 1 ? "" : "s"}` : newLeft ? `Learn ${newLeft} new words` : "Practise flashcards";

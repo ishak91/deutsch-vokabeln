@@ -6,6 +6,7 @@ import { useKeys } from "@/components/useKeys";
 import { ARTS } from "@/components/Word";
 import AskAI from "@/components/AskAI";
 import SayIt from "@/components/SayIt";
+import Link from "next/link";
 import {
   LEVELS, LEVEL_NAME, LEVEL_CEFR, pointsFor, gradeTranslation, nextLevel, rightsInRow, schedule, pickSentence,
   buildGlossIndex, glossWords,
@@ -17,6 +18,8 @@ const VERDICT = { right: "Right!", almost: "Almost", wrong: "Not quite" };
 export default function Sentences() {
   const { data, state, derived, sentenceResult } = useStore();
   const [bank, setBank] = useState(null);          // { sentences, grammar }
+  const [lessons, setLessons] = useState([]);      // grammar lessons index, for "Learn this step" links
+  useEffect(() => { fetch("/api/grammar?index=1").then(r => r.json()).then(b => setLessons((b.lessons || []).filter(l => l.ready))).catch(() => {}); }, []);
   const [err, setErr] = useState("");
   const [scope, setScope] = useState("upto");
   const [round, setRound] = useState({ n: 0, results: [], recent: [], retry: [] });
@@ -144,7 +147,7 @@ export default function Sentences() {
           </form>
           {!res && <button type="button" className="linkbtn" onClick={dontKnow}>I don't know</button>}
 
-          {res && <Result item={item} res={res} input={input} grammar={bank.grammar} openTag={openTag} setOpenTag={setOpenTag}
+          {res && <Result item={item} res={res} input={input} grammar={bank.grammar} lessons={lessons} openTag={openTag} setOpenTag={setOpenTag}
             onOverride={() => setRes(r => ({ ...r, final: "right", overridden: true }))} onNext={next} />}
         </div>
       )}
@@ -152,7 +155,7 @@ export default function Sentences() {
   );
 }
 
-function Result({ item, res, input, grammar, openTag, setOpenTag, onOverride, onNext }) {
+function Result({ item, res, input, grammar, lessons = [], openTag, setOpenTag, onOverride, onNext }) {
   const pts = pointsFor(item.lv, res.final);
   const others = item.en.filter(a => a !== res.best).slice(0, 3);
   return (
@@ -177,6 +180,7 @@ function Result({ item, res, input, grammar, openTag, setOpenTag, onOverride, on
           ))}
         </div>
         {openTag && grammar[openTag] && <p className="gmore">{grammar[openTag].text}</p>}
+        {(() => { const l = lessons.find(x => x.tags.some(t => item.tags.includes(t))); return l && <Link className="small" href={`/grammar?s=${l.id}`}>Learn this in grammar step {l.step}: {l.title} →</Link>; })()}
       </div>
       <SayIt text={item.de} label="Say the sentence" />
       {res.final !== "right" && <AskAI context={item.de} body={{ kind: "sentence", id: item.id, answer: res.skipped ? "" : input, result: res.final }}

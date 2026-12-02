@@ -426,3 +426,56 @@ label.check input { width: auto; }
 .badans { border-top: 1px solid var(--line); padding: 8px 0; }
 .badans summary { cursor: pointer; }
 .prewrap { white-space: pre-wrap; }
+
+/* ---------- Grammar path and lessons ---------- */
+select { max-width: 100%; }
+.gstage h2 { font-size: 17px; }
+.gsteps { display: grid; gap: 8px; margin-top: 12px; }
+.gstep { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; cursor: pointer; }
+.gstep:hover:not(:disabled) { border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+.gstep:disabled { opacity: .5; cursor: default; }
+.gstep.next { border-color: var(--accent); background: var(--accent-soft); }
+.gnum { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 650; background: var(--soft); color: var(--muted); }
+.gstep.next .gnum { background: var(--accent); color: var(--accent-ink); }
+.gstep.done .gnum { background: color-mix(in srgb, var(--good) 18%, var(--panel)); color: var(--good); }
+.gtext { flex: 1; display: grid; gap: 1px; min-width: 0; }
+.gtext small { color: var(--muted); font-size: 13px; }
+.gscreens { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 16px; }
+.gscreens button { font: inherit; font-size: 13px; color: var(--muted); background: var(--soft); border: 1px solid transparent; border-radius: 99px; padding: 5px 12px 5px 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.gscreens button span { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 650; background: var(--panel); }
+.gscreens button.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.gbody { display: grid; gap: 10px; }
+.gbody p { margin: 0; line-height: 1.55; }
+.gsee { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.gsee li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+.gsee .muted { flex-basis: 100%; }
+.gde { font-size: 17px; font-weight: 500; }
+.gword { font: inherit; color: inherit; background: none; border: 0; border-radius: 6px; padding: 2px 1px; margin: 0; cursor: pointer; }
+.gword:hover { background: var(--soft); }
+.gmark { background: color-mix(in srgb, var(--accent) 22%, transparent); color: var(--ink); border-radius: 4px; padding: 0 2px; box-shadow: inset 0 -2px 0 var(--accent); }
+.gtablewrap { overflow-x: auto; }
+.gtable { border-collapse: collapse; font-size: 15px; min-width: 60%; }
+.gtable th, .gtable td { text-align: left; padding: 7px 14px 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.gtable th { font-size: 12px; color: var(--muted); font-weight: 600; }
+.gtable td b { color: var(--accent); }
+.gtip { background: color-mix(in srgb, var(--warn) 12%, var(--panel)); border-radius: 12px; padding: 10px 14px; }
+.gnav { justify-content: flex-end; margin-top: 18px; }
+.gex { display: grid; gap: 12px; max-width: 620px; }
+.gq { font-weight: 600; }
+.gsent { font-size: 19px; line-height: 1.7; }
+.gslot { display: inline-block; min-width: 3em; text-align: center; border-bottom: 2px solid var(--muted); color: var(--muted); padding: 0 4px; }
+.gslot.on { color: var(--accent); border-color: var(--accent); font-weight: 600; }
+.gslot.no { color: var(--bad); border-color: var(--bad); text-decoration: line-through; }
+input[type=text].ggap { width: auto; display: inline-block; padding: 4px 8px; margin: 0 4px; font-size: 17px; }
+.gfull { margin-top: 8px; font-size: 17px; }
+.gopts .btn.right { border-color: var(--good); color: var(--good); opacity: 1; }
+.gopts .btn.wrong { border-color: var(--bad); color: var(--bad); opacity: 1; }
+.tiles { display: flex; flex-wrap: wrap; gap: 8px; min-height: 44px; align-items: center; margin-bottom: 10px; }
+.tiles.built { border-bottom: 2px solid var(--line); padding-bottom: 8px; }
+.tile { font: inherit; font-size: 17px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; cursor: pointer; box-shadow: var(--shadow); }
+.tiles.built .tile { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.tile:disabled { cursor: default; }
+.gres { display: grid; gap: 8px; }
+.gres .answer { display: flex; align-items: center; gap: 6px; }
+.gwhy { margin: 0; background: var(--soft); border-radius: 12px; padding: 10px 14px; font-size: 14px; line-height: 1.5; }
+.gdone { text-align: center; display: grid; gap: 10px; padding: 16px 0; }
