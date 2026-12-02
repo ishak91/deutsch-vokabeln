@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { useStore, scopeWords, pickWeighted } from "@/components/Store";
+import { useStore, scopeWords, drawCard, missedCard } from "@/components/Store";
 import { SpeakButton, speak } from "@/components/Audio";
 import { DeWord, ScopeSelect, UmlautBar, deFull, Example, ConjTable } from "@/components/Word";
 import { useKeys } from "@/components/useKeys";
@@ -15,14 +15,17 @@ export default function TypedDrill({ title, kind, filter, fields, extraControls,
   const [res, setRes] = useState(null);
   const [score, setScore] = useState({ n: 0, ok: 0 });
   const refs = useRef({});
+  const deck = useRef({ ids: [], size: 0 });
+  const stateRef = useRef(state); stateRef.current = state;
 
   const nextItem = (avoid) => {
-    setItem(pickWeighted(scopeWords(scope, data, state, derived).filter(filter), kind, state.quiz, avoid));
+    const st = stateRef.current;
+    setItem(drawCard(deck.current, scopeWords(scope, data, st, derived).filter(filter), kind, st.quiz, avoid));
     setVals({}); setRes(null);
     setTimeout(() => refs.current[fields[0]?.key]?.focus(), 0);
   };
   const fieldKeys = fields.map(f => f.key).join();
-  useEffect(() => { nextItem(); setScore({ n: 0, ok: 0 }); /* eslint-disable-next-line */ }, [scope, fieldKeys]);
+  useEffect(() => { deck.current = { ids: [], size: 0 }; nextItem(); setScore({ n: 0, ok: 0 }); /* eslint-disable-next-line */ }, [scope, fieldKeys]);
 
   const submit = () => {
     if (res) return nextItem(item.id);
@@ -30,6 +33,7 @@ export default function TypedDrill({ title, kind, filter, fields, extraControls,
     const all = Object.values(r).every(x => x.ok);
     setRes(r); setScore(s => ({ n: s.n + 1, ok: s.ok + (all ? 1 : 0) }));
     quizResult(item.id, kind, all);
+    if (!all) missedCard(deck.current, item.id);
     if (sayAfter) speak(sayAfter(item));
   };
   useKeys((e) => { if (res && e.key === "Enter") submit(); });
@@ -43,7 +47,7 @@ export default function TypedDrill({ title, kind, filter, fields, extraControls,
       {intro && <p className="small muted" style={{ marginTop: 10 }}>{intro}</p>}
       {!item ? <p className="muted" style={{ marginTop: 16 }}>Nothing to drill in this selection yet.</p> : (
         <div className="card">
-          <div className="muted small">{score.n ? `${score.ok} / ${score.n} correct` : " "}</div>
+          <div className="muted small">{score.n ? `${score.ok} / ${score.n} correct · ${deck.current.ids.length} left in this round` : " "}</div>
           <div className="big"><DeWord w={item} /><SpeakButton text={deFull(item)} /></div>
           <div className="muted">{item.en}</div>
           <form className="inputs" onSubmit={(e) => { e.preventDefault(); submit(); }}>

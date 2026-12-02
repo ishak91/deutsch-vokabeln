@@ -133,11 +133,30 @@ export function scopeWords(scope, data, state, derived) {
   return W;
 }
 
-// picks a quiz item, favouring words answered wrong before
-export function pickWeighted(list, kind, quiz, avoidId) {
-  if (!list.length) return null;
-  const pool = [];
-  list.forEach(w => { const r = quiz[w.id]?.[kind] || {}; const n = 1 + Math.min(4, Math.max(0, (r[1] || 0) * 2 - (r[0] || 0))); for (let i = 0; i < n; i++) pool.push(w); });
-  for (let i = 0; i < 10; i++) { const w = pool[(Math.random() * pool.length) | 0]; if (w.id !== avoidId || list.length === 1) return w; }
-  return pool[0];
+// Drill rounds (articles, plurals, verbs): every word comes once per round, so a word you got right doesn't
+// come back a few cards later. Words often missed before sit earlier in the round (weighted shuffle).
+// A wrong answer puts the word back AGAIN cards later, until it's answered right.
+const AGAIN = 4;
+export function newRound(list, kind, quiz, avoidId) {
+  const weight = (w) => { const r = quiz[w.id]?.[kind] || {}; return 1 + Math.min(4, Math.max(0, (r[1] || 0) * 2 - (r[0] || 0))); };
+  const ids = list.map(w => ({ id: w.id, key: Math.random() ** (1 / weight(w)) })).sort((a, b) => b.key - a.key).map(x => x.id);
+  if (ids.length > 1 && ids[0] === avoidId) ids.push(ids.shift()); // don't start with the word just shown
+  return ids;
+}
+// Takes the next word from the deck ({ids, size}); starts a new round when it's empty. Returns the word or null.
+export function drawCard(deck, list, kind, quiz, avoidId) {
+  const byId = new Map(list.map(w => [w.id, w]));
+  deck.ids = deck.ids.filter(id => byId.has(id));
+  if (!deck.ids.length) {
+    deck.ids = newRound(list, kind, quiz, avoidId); deck.size = deck.ids.length;
+    // the round's last word was missed: it comes back early in the new round, but not straight away
+    if (deck.carry && byId.has(deck.carry)) { deck.ids = deck.ids.filter(id => id !== deck.carry); deck.ids.splice(Math.min(AGAIN, deck.ids.length), 0, deck.carry); }
+    deck.carry = null;
+  }
+  const id = deck.ids.shift();
+  return id ? byId.get(id) : null;
+}
+export function missedCard(deck, id) {
+  if (!deck.ids.length) deck.carry = id;
+  else if (!deck.ids.includes(id)) deck.ids.splice(Math.min(AGAIN, deck.ids.length), 0, id);
 }
