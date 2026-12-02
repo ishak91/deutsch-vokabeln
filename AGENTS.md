@@ -78,7 +78,7 @@ app/                    Next.js App Router
     words/              GET  words + week themes
     content/            GET  all content as JSON (?example=1 sample file); POST import (admin; preview, ?save=1 saves)
     state/              GET  settings, cards, quiz, log
-    review/             POST save one SRS review
+    review/             POST {id, g, day, pts}: grade one card; the server schedules from its stored card, returns it
     quiz/               POST save one drill result
     sentences/          GET  sentence bank + grammar topics
     sentence/           POST save one sentence answer (schedule, points from the sentence level, adaptive level)
