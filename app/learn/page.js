@@ -37,10 +37,12 @@ export default function Learn() {
   };
   const next = (S) => {
     const s = stateRef.current, now = Date.now();
-    const learning = [...S.learning].sort((a, b) => s.cards[a].due - s.cards[b].due);
-    const queue = [...S.queue];
+    const dueAt = (id) => s.cards[id]?.due ?? 0;
+    const learning = S.learning.filter(id => s.cards[id]?.s !== "review").sort((a, b) => dueAt(a) - dueAt(b));
+    // Skip cards that were reviewed somewhere else (another tab or device) since this session started
+    const queue = S.queue.filter(id => dueAt(id) <= now);
     let id = null;
-    if (learning.length && s.cards[learning[0]].due <= now) id = learning.shift();
+    if (learning.length && dueAt(learning[0]) <= now) id = learning.shift();
     else if (queue.length) id = queue.shift();
     else if (learning.length) id = learning.shift();
     const w = id && derived.byId[id];

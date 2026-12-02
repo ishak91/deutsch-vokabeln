@@ -34,6 +34,22 @@ export function StoreProvider({ children }) {
     } catch (e) { setError("Can't reach the database. Is Docker running? (" + e.message + ")"); }
   }, []);
   useEffect(() => { load(); }, [load]);
+  // Coming back to the app (another tab, the phone was locked, practice on another device): fetch progress
+  // again, so cards already reviewed elsewhere don't show up as due from an old copy.
+  useEffect(() => {
+    let hidden = 0;
+    const f = async () => {
+      if (document.visibilityState === "hidden") { hidden = Date.now(); return; }
+      if (!hidden || Date.now() - hidden < 10000 || !stateRef.current) return;
+      hidden = 0;
+      try {
+        const s = await fetch("/api/state").then(r => r.json());
+        if (!s.error && stateRef.current) setState(s);
+      } catch { /* offline: keep what we have */ }
+    };
+    document.addEventListener("visibilitychange", f);
+    return () => document.removeEventListener("visibilitychange", f);
+  }, []);
   // A save that comes back "please log in" (login expired) shows the login screen again
   useEffect(() => { const f = () => load(); window.addEventListener("gv-logged-out", f); return () => window.removeEventListener("gv-logged-out", f); }, [load]);
 
@@ -60,7 +76,10 @@ export function StoreProvider({ children }) {
     const L = { rev: 0, nw: 0, ok: 0, bad: 0, quiz: 0, quizOk: 0, ...(s.log[day] || {}) };
     L.rev++; if (isNew) L.nw++; if (ok) L.ok++; else L.bad++; L.pts = (L.pts || 0) + pts;
     setState({ ...s, cards: { ...s.cards, [id]: card }, log: { ...s.log, [day]: L } });
-    track(post("/api/review", { id, card, isNew, ok, day, pts }));
+    // The server schedules from its own copy; keep what it saved (it differs if this tab had old data)
+    track(post("/api/review", { id, g, day, pts }).then(r => {
+      if (r.card && stateRef.current) setState(cur => ({ ...cur, cards: { ...cur.cards, [id]: r.card } }));
+    }));
     return card;
   }, [track]);
 
