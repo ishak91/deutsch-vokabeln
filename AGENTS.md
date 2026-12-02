@@ -240,6 +240,9 @@ Import replaces current progress.
 - **SRS (lib/srs.js)**: grades 0 Again, 1 Hard, 2 Good, 3 Easy. Learning steps 1 min / 5 min / 10 min; Good
   graduates after the second step to 1 day, Easy graduates straight to 4 days. Reviews multiply by ease (min 1.3).
   Mature = interval of 21 days or more.
+- **Drill rounds** (Articles, Plurals, Verbs; `newRound`/`drawCard`/`missedCard` in components/Store.js): no SRS
+  dates; every word in the chosen scope comes once per round (often-missed words earlier in the round). A wrong answer
+  brings the word back 4 cards later, until it's right. "N left in this round" shows under the score.
 - **Current week** is computed from `settings.startDate` (or `weekOverride`); new cards come from weeks up to it.
 - **Points** (`log.pts`): typed EN->DE answer +10 exact, +5 if only case/umlaut is off, +2 right noun with wrong
   article; typed DE->EN +5; right multiple-choice pick +2; each correct drill answer +2.

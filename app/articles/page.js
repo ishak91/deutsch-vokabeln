@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useStore, scopeWords, pickWeighted } from "@/components/Store";
+import { useStore, scopeWords, drawCard, missedCard } from "@/components/Store";
 import { speak } from "@/components/Audio";
 import { ArticleHint, ARTS, ScopeSelect, HlWord } from "@/components/Word";
 import { hintBefore, artCue, retryHint } from "@/lib/hints";
@@ -19,9 +19,11 @@ export default function Articles() {
   const hlTimer = useRef();
   const [score, setScore] = useState({ n: 0, ok: 0 });
   const timer = useRef();
+  const deck = useRef({ ids: [], size: 0 });
+  const stateRef = useRef(state); stateRef.current = state;
 
-  const pool = () => scopeWords(scope, data, state, derived).filter(w => w.t === "n" && ARTS.includes(w.art) && w.pl !== "(pl)");
-  const nextItem = (avoid) => { clearTimeout(timer.current); setItem(pickWeighted(pool(), "a", state.quiz, avoid)); setPicked(null); setShowHint(false); setWrong(null); setHl(false); };
+  const pool = () => scopeWords(scope, data, stateRef.current, derived).filter(w => w.t === "n" && ARTS.includes(w.art) && w.pl !== "(pl)");
+  const nextItem = (avoid) => { clearTimeout(timer.current); setItem(drawCard(deck.current, pool(), "a", stateRef.current.quiz, avoid)); setPicked(null); setShowHint(false); setWrong(null); setHl(false); };
   const cue = useMemo(() => artCue(item, data.words), [item, data.words]);
   // While the learner thinks, mark the ending after the delay chosen in Settings (only for reliable rules)
   const delay = state.settings.hintDelay ?? 5;
@@ -31,7 +33,7 @@ export default function Articles() {
     return () => clearTimeout(hlTimer.current);
   }, [cue, delay]);
   const openHint = () => { setShowHint(true); if (cue?.early) setHl(true); };
-  useEffect(() => { nextItem(); setScore({ n: 0, ok: 0 }); /* eslint-disable-next-line */ }, [scope]);
+  useEffect(() => { deck.current = { ids: [], size: 0 }; nextItem(); setScore({ n: 0, ok: 0 }); /* eslint-disable-next-line */ }, [scope]);
   useEffect(() => () => clearTimeout(timer.current), []);
 
   // First wrong pick + a rule that helps: show the rule and let them try once more. Only a first-try answer
@@ -43,6 +45,7 @@ export default function Articles() {
     const ok = right && !wrong;
     setPicked(a); setScore(s => ({ n: s.n + 1, ok: s.ok + (ok ? 1 : 0) }));
     quizResult(item.id, "a", ok);
+    if (!ok) missedCard(deck.current, item.id);
     speak(item.art + " " + item.de);
     if (right) { const id = item.id; timer.current = setTimeout(() => nextItem(id), 1800); }
   };
@@ -63,7 +66,7 @@ export default function Articles() {
         </div>
         {!item ? <p className="muted" style={{ marginTop: 16 }}>No nouns in this selection yet.</p> : (
           <div className="card">
-            <div className="muted small">{score.n ? `${score.ok} / ${score.n} correct` : " "}</div>
+            <div className="muted small">{score.n ? `${score.ok} / ${score.n} correct · ${deck.current.ids.length} left in this round` : " "}</div>
             <div className="big">{picked ? <span className={item.art}>{item.art}</span> : <span className="muted">___</span>} <HlWord w={item} cue={cue} on={hl && !picked} /></div>
             <div className="muted">{item.en}</div>
             <div className="artbtns">
