@@ -198,7 +198,10 @@ function Practice({ items, mode, actions }) {
   const bank = useRef({}), retried = useRef(new Set());
   if (ex?.t === "order" && !bank.current[i]) bank.current[i] = shuffle(tilesOf(ex).map((w, k) => ({ w, k })));
 
-  useEffect(() => { setInput(""); setTiles([]); setRes(null); setTimeout(() => inputRef.current?.focus(), 0); }, [queue]);
+  // Clear the answer in the same update that moves the queue: clearing it in an effect left one render where the
+  // new exercise met the old answer (a typed string shown as word tiles crashed the page).
+  const advance = (q) => { setInput(""); setTiles([]); setRes(null); setQueue(q); };
+  useEffect(() => { setTimeout(() => inputRef.current?.focus(), 0); }, [queue]);
 
   const check = (val) => {
     if (res) return;
@@ -213,7 +216,7 @@ function Practice({ items, mode, actions }) {
     if (back) retried.current.add(i);
     const q = [...queue.slice(1), ...(back ? [i] : [])];
     if (!q.length) finish();
-    setQueue(q);
+    advance(q);
   };
   const finish = () => {
     const res1 = { ...first };
@@ -226,7 +229,8 @@ function Practice({ items, mode, actions }) {
     }
     setSaved({ right, total });
   };
-  useKeys((e) => { if (res && e.key === "Enter") next(); });
+  // Enter on a focused button already clicks it ("Next →" has focus), so only handle Enter elsewhere, or it runs twice
+  useKeys((e) => { if (res && e.key === "Enter" && e.target.tagName !== "BUTTON") next(); });
 
   if (!items.length) return <p className="muted">Nothing to review yet. Finish a step first.</p>;
   if (saved) {
@@ -238,7 +242,7 @@ function Practice({ items, mode, actions }) {
           ? pass ? "Step done! It comes back in a short review tomorrow." : `You need ${Math.ceil(PASS * saved.total)} of ${saved.total} to finish the step. Read the rule again, then practise once more.`
           : pass ? "Well done. These steps come back later, with a longer gap." : "The missed steps come back tomorrow."}</p>
         <div className="row" style={{ justifyContent: "center" }}>
-          {mode === "check" && <button type="button" className="btn" onClick={() => { setFirst({}); setSaved(null); bank.current = {}; retried.current = new Set(); setQueue(items.map((_, k) => k)); }}>Practise again</button>}
+          {mode === "check" && <button type="button" className="btn" onClick={() => { setFirst({}); setSaved(null); bank.current = {}; retried.current = new Set(); advance(items.map((_, k) => k)); }}>Practise again</button>}
           {actions}
         </div>
       </div>
@@ -297,7 +301,7 @@ function Practice({ items, mode, actions }) {
         <div className="gres">
           <div className={"fb " + (res.ok ? "ok" : "no")}>{res.ok ? "✓ Richtig! +2" : "✗ Not quite"}{res.note && <span className="muted" style={{ fontWeight: 400 }}> · {res.note}</span>}</div>
           <div lang="de" className="answer"><b>{full}</b><SpeakButton small text={full} /></div>
-          {!res.ok && ex.t !== "pick" && <div className="small muted">You wrote: <span lang="de">{ex.t === "order" ? res.picked.join(" ") : res.picked}</span></div>}
+          {!res.ok && ex.t !== "pick" && <div className="small muted">You wrote: <span lang="de">{Array.isArray(res.picked) ? res.picked.join(" ") : res.picked}</span></div>}
           {ex.en && <div className="small muted">{ex.en}</div>}
           {ex.why && <p className="gwhy">{rich(ex.why)}</p>}
           <div><button type="button" className="btn primary" onClick={next} autoFocus>Next →</button></div>
